@@ -10,3 +10,6 @@
 ## Earlier repository setup
 - Initial repository scaffold and project-control structure created.
 - Technical Research Repository v1.0 is present under `02_extracted_knowledge/`.
+
+- Completed a cross-library Phases of Price screening pass across 109 of the 111 PDFs; added `PHASES_OF_PRICE_CROSS_LIBRARY_REVIEW_v0.1.md` with phase evidence, source mapping, distinctions, candidate transitions, engine-label implications, and two extraction blockers.
+- Flagged the two oversized PDFs that require a different extraction route; their contents remain unreviewed.
