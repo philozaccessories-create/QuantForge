@@ -13,3 +13,6 @@
 
 - Completed a cross-library Phases of Price screening pass across 109 of the 111 PDFs; added `PHASES_OF_PRICE_CROSS_LIBRARY_REVIEW_v0.1.md` with phase evidence, source mapping, distinctions, candidate transitions, engine-label implications, and two extraction blockers.
 - Flagged the two oversized PDFs that require a different extraction route; their contents remain unreviewed.
+
+- Expanded the TTrades research library with `TTRADES_MASTER_CONCEPT_INDEX_v0.1.md`, organising the 109 text-extracted PDFs into market states, transitions, structure, liquidity, POIs, confirmation, bias/session context, volatility, execution, risk, data labels, and unresolved conflicts.
+- Recorded implementation cautions: separate market state/event/confirmation/context/execution; preserve timeframe hierarchy; avoid look-ahead; keep alternate source definitions separate pending resolution.
