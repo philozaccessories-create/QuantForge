@@ -3,7 +3,7 @@
 **Last updated:** 2026-12-19  
 **Source location:** Dropbox `/TTrades/TTRADES - KNOWLEDGE BASE`  
 **Corpus inventory:** 111 PDF files confirmed  
-**Review status:** 8 documents individually extracted and reviewed in this workstream. The full 111-document corpus has **not** been reviewed.
+**Review status:** The original eight-document deep review remains recorded below. A subsequent cross-library phase-evidence screening covered 109 of 111 PDFs; two oversized files could not be text-extracted. See [Phases of Price Cross-Library Review v0.1](PHASES_OF_PRICE_CROSS_LIBRARY_REVIEW_v0.1.md). The two inaccessible contents remain unreviewed.
 
 ## 1. Documents reviewed
 
@@ -74,3 +74,13 @@ Every extracted item should be tagged as one of:
 - **CLAIM:** an assertion made by a source that has not yet been independently verified.
 
 No win rate, profitability, or performance claim is implied by this review.
+
+
+## 7. Cross-library phase screening — 2026-12-19
+
+- Screened extracted text from 109 of the 111 PDFs for evidence about consolidation, expansion, retracement, reversal, and transitions.
+- Added the dedicated cross-library report: `PHASES_OF_PRICE_CROSS_LIBRARY_REVIEW_v0.1.md`.
+- Two PDFs were confirmed present in Dropbox but could not be extracted because they exceed the connected extraction service's 5 MiB limit:
+  - `TTrades Fractal Model Indicator - Full Guide - TTrades.pdf` (27,025,819 bytes)
+  - `Understanding20T-spot20TTrades20PDF.pdf` (6,047,674 bytes)
+- This is a broad text-evidence screening, not a claim that every chart image has been visually interpreted or that any trading rule has been statistically validated.
