@@ -1,0 +1,31 @@
+{
+  "engine": "FVG_POI_ENGINE",
+  "version": "v0.2",
+  "output_directory": "data/features/fvg_poi_v02/20261221_114810",
+  "validation_time_utc": "2026-12-21T12:10:22.929788+00:00",
+  "expected_files": 144,
+  "actual_files": 144,
+  "readable_files": 144,
+  "total_records": 645299,
+  "direction_counts": {
+    "bearish": 320374,
+    "bullish": 324925
+  },
+  "fvg_type_counts": {
+    "SIBI": 320374,
+    "BISI": 324925
+  },
+  "checks": {
+    "invalid_bounds": 0,
+    "invalid_midpoints": 0,
+    "invalid_gap_sizes": 0,
+    "invalid_timestamps": 0,
+    "invalid_classifications": 0,
+    "missing_source_files": 0,
+    "invalid_lifecycle_defaults": 0,
+    "unique_fvg_ids": 645299
+  },
+  "errors": [],
+  "warnings": [],
+  "status": "PASSED"
+}

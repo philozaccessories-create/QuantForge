@@ -1,0 +1,317 @@
+[
+  {
+    "dataset_id": "HISTDATA_EURUSD_001",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_2020.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_002",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_2021.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_003",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_2022.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_004",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_2023.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_005",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_2024.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_006",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_2025.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_007",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202601.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_008",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202602.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_009",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202603.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_010",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202604.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_011",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202605.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_012",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202606.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_013",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202607.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_014",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202608.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_015",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202609.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_016",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202610.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_EURUSD_017",
+    "symbol": "EURUSD",
+    "source": "HISTDATA",
+    "file": "DAT_MT_EURUSD_M1_202611.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_018",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_2020.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_019",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_2021.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_020",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_2022.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_021",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_2023.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_022",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_2024.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_023",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_2025.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_024",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202601.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_025",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202602.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_026",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202603.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_027",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202604.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_028",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202605.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_029",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202606.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_030",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202607.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_031",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202608.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_032",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202609.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_033",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202610.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "HISTDATA_USDJPY_034",
+    "symbol": "USDJPY",
+    "source": "HISTDATA",
+    "file": "DAT_MT_USDJPY_M1_202611.csv",
+    "issue": "Deferred: HISTDATA timezone unresolved"
+  },
+  {
+    "dataset_id": "MT5_EURUSD_045",
+    "symbol": "EURUSD",
+    "source": "MT5",
+    "file": "m1_bars.csv",
+    "issue": "Processing error: Error tokenizing data. C error: Expected 8 fields in line 30011, saw 9\n"
+  },
+  {
+    "dataset_id": "PARQUET_AUDUSD_055",
+    "symbol": "AUDUSD",
+    "source": "PARQUET",
+    "file": "AUDUSD_M1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  },
+  {
+    "dataset_id": "PARQUET_EURGBP_058",
+    "symbol": "EURGBP",
+    "source": "PARQUET",
+    "file": "EURGBP_M1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  },
+  {
+    "dataset_id": "PARQUET_EURUSD_059",
+    "symbol": "EURUSD",
+    "source": "PARQUET",
+    "file": "EURUSD_M1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  },
+  {
+    "dataset_id": "PARQUET_GBPJPY_060",
+    "symbol": "GBPJPY",
+    "source": "PARQUET",
+    "file": "GBPJPY_M1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  },
+  {
+    "dataset_id": "PARQUET_GBPUSD_061",
+    "symbol": "GBPUSD",
+    "source": "PARQUET",
+    "file": "GBPUSD_M1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  },
+  {
+    "dataset_id": "PARQUET_NZDUSD_062",
+    "symbol": "NZDUSD",
+    "source": "PARQUET",
+    "file": "NZDUSD_M1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  },
+  {
+    "dataset_id": "PARQUET_USDCAD_063",
+    "symbol": "USDCAD",
+    "source": "PARQUET",
+    "file": "USDCAD_M1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  },
+  {
+    "dataset_id": "PARQUET_USDCHF_064",
+    "symbol": "USDCHF",
+    "source": "PARQUET",
+    "file": "USDCHF_M1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  },
+  {
+    "dataset_id": "PARQUET_USDJPY_065",
+    "symbol": "USDJPY",
+    "source": "PARQUET",
+    "file": "USDJPY_M1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  },
+  {
+    "dataset_id": "PARQUET_M1_UNREGISTERED",
+    "symbol": "EURUSD",
+    "source": "PARQUET",
+    "file": "m1.parquet",
+    "issue": "No timestamp_utc column; timestamp interpretation required"
+  }
+]

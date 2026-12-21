@@ -1,0 +1,1176 @@
+[
+  {
+    "scenario": "five_consecutive_wins",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 5,
+    "executed_trades": 5,
+    "blocked_trades": 0,
+    "final_realized_r": 15.0,
+    "daily_realized_r": 15.0,
+    "maximum_drawdown_r": 0.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "five_consecutive_wins",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 5,
+    "executed_trades": 5,
+    "blocked_trades": 0,
+    "final_realized_r": 15.0,
+    "daily_realized_r": 15.0,
+    "maximum_drawdown_r": 0.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "five_consecutive_losses",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 5,
+    "executed_trades": 5,
+    "blocked_trades": 0,
+    "final_realized_r": -5.0,
+    "daily_realized_r": -5.0,
+    "maximum_drawdown_r": 5.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "five_consecutive_losses",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 5,
+    "executed_trades": 3,
+    "blocked_trades": 2,
+    "final_realized_r": -3.0,
+    "daily_realized_r": -3.0,
+    "maximum_drawdown_r": 3.0,
+    "block_reasons": [
+      "Account daily loss limit reached (-3.00R)."
+    ],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": -1,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "win_then_loss",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 2,
+    "executed_trades": 2,
+    "blocked_trades": 0,
+    "final_realized_r": 2.0,
+    "daily_realized_r": 2.0,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "win_then_loss",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 2,
+    "executed_trades": 2,
+    "blocked_trades": 0,
+    "final_realized_r": 2.0,
+    "daily_realized_r": 2.0,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "alternating_results",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 8,
+    "executed_trades": 8,
+    "blocked_trades": 0,
+    "final_realized_r": 8.0,
+    "daily_realized_r": 8.0,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 7,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 8,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "alternating_results",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 8,
+    "executed_trades": 8,
+    "blocked_trades": 0,
+    "final_realized_r": 8.0,
+    "daily_realized_r": 8.0,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 7,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 8,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "four_losses_then_five_wins",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 9,
+    "executed_trades": 9,
+    "blocked_trades": 0,
+    "final_realized_r": 11.0,
+    "daily_realized_r": 11.0,
+    "maximum_drawdown_r": 4.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 7,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 8,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 9,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "four_losses_then_five_wins",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 9,
+    "executed_trades": 3,
+    "blocked_trades": 6,
+    "final_realized_r": -3.0,
+    "daily_realized_r": -3.0,
+    "maximum_drawdown_r": 3.0,
+    "block_reasons": [
+      "Account daily loss limit reached (-3.00R)."
+    ],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": 3,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 7,
+        "planned_outcome_r": 3,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 8,
+        "planned_outcome_r": 3,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 9,
+        "planned_outcome_r": 3,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "five_wins_then_loss",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 6,
+    "executed_trades": 6,
+    "blocked_trades": 0,
+    "final_realized_r": 14.0,
+    "daily_realized_r": 14.0,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "five_wins_then_loss",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 6,
+    "executed_trades": 6,
+    "blocked_trades": 0,
+    "final_realized_r": 14.0,
+    "daily_realized_r": 14.0,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "partial_wins",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 6,
+    "executed_trades": 6,
+    "blocked_trades": 0,
+    "final_realized_r": 1.5,
+    "daily_realized_r": 1.5,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "partial_wins",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 6,
+    "executed_trades": 6,
+    "blocked_trades": 0,
+    "final_realized_r": 1.5,
+    "daily_realized_r": 1.5,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": 0.5,
+        "executed": true,
+        "realized_r": 0.5,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "breakeven_interruption",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 6,
+    "executed_trades": 6,
+    "blocked_trades": 0,
+    "final_realized_r": 11.0,
+    "daily_realized_r": 11.0,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 0,
+        "executed": true,
+        "realized_r": 0.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "breakeven_interruption",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 6,
+    "executed_trades": 6,
+    "blocked_trades": 0,
+    "final_realized_r": 11.0,
+    "daily_realized_r": 11.0,
+    "maximum_drawdown_r": 1.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 0,
+        "executed": true,
+        "realized_r": 0.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "eight_consecutive_losses",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 8,
+    "executed_trades": 8,
+    "blocked_trades": 0,
+    "final_realized_r": -8.0,
+    "daily_realized_r": -8.0,
+    "maximum_drawdown_r": 8.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 7,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 8,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "eight_consecutive_losses",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 8,
+    "executed_trades": 3,
+    "blocked_trades": 5,
+    "final_realized_r": -3.0,
+    "daily_realized_r": -3.0,
+    "maximum_drawdown_r": 3.0,
+    "block_reasons": [
+      "Account daily loss limit reached (-3.00R)."
+    ],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": -1,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": -1,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 7,
+        "planned_outcome_r": -1,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      },
+      {
+        "trade_number": 8,
+        "planned_outcome_r": -1,
+        "executed": false,
+        "realized_r": 0.0,
+        "block_reasons": [
+          "Account daily loss limit reached (-3.00R)."
+        ]
+      }
+    ]
+  },
+  {
+    "scenario": "recovery_sequence",
+    "account_profile": "personal_live_unrestricted",
+    "planned_trades": 8,
+    "executed_trades": 8,
+    "blocked_trades": 0,
+    "final_realized_r": 12.0,
+    "daily_realized_r": 12.0,
+    "maximum_drawdown_r": 2.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 7,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 8,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      }
+    ]
+  },
+  {
+    "scenario": "recovery_sequence",
+    "account_profile": "synthetic_prop_test_only",
+    "planned_trades": 8,
+    "executed_trades": 8,
+    "blocked_trades": 0,
+    "final_realized_r": 12.0,
+    "daily_realized_r": 12.0,
+    "maximum_drawdown_r": 2.0,
+    "block_reasons": [],
+    "trade_log": [
+      {
+        "trade_number": 1,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 2,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 3,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 4,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 5,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 6,
+        "planned_outcome_r": -1,
+        "executed": true,
+        "realized_r": -1.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 7,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      },
+      {
+        "trade_number": 8,
+        "planned_outcome_r": 3,
+        "executed": true,
+        "realized_r": 3.0,
+        "block_reasons": []
+      }
+    ]
+  }
+]

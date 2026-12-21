@@ -1,0 +1,44 @@
+[
+  {
+    "symbol": "AUDJPY",
+    "source": "data/canonical/AUDJPY/PARQUET_AUDJPY_054_20261221_041519.parquet",
+    "output": "data/features/market_behaviour_v01/AUDJPY/AUDJPY_market_behaviour_v01_20261221_072315.parquet",
+    "rows": 107215,
+    "behaviour_counts": {
+      "consolidation": 69627,
+      "expansion": 21509,
+      "transition": 9249,
+      "continuation": 5460,
+      "retracement": 1370
+    },
+    "version": "0.1"
+  },
+  {
+    "symbol": "EURAUD",
+    "source": "data/canonical/EURAUD/PARQUET_EURAUD_056_20261221_041519.parquet",
+    "output": "data/features/market_behaviour_v01/EURAUD/EURAUD_market_behaviour_v01_20261221_072315.parquet",
+    "rows": 107214,
+    "behaviour_counts": {
+      "consolidation": 70579,
+      "expansion": 21468,
+      "transition": 8848,
+      "continuation": 5184,
+      "retracement": 1135
+    },
+    "version": "0.1"
+  },
+  {
+    "symbol": "EURCAD",
+    "source": "data/canonical/EURCAD/PARQUET_EURCAD_057_20261221_041519.parquet",
+    "output": "data/features/market_behaviour_v01/EURCAD/EURCAD_market_behaviour_v01_20261221_072315.parquet",
+    "rows": 100003,
+    "behaviour_counts": {
+      "consolidation": 66730,
+      "expansion": 19692,
+      "transition": 7793,
+      "continuation": 4601,
+      "retracement": 1187
+    },
+    "version": "0.1"
+  }
+]

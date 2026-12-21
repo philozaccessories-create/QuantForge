@@ -1,0 +1,307 @@
+{
+  "version": "multi_timeframe_structure_v02",
+  "run_id": "20261221_104322",
+  "timezone": "America/New_York",
+  "session_convention": {
+    "daily": "5 PM New York to 5 PM next day",
+    "weekly": "Sunday 5 PM to following Sunday 5 PM",
+    "monthly": "First calendar day 5 PM to next month's first day 5 PM"
+  },
+  "hierarchies": {
+    "monthly_daily_hourly": {
+      "higher": "MN1",
+      "intermediate": "D1",
+      "entry": "H1"
+    },
+    "weekly_4h_15m": {
+      "higher": "W1",
+      "intermediate": "H4",
+      "entry": "M15"
+    },
+    "daily_hourly_5m": {
+      "higher": "D1",
+      "intermediate": "H1",
+      "entry": "M5"
+    },
+    "4h_15m_1m": {
+      "higher": "H4",
+      "intermediate": "M15",
+      "entry": "M1"
+    }
+  },
+  "results": [
+    {
+      "symbol": "AUDJPY",
+      "source_file": "data/canonical/AUDJPY/PARQUET_AUDJPY_054_20261221_041519.parquet",
+      "m1_rows": 107215,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7153,
+        "M5": 21454,
+        "M1": 107215
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/AUDJPY/monthly_daily_hourly/AUDJPY_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7153,
+          "alignment_counts": {
+            "not_aligned": 6100,
+            "bearish_aligned": 970,
+            "incomplete": 83
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/AUDJPY/weekly_4h_15m/AUDJPY_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21454,
+          "alignment_counts": {
+            "not_aligned": 17815,
+            "bearish_aligned": 2319,
+            "bullish_aligned": 1085,
+            "incomplete": 235
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/AUDJPY/daily_hourly_5m/AUDJPY_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107215,
+          "alignment_counts": {
+            "not_aligned": 89631,
+            "bearish_aligned": 9290,
+            "bullish_aligned": 8075,
+            "incomplete": 219
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/AUDJPY/4h_15m_1m/AUDJPY_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "EURAUD",
+      "source_file": "data/canonical/EURAUD/PARQUET_EURAUD_056_20261221_041519.parquet",
+      "m1_rows": 107214,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7152,
+        "M5": 21450,
+        "M1": 107214
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/EURAUD/monthly_daily_hourly/EURAUD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7152,
+          "alignment_counts": {
+            "not_aligned": 6411,
+            "bearish_aligned": 549,
+            "bullish_aligned": 99,
+            "incomplete": 93
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/EURAUD/weekly_4h_15m/EURAUD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21450,
+          "alignment_counts": {
+            "not_aligned": 18666,
+            "bearish_aligned": 1593,
+            "bullish_aligned": 960,
+            "incomplete": 231
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/EURAUD/daily_hourly_5m/EURAUD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107214,
+          "alignment_counts": {
+            "not_aligned": 89403,
+            "bullish_aligned": 9373,
+            "bearish_aligned": 8241,
+            "incomplete": 197
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/EURAUD/4h_15m_1m/EURAUD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "EURCAD",
+      "source_file": "data/canonical/EURCAD/PARQUET_EURCAD_057_20261221_041519.parquet",
+      "m1_rows": 100003,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 15,
+        "D1": 78,
+        "H4": 432,
+        "H1": 1670,
+        "M15": 6674,
+        "M5": 20015,
+        "M1": 100003
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1670,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 355
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/EURCAD/monthly_daily_hourly/EURCAD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 6674,
+          "alignment_counts": {
+            "not_aligned": 6067,
+            "bearish_aligned": 523,
+            "incomplete": 84
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/EURCAD/weekly_4h_15m/EURCAD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 20015,
+          "alignment_counts": {
+            "not_aligned": 16790,
+            "bearish_aligned": 1882,
+            "bullish_aligned": 1106,
+            "incomplete": 237
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/EURCAD/daily_hourly_5m/EURCAD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 100003,
+          "alignment_counts": {
+            "not_aligned": 87880,
+            "bearish_aligned": 7000,
+            "bullish_aligned": 4896,
+            "incomplete": 227
+          },
+          "output_file": "data/features/multi_timeframe_structure_v02/20261221_104322/EURCAD/4h_15m_1m/EURCAD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    }
+  ],
+  "errors": [
+    {
+      "symbol": "AUDCAD",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "AUDNZD",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "AUDUSD",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "CADJPY",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "EURCHF",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "EURGBP",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "EURJPY",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "GBPAUD",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "GBPJPY",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "GBPUSD",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "NZDJPY",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "NZDUSD",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "USDCAD",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "USDCHF",
+      "error": "Duplicate timestamps detected."
+    },
+    {
+      "symbol": "USDJPY",
+      "error": "Duplicate timestamps detected."
+    }
+  ],
+  "discovery_errors": [],
+  "limitations": [
+    "Structure direction is a mechanical structural proxy, not full source-defined bias.",
+    "CISD remains a provisional mechanical implementation.",
+    "POI, Candle 2/Candle 3, protected swing and liquidity rules are not yet integrated.",
+    "No trade entries, stops, targets or profitability are inferred.",
+    "New York session boundaries are used for daily, weekly and monthly bars.",
+    "Intraday resampling uses New York timezone-aware boundaries.",
+    "Partial bars at the start/end of datasets are retained and identified by source_m1_count.",
+    "Automatic discovery skips symbols with multiple unapproved canonical files.",
+    "M1 structure processing can take longer because it evaluates every source candle."
+  ]
+}

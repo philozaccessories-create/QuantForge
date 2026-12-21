@@ -1,0 +1,13 @@
+QUANTFORGE — DATA READINESS AUDIT v0.1
+=======================================================
+Registered datasets: 65
+Inventory Parquet files: 13
+Registered Parquet files: 12
+Unregistered Parquet files: 1
+
+ISSUE COUNTS
+TIMEZONE UNVERIFIED: 34
+TIMESTAMP COLUMN UNRESOLVED: 8
+
+UNREGISTERED PARQUET FILES
+/Users/philipkwesiga/eurusd_adaptive_bot/data/m1.parquet

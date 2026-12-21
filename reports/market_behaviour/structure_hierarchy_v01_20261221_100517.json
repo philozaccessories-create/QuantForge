@@ -1,0 +1,56 @@
+{
+  "version": "structure_hierarchy_v01",
+  "run_id": "20261221_100517",
+  "source": "TTrades - Advanced Market Structure Simplified (short-term and intermediate-term definitions)",
+  "method": {
+    "short_term": "Swing low with higher swing lows on both sides; swing high with lower swing highs on both sides.",
+    "intermediate_term": "Short-term structure with another short-term structure on each side.",
+    "long_term": "Not implemented: requires verified higher-timeframe reaction context.",
+    "availability": "Classification recorded only when the right-hand confirming structure is available."
+  },
+  "results": [
+    {
+      "symbol": "AUDJPY",
+      "input_file": "data/features/structure_primitives_v01/20261221_044955/AUDJPY_structure_v01.parquet",
+      "output_file": "data/features/structure_hierarchy_v01/20261221_100517/AUDJPY_structure_hierarchy_v01.parquet",
+      "rows": 107215,
+      "swing_lows": 20337,
+      "swing_highs": 20485,
+      "short_term_lows": 4813,
+      "short_term_highs": 4878,
+      "intermediate_term_lows": 4811,
+      "intermediate_term_highs": 4876
+    },
+    {
+      "symbol": "EURAUD",
+      "input_file": "data/features/structure_primitives_v01/20261221_044955/EURAUD_structure_v01.parquet",
+      "output_file": "data/features/structure_hierarchy_v01/20261221_100517/EURAUD_structure_hierarchy_v01.parquet",
+      "rows": 107214,
+      "swing_lows": 20710,
+      "swing_highs": 20709,
+      "short_term_lows": 4956,
+      "short_term_highs": 4983,
+      "intermediate_term_lows": 4954,
+      "intermediate_term_highs": 4981
+    },
+    {
+      "symbol": "EURCAD",
+      "input_file": "data/features/structure_primitives_v01/20261221_044955/EURCAD_structure_v01.parquet",
+      "output_file": "data/features/structure_hierarchy_v01/20261221_100517/EURCAD_structure_hierarchy_v01.parquet",
+      "rows": 100003,
+      "swing_lows": 18244,
+      "swing_highs": 18530,
+      "short_term_lows": 4257,
+      "short_term_highs": 4340,
+      "intermediate_term_lows": 4255,
+      "intermediate_term_highs": 4338
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Intermediate-term price ordering is not imposed because the reviewed source describes neighbouring short-term structures but does not specify a separate price threshold.",
+    "Long-term structure is not implemented.",
+    "These are structural classifications, not trade signals.",
+    "No profitability or predictive edge is implied."
+  ]
+}

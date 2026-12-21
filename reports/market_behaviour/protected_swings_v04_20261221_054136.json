@@ -1,0 +1,83 @@
+{
+  "engine": "QuantForge Protected Swing Engine",
+  "version": "0.3",
+  "run_id": "20261221_054136",
+  "input": "data/features/protected_swings_v01/20261221_052157",
+  "higher_timeframe": "1h",
+  "lower_timeframe": "M1",
+  "results": [
+    {
+      "symbol": "AUDJPY",
+      "confirmed_events": 280,
+      "bullish_confirmed": 143,
+      "bearish_confirmed": 137,
+      "invalidated_events": 266,
+      "poi_types": {
+        "htf_bearish_fvg": 88,
+        "htf_swing_low": 69,
+        "htf_bullish_fvg": 69,
+        "htf_swing_high": 54
+      },
+      "closure_types": {
+        "C2": 204,
+        "C3": 76
+      },
+      "output": "data/features/protected_swings_v04/20261221_054136/AUDJPY_protected_swings_v04.parquet"
+    },
+    {
+      "symbol": "EURAUD",
+      "confirmed_events": 245,
+      "bullish_confirmed": 117,
+      "bearish_confirmed": 128,
+      "invalidated_events": 236,
+      "poi_types": {
+        "htf_bullish_fvg": 78,
+        "htf_bearish_fvg": 69,
+        "htf_swing_low": 50,
+        "htf_swing_high": 48
+      },
+      "closure_types": {
+        "C2": 183,
+        "C3": 62
+      },
+      "output": "data/features/protected_swings_v04/20261221_054136/EURAUD_protected_swings_v04.parquet"
+    },
+    {
+      "symbol": "EURCAD",
+      "confirmed_events": 245,
+      "bullish_confirmed": 110,
+      "bearish_confirmed": 135,
+      "invalidated_events": 232,
+      "poi_types": {
+        "htf_bearish_fvg": 83,
+        "htf_swing_high": 66,
+        "htf_bullish_fvg": 55,
+        "htf_swing_low": 41
+      },
+      "closure_types": {
+        "C2": 186,
+        "C3": 59
+      },
+      "output": "data/features/protected_swings_v04/20261221_054136/EURCAD_protected_swings_v04.parquet"
+    }
+  ],
+  "source_documents": [
+    "Protected Swings in Trading - Identify and Confirm",
+    "Stop Loss Mastery - Using Protected Swings for Invalidation",
+    "How Change in the State of Delivery (CISD) Confirms Swing Points",
+    "Understanding CISD",
+    "Candle 3 Closure Guide",
+    "How to Trade Candle 2 in the Fractal Model",
+    "Understanding Fair Value Gaps"
+  ],
+  "limitations": [
+    "C2/C3 logic remains a mechanical interpretation requiring chart validation.",
+    "The POI engine uses H1 swing, FVG and opposing-candle approximations.",
+    "POI selection and mitigation rules need further source-level refinement.",
+    "Only the first qualifying LTF CISD in each H1 candle is selected.",
+    "The input structure engine's CISD definitions are inherited.",
+    "This engine detects research events, not profitable trades.",
+    "No entries, targets, position sizing or trade management are inferred.",
+    "No ML training should use these events until validation is complete."
+  ]
+}

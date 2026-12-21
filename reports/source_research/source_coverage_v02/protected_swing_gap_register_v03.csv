@@ -1,0 +1,11 @@
+gap_id,topic,current_v04,required,priority
+GAP_001,Relevant versus raw swings,Uses structural events but does not implement the three-HTF-candle relevance filter.,"Separate raw pivot, relevant swing, failure swing and protected swing states.",HIGH
+GAP_002,Valid separation,No source-defined separation assessment.,Measure swing separation while preserving the source's lack of a fixed numerical threshold.,HIGH
+GAP_003,PSP,No correlated-asset candle-close comparison.,Separate PSP feature and confirmation workflow.,MEDIUM
+GAP_004,Intracandle CISD,Detects LTF CISD inside an HTF candle but does not fully model opposing wick formation and subsequent continuation.,Build a dedicated IC-CISD state machine.,HIGH
+GAP_005,HTF bias and POI,"POI touch and CISD ordering are checked, but the complete valid fractal workflow is not enforced.","Connect bias, POI, opposing LTF delivery, CISD and continuation.",HIGH
+GAP_006,Candle timing,No source-based early-versus-late IC-CISD assessment.,Record confirmation position within the HTF candle and validate timing empirically.,MEDIUM
+GAP_007,Ideal Formation,C2/C3 closure and protected swing qualification are not represented as separate states.,Require closure plus opposing-series break for Ideal Formation.,HIGH
+GAP_008,Candle 2 to Candle 3 lifecycle,C3 logic is a mechanical interpretation and does not preserve all formation stages.,"Track C2 intent, C2 failure where applicable, C3 completion and final protected swing confirmation.",HIGH
+GAP_009,Structural stop refinement,No opposing-run midpoint validation for candle-body stops.,Build a separate stop refinement module using the source's 50 percent rule.,HIGH
+GAP_010,Candle 4 continuation,No dedicated Candle 4 continuation state or Candle 3 equilibrium workflow.,Model continuation separately from swing confirmation.,MEDIUM

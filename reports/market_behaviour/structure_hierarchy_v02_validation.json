@@ -1,0 +1,79 @@
+{
+  "version": "structure_hierarchy_v02_audit",
+  "run_id": "20261221_101430",
+  "overall_pass": true,
+  "files_audited": 3,
+  "results": [
+    {
+      "symbol": "AUDJPY",
+      "rows": 107215,
+      "passed": true,
+      "checks": {
+        "duplicate_candle_timestamps": 0,
+        "low_st_confirmed": 4813,
+        "low_it_confirmed": 1212,
+        "low_it_not_in_st": 0,
+        "low_duplicate_it_pivots": 0,
+        "low_invalid_availability": 0,
+        "low_st_missing_pivot_timestamp": 0,
+        "low_it_missing_pivot_timestamp": 0,
+        "high_st_confirmed": 4878,
+        "high_it_confirmed": 1225,
+        "high_it_not_in_st": 0,
+        "high_duplicate_it_pivots": 0,
+        "high_invalid_availability": 0,
+        "high_st_missing_pivot_timestamp": 0,
+        "high_it_missing_pivot_timestamp": 0
+      }
+    },
+    {
+      "symbol": "EURAUD",
+      "rows": 107214,
+      "passed": true,
+      "checks": {
+        "duplicate_candle_timestamps": 0,
+        "low_st_confirmed": 4956,
+        "low_it_confirmed": 1234,
+        "low_it_not_in_st": 0,
+        "low_duplicate_it_pivots": 0,
+        "low_invalid_availability": 0,
+        "low_st_missing_pivot_timestamp": 0,
+        "low_it_missing_pivot_timestamp": 0,
+        "high_st_confirmed": 4983,
+        "high_it_confirmed": 1233,
+        "high_it_not_in_st": 0,
+        "high_duplicate_it_pivots": 0,
+        "high_invalid_availability": 0,
+        "high_st_missing_pivot_timestamp": 0,
+        "high_it_missing_pivot_timestamp": 0
+      }
+    },
+    {
+      "symbol": "EURCAD",
+      "rows": 100003,
+      "passed": true,
+      "checks": {
+        "duplicate_candle_timestamps": 0,
+        "low_st_confirmed": 4257,
+        "low_it_confirmed": 1074,
+        "low_it_not_in_st": 0,
+        "low_duplicate_it_pivots": 0,
+        "low_invalid_availability": 0,
+        "low_st_missing_pivot_timestamp": 0,
+        "low_it_missing_pivot_timestamp": 0,
+        "high_st_confirmed": 4340,
+        "high_it_confirmed": 1082,
+        "high_it_not_in_st": 0,
+        "high_duplicate_it_pivots": 0,
+        "high_invalid_availability": 0,
+        "high_st_missing_pivot_timestamp": 0,
+        "high_it_missing_pivot_timestamp": 0
+      }
+    }
+  ],
+  "limitations": [
+    "This checks internal consistency, not independent source fidelity.",
+    "It does not independently reconstruct the neighbouring-pivot confirmation sequence.",
+    "It does not validate long-term structure."
+  ]
+}

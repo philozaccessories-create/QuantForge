@@ -1,0 +1,19 @@
+dataset,source_file,canonical_rows,source_timestamp_dtype,canonical_timestamp_dtype,source_unique,canonical_unique,canonical_invalid,canonical_duplicate_rows,source_exists
+MT5_AUDCAD_035_20261221_041519.parquet,m1_bars.csv,780351,string,"datetime64[us, UTC]",107200,107200,0,779409,False
+MT5_AUDJPY_036_20261221_041519.parquet,m1_bars.csv,1100025,string,"datetime64[us, UTC]",107215,107215,0,1100020,False
+MT5_AUDNZD_037_20261221_041519.parquet,m1_bars.csv,807020,string,"datetime64[us, UTC]",107210,107210,0,806073,False
+MT5_AUDUSD_038_20261221_041519.parquet,m1_bars.csv,1000023,string,"datetime64[us, UTC]",107212,107212,0,1000017,False
+MT5_CADJPY_039_20261221_041519.parquet,m1_bars.csv,900022,string,"datetime64[us, UTC]",107207,107207,0,899076,False
+MT5_EURAUD_040_20261221_041519.parquet,m1_bars.csv,900025,string,"datetime64[us, UTC]",107214,107214,0,900014,False
+MT5_EURCAD_041_20261221_041519.parquet,m1_bars.csv,100003,string,"datetime64[us, UTC]",100003,100003,0,0,False
+MT5_EURCHF_042_20261221_041519.parquet,m1_bars.csv,700020,string,"datetime64[us, UTC]",107208,107208,0,699072,False
+MT5_EURGBP_043_20261221_041519.parquet,m1_bars.csv,900023,string,"datetime64[us, UTC]",107212,107212,0,899076,False
+MT5_EURJPY_044_20261221_041519.parquet,m1_bars.csv,900023,string,"datetime64[us, UTC]",107213,107213,0,899076,False
+MT5_GBPAUD_046_20261221_041519.parquet,m1_bars.csv,700021,string,"datetime64[us, UTC]",107196,107196,0,699079,False
+MT5_GBPJPY_047_20261221_041519.parquet,m1_bars.csv,1000026,string,"datetime64[us, UTC]",107210,107210,0,995039,False
+MT5_GBPUSD_048_20261221_041519.parquet,m1_bars.csv,1000023,string,"datetime64[us, UTC]",199078,199078,0,900967,False
+MT5_NZDJPY_049_20261221_041519.parquet,m1_bars.csv,900022,string,"datetime64[us, UTC]",107211,107211,0,899075,False
+MT5_NZDUSD_050_20261221_041519.parquet,m1_bars.csv,900023,string,"datetime64[us, UTC]",107210,107210,0,899076,False
+MT5_USDCAD_051_20261221_041519.parquet,m1_bars.csv,1000023,string,"datetime64[us, UTC]",107206,107206,0,1000017,False
+MT5_USDCHF_052_20261221_041519.parquet,m1_bars.csv,1000023,string,"datetime64[us, UTC]",204332,204332,0,895713,False
+MT5_USDJPY_053_20261221_041519.parquet,m1_bars.csv,1000024,string,"datetime64[us, UTC]",206262,206262,0,893785,False

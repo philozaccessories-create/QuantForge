@@ -1,0 +1,1705 @@
+QUANTFORGE — SOURCE FORMAT RECONNAISSANCE
+================================================
+Inventory: data_inventory_20261221_065451.json
+
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_2020.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12020/DAT_MT_EURUSD_M1_2020.csv
+SIZE MB: 19.53
+INVENTORY ROWS: 372334
+FIRST RECORDS:
+2020.01.01 | 17:00 | 1.121200 | 1.121210 | 1.121170 | 1.121200 | 0
+2020.01.01 | 17:01 | 1.121060 | 1.121350 | 1.121060 | 1.121350 | 0
+2020.01.01 | 17:02 | 1.121360 | 1.121390 | 1.121360 | 1.121390 | 0
+2020.01.01 | 17:03 | 1.121350 | 1.121350 | 1.121200 | 1.121220 | 0
+LAST RECORDS:
+2020.12.31,16:56,1.221760,1.221790,1.221600,1.221650,0
+2020.12.31,16:57,1.221660,1.221670,1.221530,1.221640,0
+2020.12.31,16:58,1.221630,1.221680,1.221430,1.221530,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_2021.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12021/DAT_MT_EURUSD_M1_2021.csv
+SIZE MB: 19.381
+INVENTORY ROWS: 369501
+FIRST RECORDS:
+2021.01.03 | 17:00 | 1.223960 | 1.223960 | 1.223730 | 1.223950 | 0
+2021.01.03 | 17:01 | 1.223870 | 1.224200 | 1.223850 | 1.223950 | 0
+2021.01.03 | 17:02 | 1.223960 | 1.223980 | 1.223820 | 1.223820 | 0
+2021.01.03 | 17:03 | 1.223830 | 1.223960 | 1.223760 | 1.223780 | 0
+LAST RECORDS:
+2021.12.31,16:56,1.137490,1.137650,1.137040,1.137070,0
+2021.12.31,16:57,1.137090,1.137400,1.136790,1.137400,0
+2021.12.31,16:58,1.137400,1.137400,1.136810,1.136860,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_2022.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12022/DAT_MT_EURUSD_M1_2022.csv
+SIZE MB: 19.558
+INVENTORY ROWS: 372864
+FIRST RECORDS:
+2022.01.02 | 17:03 | 1.136900 | 1.136900 | 1.136900 | 1.136900 | 0
+2022.01.02 | 17:04 | 1.136890 | 1.136890 | 1.136890 | 1.136890 | 0
+2022.01.02 | 17:05 | 1.136920 | 1.136920 | 1.136920 | 1.136920 | 0
+2022.01.02 | 17:06 | 1.136680 | 1.136710 | 1.136520 | 1.136520 | 0
+LAST RECORDS:
+2022.12.30,16:56,1.070040,1.070120,1.070030,1.070080,0
+2022.12.30,16:57,1.070030,1.070300,1.069950,1.070300,0
+2022.12.30,16:58,1.070290,1.070660,1.070200,1.070540,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_2023.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12023/DAT_MT_EURUSD_M1_2023.csv
+SIZE MB: 16.923
+INVENTORY ROWS: 322637
+FIRST RECORDS:
+2023.01.01 | 17:04 | 1.069700 | 1.069740 | 1.069700 | 1.069700 | 0
+2023.01.01 | 17:05 | 1.069730 | 1.069780 | 1.069700 | 1.069710 | 0
+2023.01.01 | 17:06 | 1.069660 | 1.069660 | 1.069660 | 1.069660 | 0
+2023.01.01 | 17:08 | 1.069700 | 1.069740 | 1.069700 | 1.069740 | 0
+LAST RECORDS:
+2023.12.29,16:56,1.103940,1.103940,1.103670,1.103700,0
+2023.12.29,16:57,1.103660,1.103660,1.103660,1.103660,0
+2023.12.29,16:58,1.103660,1.103660,1.103610,1.103610,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_2024.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12024/DAT_MT_EURUSD_M1_2024.csv
+SIZE MB: 19.532
+INVENTORY ROWS: 372378
+FIRST RECORDS:
+2024.01.01 | 17:00 | 1.104270 | 1.104290 | 1.104250 | 1.104290 | 0
+2024.01.01 | 17:01 | 1.104290 | 1.104290 | 1.104290 | 1.104290 | 0
+2024.01.01 | 17:02 | 1.104290 | 1.104290 | 1.104290 | 1.104290 | 0
+2024.01.01 | 17:03 | 1.104290 | 1.104290 | 1.104260 | 1.104260 | 0
+LAST RECORDS:
+2024.12.31,16:56,1.035520,1.035520,1.035370,1.035390,0
+2024.12.31,16:57,1.035400,1.035440,1.035390,1.035390,0
+2024.12.31,16:58,1.035390,1.035390,1.035290,1.035310,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_2025.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12025/DAT_MT_EURUSD_M1_2025.csv
+SIZE MB: 19.517
+INVENTORY ROWS: 372083
+FIRST RECORDS:
+2025.01.01 | 17:00 | 1.035030 | 1.035140 | 1.035030 | 1.035140 | 0
+2025.01.01 | 17:02 | 1.035140 | 1.035140 | 1.035140 | 1.035140 | 0
+2025.01.01 | 17:04 | 1.035140 | 1.035140 | 1.035070 | 1.035070 | 0
+2025.01.01 | 17:05 | 1.035140 | 1.035190 | 1.035070 | 1.035150 | 0
+LAST RECORDS:
+2025.12.31,16:55,1.174600,1.174640,1.174560,1.174590,0
+2025.12.31,16:56,1.174590,1.174590,1.174570,1.174580,0
+2025.12.31,16:57,1.174590,1.174590,1.174550,1.174550,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202601.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202601/DAT_MT_EURUSD_M1_202601.csv
+SIZE MB: 1.581
+INVENTORY ROWS: 30148
+FIRST RECORDS:
+2026.01.01 | 17:04 | 1.173870 | 1.174140 | 1.173870 | 1.174140 | 0
+2026.01.01 | 17:05 | 1.174140 | 1.174490 | 1.174140 | 1.174480 | 0
+2026.01.01 | 17:06 | 1.174490 | 1.174540 | 1.174490 | 1.174540 | 0
+2026.01.01 | 17:07 | 1.174550 | 1.174550 | 1.174490 | 1.174490 | 0
+LAST RECORDS:
+2026.01.30,16:56,1.185250,1.185370,1.185240,1.185330,0
+2026.01.30,16:57,1.185260,1.185290,1.185030,1.185090,0
+2026.01.30,16:58,1.185090,1.185100,1.184990,1.185000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202602.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202602/DAT_MT_EURUSD_M1_202602.csv
+SIZE MB: 1.506
+INVENTORY ROWS: 28702
+FIRST RECORDS:
+2026.02.01 | 17:00 | 1.184920 | 1.185300 | 1.184920 | 1.185300 | 0
+2026.02.01 | 17:01 | 1.185280 | 1.185280 | 1.185050 | 1.185050 | 0
+2026.02.01 | 17:03 | 1.185020 | 1.185030 | 1.185020 | 1.185030 | 0
+2026.02.01 | 17:04 | 1.185020 | 1.185070 | 1.184980 | 1.184990 | 0
+LAST RECORDS:
+2026.02.27,16:56,1.181210,1.181420,1.181210,1.181410,0
+2026.02.27,16:57,1.181430,1.181570,1.181250,1.181400,0
+2026.02.27,16:58,1.181410,1.181790,1.181270,1.181670,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202603.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202603/DAT_MT_EURUSD_M1_202603.csv
+SIZE MB: 1.677
+INVENTORY ROWS: 31978
+FIRST RECORDS:
+2026.03.01 | 17:00 | 1.177510 | 1.177510 | 1.176640 | 1.176690 | 0
+2026.03.01 | 17:01 | 1.176690 | 1.176690 | 1.176580 | 1.176670 | 0
+2026.03.01 | 17:02 | 1.176680 | 1.176690 | 1.176620 | 1.176620 | 0
+2026.03.01 | 17:03 | 1.176680 | 1.176680 | 1.176450 | 1.176550 | 0
+LAST RECORDS:
+2026.03.31,23:56,1.156120,1.156120,1.156000,1.156060,0
+2026.03.31,23:57,1.156060,1.156110,1.156050,1.156110,0
+2026.03.31,23:58,1.156110,1.156110,1.156050,1.156070,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202604.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202604/DAT_MT_EURUSD_M1_202604.csv
+SIZE MB: 1.654
+INVENTORY ROWS: 31530
+FIRST RECORDS:
+2026.04.01 | 00:00 | 1.156070 | 1.156070 | 1.155960 | 1.156020 | 0
+2026.04.01 | 00:01 | 1.156020 | 1.156030 | 1.155960 | 1.156020 | 0
+2026.04.01 | 00:02 | 1.156030 | 1.156030 | 1.156010 | 1.156010 | 0
+2026.04.01 | 00:03 | 1.156000 | 1.156060 | 1.155960 | 1.156020 | 0
+LAST RECORDS:
+2026.04.30,23:56,1.173150,1.173170,1.173060,1.173080,0
+2026.04.30,23:57,1.173060,1.173070,1.173060,1.173070,0
+2026.04.30,23:58,1.173060,1.173110,1.173050,1.173110,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202605.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202605/DAT_MT_EURUSD_M1_202605.csv
+SIZE MB: 1.55
+INVENTORY ROWS: 29544
+FIRST RECORDS:
+2026.05.01 | 00:00 | 1.173090 | 1.173100 | 1.173040 | 1.173070 | 0
+2026.05.01 | 00:01 | 1.173080 | 1.173110 | 1.173040 | 1.173040 | 0
+2026.05.01 | 00:02 | 1.173040 | 1.173090 | 1.173030 | 1.173030 | 0
+2026.05.01 | 00:03 | 1.173040 | 1.173050 | 1.172770 | 1.172940 | 0
+LAST RECORDS:
+2026.05.31,23:56,1.164380,1.164380,1.164350,1.164360,0
+2026.05.31,23:57,1.164360,1.164390,1.164350,1.164380,0
+2026.05.31,23:58,1.164360,1.164400,1.164340,1.164400,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202606.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202606/DAT_MT_EURUSD_M1_202606.csv
+SIZE MB: 1.653
+INVENTORY ROWS: 31519
+FIRST RECORDS:
+2026.06.01 | 00:00 | 1.164360 | 1.164410 | 1.164330 | 1.164410 | 0
+2026.06.01 | 00:01 | 1.164420 | 1.164480 | 1.164420 | 1.164450 | 0
+2026.06.01 | 00:02 | 1.164450 | 1.164460 | 1.164400 | 1.164410 | 0
+2026.06.01 | 00:03 | 1.164420 | 1.164470 | 1.164420 | 1.164450 | 0
+LAST RECORDS:
+2026.06.30,23:56,1.140240,1.140360,1.140240,1.140340,0
+2026.06.30,23:57,1.140360,1.140400,1.140330,1.140390,0
+2026.06.30,23:58,1.140400,1.140400,1.140370,1.140380,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202607.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202607/DAT_MT_EURUSD_M1_202607.csv
+SIZE MB: 1.707
+INVENTORY ROWS: 32536
+FIRST RECORDS:
+2026.07.01 | 00:00 | 1.140400 | 1.140420 | 1.140360 | 1.140390 | 0
+2026.07.01 | 00:01 | 1.140390 | 1.140440 | 1.140370 | 1.140420 | 0
+2026.07.01 | 00:02 | 1.140430 | 1.140430 | 1.140320 | 1.140320 | 0
+2026.07.01 | 00:03 | 1.140310 | 1.140330 | 1.140310 | 1.140330 | 0
+LAST RECORDS:
+2026.07.31,16:56,1.153670,1.154100,1.153050,1.153100,0
+2026.07.31,16:57,1.153110,1.153250,1.152950,1.153010,0
+2026.07.31,16:58,1.153030,1.153370,1.152830,1.152830,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202608.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202608/DAT_MT_EURUSD_M1_202608.csv
+SIZE MB: 1.6
+INVENTORY ROWS: 30495
+FIRST RECORDS:
+2026.08.02 | 17:00 | 1.154460 | 1.154470 | 1.154450 | 1.154450 | 0
+2026.08.02 | 17:01 | 1.154470 | 1.154680 | 1.154430 | 1.154680 | 0
+2026.08.02 | 17:02 | 1.154720 | 1.154720 | 1.154680 | 1.154690 | 0
+2026.08.02 | 17:03 | 1.154680 | 1.154710 | 1.154640 | 1.154660 | 0
+LAST RECORDS:
+2026.08.31,23:56,1.160660,1.160660,1.160600,1.160610,0
+2026.08.31,23:57,1.160620,1.160620,1.160600,1.160620,0
+2026.08.31,23:58,1.160610,1.160620,1.160560,1.160580,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202609.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202609/DAT_MT_EURUSD_M1_202609.csv
+SIZE MB: 1.653
+INVENTORY ROWS: 31505
+FIRST RECORDS:
+2026.09.01 | 00:00 | 1.160540 | 1.160610 | 1.160530 | 1.160600 | 0
+2026.09.01 | 00:01 | 1.160580 | 1.160620 | 1.160580 | 1.160600 | 0
+2026.09.01 | 00:02 | 1.160600 | 1.160620 | 1.160580 | 1.160620 | 0
+2026.09.01 | 00:03 | 1.160620 | 1.160670 | 1.160610 | 1.160650 | 0
+LAST RECORDS:
+2026.09.30,23:56,1.132740,1.132830,1.132740,1.132830,0
+2026.09.30,23:57,1.132830,1.132900,1.132820,1.132890,0
+2026.09.30,23:58,1.132860,1.132930,1.132840,1.132890,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202610.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202610/DAT_MT_EURUSD_M1_202610.csv
+SIZE MB: 1.635
+INVENTORY ROWS: 31169
+FIRST RECORDS:
+2026.10.01 | 00:00 | 1.132880 | 1.132950 | 1.132880 | 1.132890 | 0
+2026.10.01 | 00:01 | 1.132910 | 1.132960 | 1.132910 | 1.132950 | 0
+2026.10.01 | 00:02 | 1.132930 | 1.133060 | 1.132930 | 1.133030 | 0
+2026.10.01 | 00:03 | 1.133050 | 1.133080 | 1.132930 | 1.132930 | 0
+LAST RECORDS:
+2026.10.30,15:56,1.116270,1.116300,1.116030,1.116040,0
+2026.10.30,15:57,1.116050,1.116130,1.115910,1.116090,0
+2026.10.30,15:58,1.116090,1.116130,1.115840,1.115910,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_EURUSD_M1_202611.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202611/DAT_MT_EURUSD_M1_202611.csv
+SIZE MB: 0.753
+INVENTORY ROWS: 14362
+FIRST RECORDS:
+2026.11.01 | 17:04 | 1.115690 | 1.115690 | 1.115630 | 1.115630 | 0
+2026.11.01 | 17:05 | 1.114720 | 1.115520 | 1.114720 | 1.115520 | 0
+2026.11.01 | 17:06 | 1.115520 | 1.115520 | 1.115520 | 1.115520 | 0
+2026.11.01 | 17:07 | 1.115520 | 1.115520 | 1.115480 | 1.115480 | 0
+LAST RECORDS:
+2026.11.13,16:56,1.102260,1.102270,1.102200,1.102230,0
+2026.11.13,16:57,1.102220,1.102390,1.102200,1.102310,0
+2026.11.13,16:58,1.102380,1.102380,1.102060,1.102080,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_2020.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12020/DAT_MT_USDJPY_M1_2020.csv
+SIZE MB: 22.362
+INVENTORY ROWS: 372199
+FIRST RECORDS:
+2020.01.01 | 17:00 | 108.730000 | 108.730000 | 108.728000 | 108.728000 | 0
+2020.01.01 | 17:01 | 108.728000 | 108.730000 | 108.715000 | 108.715000 | 0
+2020.01.01 | 17:02 | 108.719000 | 108.724000 | 108.719000 | 108.724000 | 0
+2020.01.01 | 17:03 | 108.724000 | 108.725000 | 108.724000 | 108.725000 | 0
+LAST RECORDS:
+2020.12.31,16:56,103.297000,103.298000,103.293000,103.298000,0
+2020.12.31,16:57,103.296000,103.298000,103.294000,103.298000,0
+2020.12.31,16:58,103.298000,103.302000,103.296000,103.301000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_2021.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12021/DAT_MT_USDJPY_M1_2021.csv
+SIZE MB: 22.194
+INVENTORY ROWS: 369392
+FIRST RECORDS:
+2021.01.03 | 17:00 | 103.097000 | 103.160000 | 103.097000 | 103.160000 | 0
+2021.01.03 | 17:01 | 103.161000 | 103.161000 | 103.160000 | 103.161000 | 0
+2021.01.03 | 17:02 | 103.161000 | 103.197000 | 103.161000 | 103.197000 | 0
+2021.01.03 | 17:03 | 103.181000 | 103.186000 | 103.181000 | 103.182000 | 0
+LAST RECORDS:
+2021.12.31,16:56,115.091000,115.117000,115.091000,115.116000,0
+2021.12.31,16:57,115.113000,115.113000,115.101000,115.101000,0
+2021.12.31,16:58,115.101000,115.101000,115.101000,115.101000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_2022.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12022/DAT_MT_USDJPY_M1_2022.csv
+SIZE MB: 22.386
+INVENTORY ROWS: 372595
+FIRST RECORDS:
+2022.01.02 | 17:00 | 115.039000 | 115.040000 | 115.039000 | 115.040000 | 0
+2022.01.02 | 17:01 | 115.040000 | 115.040000 | 115.040000 | 115.040000 | 0
+2022.01.02 | 17:04 | 115.048000 | 115.048000 | 115.048000 | 115.048000 | 0
+2022.01.02 | 17:05 | 115.040000 | 115.041000 | 115.040000 | 115.041000 | 0
+LAST RECORDS:
+2022.12.30,16:56,131.109000,131.110000,131.069000,131.090000,0
+2022.12.30,16:57,131.090000,131.103000,131.081000,131.090000,0
+2022.12.30,16:58,131.097000,131.122000,131.089000,131.106000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_2023.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12023/DAT_MT_USDJPY_M1_2023.csv
+SIZE MB: 19.404
+INVENTORY ROWS: 322955
+FIRST RECORDS:
+2023.01.01 | 17:00 | 130.925000 | 130.925000 | 130.910000 | 130.921000 | 0
+2023.01.01 | 17:01 | 130.921000 | 130.962000 | 130.921000 | 130.960000 | 0
+2023.01.01 | 17:02 | 130.960000 | 130.960000 | 130.959000 | 130.959000 | 0
+2023.01.01 | 17:04 | 130.943000 | 130.943000 | 130.808000 | 130.820000 | 0
+LAST RECORDS:
+2023.12.29,16:56,141.042000,141.044000,141.004000,141.009000,0
+2023.12.29,16:57,141.013000,141.014000,141.005000,141.009000,0
+2023.12.29,16:58,141.009000,141.010000,140.979000,140.980000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_2024.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12024/DAT_MT_USDJPY_M1_2024.csv
+SIZE MB: 22.355
+INVENTORY ROWS: 372082
+FIRST RECORDS:
+2024.01.01 | 17:00 | 140.843000 | 140.852000 | 140.843000 | 140.852000 | 0
+2024.01.01 | 17:01 | 140.852000 | 140.852000 | 140.852000 | 140.852000 | 0
+2024.01.01 | 17:02 | 140.850000 | 140.850000 | 140.850000 | 140.850000 | 0
+2024.01.01 | 17:03 | 140.840000 | 140.840000 | 140.840000 | 140.840000 | 0
+LAST RECORDS:
+2024.12.31,16:56,157.219000,157.229000,157.196000,157.211000,0
+2024.12.31,16:57,157.216000,157.222000,157.206000,157.208000,0
+2024.12.31,16:58,157.209000,157.212000,157.193000,157.197000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_2025.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12025/DAT_MT_USDJPY_M1_2025.csv
+SIZE MB: 22.332
+INVENTORY ROWS: 371702
+FIRST RECORDS:
+2025.01.01 | 17:04 | 157.151000 | 157.183000 | 157.151000 | 157.183000 | 0
+2025.01.01 | 17:05 | 157.187000 | 157.210000 | 157.184000 | 157.205000 | 0
+2025.01.01 | 17:06 | 157.204000 | 157.212000 | 157.199000 | 157.205000 | 0
+2025.01.01 | 17:07 | 157.205000 | 157.205000 | 157.204000 | 157.204000 | 0
+LAST RECORDS:
+2025.12.31,16:55,156.683000,156.687000,156.676000,156.683000,0
+2025.12.31,16:56,156.683000,156.687000,156.678000,156.683000,0
+2025.12.31,16:57,156.683000,156.685000,156.668000,156.671000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202601.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202601/DAT_MT_USDJPY_M1_202601.csv
+SIZE MB: 1.81
+INVENTORY ROWS: 30127
+FIRST RECORDS:
+2026.01.01 | 17:04 | 156.501000 | 156.501000 | 156.501000 | 156.501000 | 0
+2026.01.01 | 17:05 | 156.629000 | 156.629000 | 156.629000 | 156.629000 | 0
+2026.01.01 | 17:06 | 156.515000 | 156.515000 | 156.515000 | 156.515000 | 0
+2026.01.01 | 17:07 | 156.532000 | 156.532000 | 156.532000 | 156.532000 | 0
+LAST RECORDS:
+2026.01.30,16:56,154.775000,154.789000,154.773000,154.785000,0
+2026.01.30,16:57,154.785000,154.787000,154.766000,154.766000,0
+2026.01.30,16:58,154.766000,154.766000,154.759000,154.761000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202602.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202602/DAT_MT_USDJPY_M1_202602.csv
+SIZE MB: 1.726
+INVENTORY ROWS: 28730
+FIRST RECORDS:
+2026.02.01 | 17:00 | 154.878000 | 154.898000 | 154.836000 | 154.845000 | 0
+2026.02.01 | 17:01 | 154.880000 | 154.880000 | 154.872000 | 154.872000 | 0
+2026.02.01 | 17:02 | 154.872000 | 154.873000 | 154.872000 | 154.872000 | 0
+2026.02.01 | 17:03 | 154.849000 | 154.872000 | 154.849000 | 154.872000 | 0
+LAST RECORDS:
+2026.02.27,16:56,156.125000,156.127000,156.091000,156.093000,0
+2026.02.27,16:57,156.092000,156.101000,156.073000,156.077000,0
+2026.02.27,16:58,156.077000,156.077000,156.033000,156.044000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202603.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202603/DAT_MT_USDJPY_M1_202603.csv
+SIZE MB: 1.918
+INVENTORY ROWS: 31930
+FIRST RECORDS:
+2026.03.01 | 17:00 | 155.948000 | 156.013000 | 155.948000 | 155.952000 | 0
+2026.03.01 | 17:01 | 155.951000 | 156.004000 | 155.951000 | 156.002000 | 0
+2026.03.01 | 17:02 | 155.999000 | 156.049000 | 155.998000 | 156.048000 | 0
+2026.03.01 | 17:03 | 156.039000 | 156.090000 | 156.039000 | 156.090000 | 0
+LAST RECORDS:
+2026.03.31,23:56,158.836000,158.859000,158.836000,158.844000,0
+2026.03.31,23:57,158.845000,158.845000,158.832000,158.835000,0
+2026.03.31,23:58,158.834000,158.853000,158.833000,158.845000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202604.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202604/DAT_MT_USDJPY_M1_202604.csv
+SIZE MB: 1.891
+INVENTORY ROWS: 31470
+FIRST RECORDS:
+2026.04.01 | 00:00 | 158.858000 | 158.871000 | 158.856000 | 158.857000 | 0
+2026.04.01 | 00:01 | 158.859000 | 158.869000 | 158.857000 | 158.857000 | 0
+2026.04.01 | 00:02 | 158.855000 | 158.858000 | 158.855000 | 158.856000 | 0
+2026.04.01 | 00:03 | 158.858000 | 158.875000 | 158.844000 | 158.874000 | 0
+LAST RECORDS:
+2026.04.30,23:56,157.163000,157.218000,157.161000,157.216000,0
+2026.04.30,23:57,157.219000,157.229000,157.213000,157.226000,0
+2026.04.30,23:58,157.226000,157.236000,157.200000,157.200000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202605.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202605/DAT_MT_USDJPY_M1_202605.csv
+SIZE MB: 1.806
+INVENTORY ROWS: 30053
+FIRST RECORDS:
+2026.05.01 | 00:00 | 157.184000 | 157.194000 | 157.177000 | 157.177000 | 0
+2026.05.01 | 00:01 | 157.169000 | 157.178000 | 157.163000 | 157.176000 | 0
+2026.05.01 | 00:02 | 157.177000 | 157.187000 | 157.171000 | 157.182000 | 0
+2026.05.01 | 00:03 | 157.181000 | 157.185000 | 157.124000 | 157.149000 | 0
+LAST RECORDS:
+2026.05.31,23:56,159.472000,159.477000,159.472000,159.475000,0
+2026.05.31,23:57,159.475000,159.476000,159.475000,159.475000,0
+2026.05.31,23:58,159.476000,159.480000,159.476000,159.478000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202606.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202606/DAT_MT_USDJPY_M1_202606.csv
+SIZE MB: 1.877
+INVENTORY ROWS: 31247
+FIRST RECORDS:
+2026.06.01 | 00:00 | 159.477000 | 159.477000 | 159.474000 | 159.477000 | 0
+2026.06.01 | 00:01 | 159.478000 | 159.478000 | 159.472000 | 159.473000 | 0
+2026.06.01 | 00:02 | 159.474000 | 159.478000 | 159.473000 | 159.478000 | 0
+2026.06.01 | 00:03 | 159.477000 | 159.478000 | 159.474000 | 159.476000 | 0
+LAST RECORDS:
+2026.06.30,23:56,162.808000,162.808000,162.803000,162.807000,0
+2026.06.30,23:57,162.808000,162.811000,162.793000,162.795000,0
+2026.06.30,23:58,162.795000,162.801000,162.794000,162.800000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202607.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202607/DAT_MT_USDJPY_M1_202607.csv
+SIZE MB: 1.961
+INVENTORY ROWS: 32640
+FIRST RECORDS:
+2026.07.01 | 00:00 | 162.796000 | 162.801000 | 162.795000 | 162.796000 | 0
+2026.07.01 | 00:01 | 162.797000 | 162.798000 | 162.789000 | 162.793000 | 0
+2026.07.01 | 00:02 | 162.792000 | 162.801000 | 162.792000 | 162.799000 | 0
+2026.07.01 | 00:03 | 162.797000 | 162.800000 | 162.794000 | 162.796000 | 0
+LAST RECORDS:
+2026.07.31,16:58,157.546000,157.598000,157.258000,157.435000,0
+2026.07.31,16:59,157.430000,157.430000,157.430000,157.430000,0
+2026.07.31,16:58,157.418000,157.430000,157.418000,157.430000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202608.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202608/DAT_MT_USDJPY_M1_202608.csv
+SIZE MB: 1.838
+INVENTORY ROWS: 30584
+FIRST RECORDS:
+2026.08.02 | 17:00 | 157.148000 | 157.152000 | 157.146000 | 157.152000 | 0
+2026.08.02 | 17:01 | 157.160000 | 157.168000 | 157.131000 | 157.168000 | 0
+2026.08.02 | 17:03 | 157.168000 | 157.178000 | 157.165000 | 157.168000 | 0
+2026.08.02 | 17:04 | 157.168000 | 157.206000 | 157.130000 | 157.155000 | 0
+LAST RECORDS:
+2026.08.31,23:56,159.799000,159.804000,159.796000,159.804000,0
+2026.08.31,23:57,159.803000,159.805000,159.800000,159.804000,0
+2026.08.31,23:58,159.802000,159.807000,159.802000,159.803000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202609.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202609/DAT_MT_USDJPY_M1_202609.csv
+SIZE MB: 1.899
+INVENTORY ROWS: 31610
+FIRST RECORDS:
+2026.09.01 | 00:00 | 159.807000 | 159.807000 | 159.801000 | 159.801000 | 0
+2026.09.01 | 00:01 | 159.803000 | 159.809000 | 159.802000 | 159.809000 | 0
+2026.09.01 | 00:02 | 159.807000 | 159.807000 | 159.802000 | 159.803000 | 0
+2026.09.01 | 00:03 | 159.804000 | 159.808000 | 159.803000 | 159.806000 | 0
+LAST RECORDS:
+2026.09.30,23:56,158.144000,158.145000,158.120000,158.121000,0
+2026.09.30,23:57,158.119000,158.120000,158.094000,158.094000,0
+2026.09.30,23:58,158.095000,158.100000,158.082000,158.087000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202610.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202610/DAT_MT_USDJPY_M1_202610.csv
+SIZE MB: 1.874
+INVENTORY ROWS: 31198
+FIRST RECORDS:
+2026.10.01 | 00:00 | 158.108000 | 158.139000 | 158.104000 | 158.136000 | 0
+2026.10.01 | 00:01 | 158.135000 | 158.140000 | 158.132000 | 158.134000 | 0
+2026.10.01 | 00:02 | 158.134000 | 158.158000 | 158.131000 | 158.157000 | 0
+2026.10.01 | 00:03 | 158.156000 | 158.172000 | 158.151000 | 158.170000 | 0
+LAST RECORDS:
+2026.10.30,15:56,157.539000,157.570000,157.532000,157.563000,0
+2026.10.30,15:57,157.561000,157.579000,157.555000,157.567000,0
+2026.10.30,15:58,157.566000,157.579000,157.554000,157.574000,0
+
+=================================================================
+SOURCE: HISTDATA
+FILE: DAT_MT_USDJPY_M1_202611.csv
+PATH: /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202611/DAT_MT_USDJPY_M1_202611.csv
+SIZE MB: 0.863
+INVENTORY ROWS: 14363
+FIRST RECORDS:
+2026.11.01 | 17:01 | 157.439000 | 157.439000 | 157.439000 | 157.439000 | 0
+2026.11.01 | 17:02 | 157.449000 | 157.449000 | 157.449000 | 157.449000 | 0
+2026.11.01 | 17:03 | 157.444000 | 157.448000 | 157.444000 | 157.447000 | 0
+2026.11.01 | 17:04 | 157.446000 | 157.446000 | 157.446000 | 157.446000 | 0
+LAST RECORDS:
+2026.11.13,16:56,159.688000,159.689000,159.668000,159.671000,0
+2026.11.13,16:57,159.671000,159.694000,159.670000,159.682000,0
+2026.11.13,16:58,159.683000,159.705000,159.683000,159.697000,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDCAD/m1_bars.csv
+SIZE MB: 45.93
+INVENTORY ROWS: 780351
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:18:00Z | 0.99317 | 0.99326 | 0.99313 | 0.99323 | 243 | 1 | 0
+2026-09-04T01:19:00Z | 0.99323 | 0.99334 | 0.99321 | 0.99331 | 245 | 1 | 0
+2026-09-04T01:20:00Z | 0.99331 | 0.99341 | 0.99323 | 0.99325 | 319 | 0 | 0
+LAST RECORDS:
+2026-11-27T21:57:00Z,0.94670,0.94679,0.94640,0.94659,508,63,0
+2026-11-27T21:58:00Z,0.94659,0.94727,0.94600,0.94620,223,4,0
+2026-11-27T21:59:00Z,0.94620,0.94730,0.94586,0.94725,170,4,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDCAD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:14Z | AUDCAD | 5 | 0.00001000 | 0.00001000 | 0.691960 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:14Z,AUDCAD,5,0.00001000,0.00001000,0.691960,100000.0000,0.0100,500.0000,0.0100,0,1,AUD,CAD,AUD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDCAD/ticks.csv
+SIZE MB: 0.544
+INVENTORY ROWS: 10011
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:25.075Z | 0.94149 | 0.94157 | 0.00000 | 0 | 1026
+2026-12-10T13:59:25.266Z | 0.94150 | 0.94157 | 0.00000 | 0 | 1026
+2026-12-10T13:59:25.357Z | 0.94149 | 0.94157 | 0.00000 | 0 | 1026
+LAST RECORDS:
+2026-12-17T14:07:57.286Z,0.92807,0.92813,0.00000,0,1026
+2026-12-17T14:07:57.599Z,0.92806,0.92813,0.00000,0,1026
+2026-12-17T14:07:57.838Z,0.92806,0.92812,0.00000,0,1028
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDJPY/m1_bars.csv
+SIZE MB: 64.78
+INVENTORY ROWS: 1100025
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:21:00Z | 112.165 | 112.177 | 112.152 | 112.169 | 172 | 0 | 0
+2026-09-04T01:22:00Z | 112.169 | 112.175 | 112.141 | 112.156 | 175 | 0 | 0
+2026-09-04T01:23:00Z | 112.156 | 112.160 | 112.141 | 112.160 | 165 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:10:00Z,103.672,103.684,103.649,103.670,453,2,0
+2026-12-17T14:11:00Z,103.666,103.669,103.637,103.651,419,2,0
+2026-12-17T14:12:00Z,103.651,103.656,103.597,103.617,453,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDJPY/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:10:36Z | AUDJPY | 3 | 0.00100000 | 0.00100000 | 0.619452 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:10:36Z,AUDJPY,3,0.00100000,0.00100000,0.619452,100000.0000,0.0100,500.0000,0.0100,0,1,AUD,JPY,AUD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDJPY/ticks.csv
+SIZE MB: 0.727
+INVENTORY ROWS: 13868
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:23.020Z | 106.007 | 106.012 | 0.000 | 0 | 1026
+2026-12-10T13:59:23.215Z | 106.006 | 106.012 | 0.000 | 0 | 1026
+2026-12-10T13:59:23.225Z | 106.005 | 106.012 | 0.000 | 0 | 1026
+LAST RECORDS:
+2026-12-17T14:13:14.326Z,103.617,103.622,0.000,0,1026
+2026-12-17T14:13:14.338Z,103.618,103.622,0.000,0,1026
+2026-12-17T14:13:14.338Z,103.618,103.624,0.000,0,1028
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDNZD/m1_bars.csv
+SIZE MB: 47.39
+INVENTORY ROWS: 807020
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:21:00Z | 1.22359 | 1.22393 | 1.22358 | 1.22391 | 301 | 0 | 0
+2026-09-04T01:22:00Z | 1.22391 | 1.22395 | 1.22360 | 1.22362 | 253 | 0 | 0
+2026-09-04T01:23:00Z | 1.22362 | 1.22369 | 1.22359 | 1.22368 | 210 | 1 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,1.20663,1.20669,1.20651,1.20653,79,3,0
+2026-12-17T14:06:00Z,1.20653,1.20657,1.20647,1.20655,63,3,0
+2026-12-17T14:07:00Z,1.20655,1.20669,1.20651,1.20665,87,3,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDNZD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:14Z | AUDNZD | 5 | 0.00001000 | 0.00001000 | 0.532260 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:14Z,AUDNZD,5,0.00001000,0.00001000,0.532260,100000.0000,0.0100,500.0000,0.0100,0,1,AUD,NZD,AUD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDNZD/ticks.csv
+SIZE MB: 0.185
+INVENTORY ROWS: 3405
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:25.216Z | 1.21674 | 1.21678 | 0.00000 | 0 | 1026
+2026-12-10T13:59:25.451Z | 1.21674 | 1.21679 | 0.00000 | 0 | 1028
+2026-12-10T13:59:25.560Z | 1.21674 | 1.21680 | 0.00000 | 0 | 1028
+LAST RECORDS:
+2026-12-17T14:07:56.600Z,1.20665,1.20671,0.00000,0,1026
+2026-12-17T14:07:56.883Z,1.20665,1.20673,0.00000,0,1028
+2026-12-17T14:07:56.901Z,1.20667,1.20673,0.00000,0,1026
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDUSD/m1_bars.csv
+SIZE MB: 58.424
+INVENTORY ROWS: 1000023
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:20:00Z | 0.72020 | 0.72028 | 0.72011 | 0.72012 | 143 | 0 | 0
+2026-09-04T01:21:00Z | 0.72012 | 0.72012 | 0.72005 | 0.72010 | 108 | 0 | 0
+2026-09-04T01:22:00Z | 0.72010 | 0.72031 | 0.72010 | 0.72030 | 173 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,0.64230,0.64232,0.64219,0.64228,144,2,0
+2026-12-17T14:06:00Z,0.64228,0.64233,0.64215,0.64225,155,2,0
+2026-12-17T14:07:00Z,0.64225,0.64230,0.64214,0.64226,229,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDUSD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:07Z | AUDUSD | 5 | 0.00001000 | 0.00001000 | 1.000000 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:07Z,AUDUSD,5,0.00001000,0.00001000,1.000000,100000.0000,0.0100,500.0000,0.0100,0,1,AUD,USD,AUD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDUSD/ticks.csv
+SIZE MB: 0.349
+INVENTORY ROWS: 6423
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:20.563Z | 0.65727 | 0.65731 | 0.00000 | 0 | 1026
+2026-12-10T13:59:20.942Z | 0.65727 | 0.65730 | 0.00000 | 0 | 1028
+2026-12-10T13:59:21.067Z | 0.65728 | 0.65730 | 0.00000 | 0 | 1026
+LAST RECORDS:
+2026-12-17T14:07:57.046Z,0.64228,0.64232,0.00000,0,1030
+2026-12-17T14:07:57.085Z,0.64229,0.64233,0.00000,0,1030
+2026-12-17T14:07:57.609Z,0.64228,0.64232,0.00000,0,1030
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/CADJPY/m1_bars.csv
+SIZE MB: 52.819
+INVENTORY ROWS: 900022
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:24:00Z | 112.896 | 112.947 | 112.896 | 112.942 | 243 | 0 | 0
+2026-09-04T01:25:00Z | 112.942 | 112.954 | 112.913 | 112.915 | 127 | 0 | 0
+2026-09-04T01:26:00Z | 112.915 | 112.918 | 112.903 | 112.912 | 112 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,111.633,111.640,111.617,111.622,354,4,0
+2026-12-17T14:06:00Z,111.622,111.646,111.617,111.646,229,3,0
+2026-12-17T14:07:00Z,111.646,111.694,111.646,111.691,200,3,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/CADJPY/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:13Z | CADJPY | 3 | 0.00100000 | 0.00100000 | 0.619671 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:13Z,CADJPY,3,0.00100000,0.00100000,0.619671,100000.0000,0.0100,500.0000,0.0100,0,1,CAD,JPY,CAD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/CADJPY/ticks.csv
+SIZE MB: 0.604
+INVENTORY ROWS: 11510
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:24.051Z | 112.585 | 112.593 | 0.000 | 0 | 1028
+2026-12-10T13:59:24.251Z | 112.585 | 112.594 | 0.000 | 0 | 1028
+2026-12-10T13:59:24.336Z | 112.584 | 112.594 | 0.000 | 0 | 1026
+LAST RECORDS:
+2026-12-17T14:07:57.776Z,111.692,111.700,0.000,0,1026
+2026-12-17T14:07:57.881Z,111.692,111.699,0.000,0,1028
+2026-12-17T14:07:58.180Z,111.691,111.699,0.000,0,1026
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURAUD/m1_bars.csv
+SIZE MB: 53.008
+INVENTORY ROWS: 900025
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:43:00Z | 1.61418 | 1.61427 | 1.61402 | 1.61406 | 172 | 0 | 0
+2026-09-04T01:44:00Z | 1.61406 | 1.61427 | 1.61403 | 1.61414 | 231 | 0 | 0
+2026-09-04T01:45:00Z | 1.61414 | 1.61430 | 1.61410 | 1.61425 | 226 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:10:00Z,1.66484,1.66513,1.66472,1.66475,223,2,0
+2026-12-17T14:11:00Z,1.66475,1.66503,1.66466,1.66497,197,2,0
+2026-12-17T14:12:00Z,1.66497,1.66524,1.66495,1.66508,244,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURAUD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:10:38Z | EURAUD | 5 | 0.00001000 | 0.00001000 | 0.642160 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:10:38Z,EURAUD,5,0.00001000,0.00001000,0.642160,100000.0000,0.0100,500.0000,0.0100,0,1,EUR,AUD,EUR
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURAUD/ticks.csv
+SIZE MB: 0.613
+INVENTORY ROWS: 11285
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:26.032Z | 1.64907 | 1.64912 | 0.00000 | 0 | 1030
+2026-12-10T13:59:26.233Z | 1.64908 | 1.64914 | 0.00000 | 0 | 1030
+2026-12-10T13:59:26.434Z | 1.64907 | 1.64912 | 0.00000 | 0 | 1030
+LAST RECORDS:
+2026-12-17T14:13:14.187Z,1.66528,1.66533,0.00000,0,1030
+2026-12-17T14:13:14.205Z,1.66528,1.66534,0.00000,0,1028
+2026-12-17T14:13:14.326Z,1.66529,1.66534,0.00000,0,1026
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCAD/m1_bars.csv
+SIZE MB: 5.872
+INVENTORY ROWS: 100003
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-11T01:13:00Z | 1.60671 | 1.60675 | 1.60666 | 1.60672 | 61 | 0 | 0
+2026-09-11T01:14:00Z | 1.60672 | 1.60678 | 1.60665 | 1.60666 | 65 | 0 | 0
+2026-09-11T01:15:00Z | 1.60666 | 1.60668 | 1.60660 | 1.60660 | 33 | 3 | 0
+LAST RECORDS:
+2026-12-17T14:10:00Z,1.54520,1.54542,1.54508,1.54513,209,2,0
+2026-12-17T14:11:00Z,1.54513,1.54516,1.54491,1.54505,177,2,0
+2026-12-17T14:12:00Z,1.54505,1.54509,1.54477,1.54504,414,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCAD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:10:39Z | EURCAD | 5 | 0.00001000 | 0.00001000 | 0.691812 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:10:39Z,EURCAD,5,0.00001000,0.00001000,0.691812,100000.0000,0.0100,500.0000,0.0100,0,1,EUR,CAD,EUR
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCAD/ticks.csv
+SIZE MB: 0.06
+INVENTORY ROWS: 1095
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-17T14:10:47.230Z | 1.54522 | 1.54526 | 0.00000 | 0 | 1028
+2026-12-17T14:10:47.241Z | 1.54522 | 1.54527 | 0.00000 | 0 | 1028
+2026-12-17T14:10:47.668Z | 1.54522 | 1.54528 | 0.00000 | 0 | 1028
+LAST RECORDS:
+2026-12-17T14:13:14.256Z,1.54509,1.54511,0.00000,0,1030
+2026-12-17T14:13:14.292Z,1.54510,1.54512,0.00000,0,1030
+2026-12-17T14:13:14.308Z,1.54511,1.54513,0.00000,0,1030
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCHF/m1_bars.csv
+SIZE MB: 40.966
+INVENTORY ROWS: 700020
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:43:00Z | 0.93929 | 0.93931 | 0.93922 | 0.93925 | 43 | 0 | 0
+2026-09-04T01:44:00Z | 0.93925 | 0.93930 | 0.93925 | 0.93928 | 80 | 0 | 0
+2026-09-04T01:45:00Z | 0.93928 | 0.93931 | 0.93925 | 0.93926 | 49 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:04:00Z,0.93079,0.93081,0.93047,0.93062,199,2,0
+2026-12-17T14:05:00Z,0.93062,0.93090,0.93060,0.93090,240,2,0
+2026-12-17T14:06:00Z,0.93090,0.93093,0.93069,0.93069,227,3,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCHF/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:07:09Z | EURCHF | 5 | 0.00001000 | 0.00001000 | 1.149095 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:07:09Z,EURCHF,5,0.00001000,0.00001000,1.149095,100000.0000,0.0100,500.0000,0.0100,0,1,EUR,CHF,EUR
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCHF/ticks.csv
+SIZE MB: 0.363
+INVENTORY ROWS: 6683
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:27.119Z | 0.93209 | 0.93215 | 0.00000 | 0 | 1026
+2026-12-10T13:59:27.129Z | 0.93209 | 0.93214 | 0.00000 | 0 | 1028
+2026-12-10T13:59:27.210Z | 0.93208 | 0.93214 | 0.00000 | 0 | 1026
+LAST RECORDS:
+2026-12-17T14:07:58.175Z,0.93053,0.93058,0.00000,0,1026
+2026-12-17T14:07:58.204Z,0.93054,0.93058,0.00000,0,1026
+2026-12-17T14:07:58.365Z,0.93053,0.93058,0.00000,0,1026
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURGBP/m1_bars.csv
+SIZE MB: 52.512
+INVENTORY ROWS: 900023
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:10:00Z | 0.85963 | 0.85965 | 0.85961 | 0.85961 | 77 | 2 | 0
+2026-09-04T01:11:00Z | 0.85961 | 0.85963 | 0.85960 | 0.85961 | 49 | 1 | 0
+2026-09-04T01:12:00Z | 0.85961 | 0.85962 | 0.85957 | 0.85959 | 101 | 1 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,0.83909,0.83921,0.83902,0.83921,172,2,0
+2026-12-17T14:06:00Z,0.83920,0.83920,0.83905,0.83906,153,2,0
+2026-12-17T14:07:00Z,0.83906,0.83908,0.83888,0.83897,202,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURGBP/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:10Z | EURGBP | 5 | 0.00001000 | 0.00001000 | 1.274440 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:10Z,EURGBP,5,0.00001000,0.00001000,1.274440,100000.0000,0.0100,500.0000,0.0100,0,1,EUR,GBP,EUR
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURGBP/ticks.csv
+SIZE MB: 0.369
+INVENTORY ROWS: 6785
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:21.344Z | 0.83371 | 0.83375 | 0.00000 | 0 | 1030
+2026-12-10T13:59:21.451Z | 0.83371 | 0.83376 | 0.00000 | 0 | 1028
+2026-12-10T13:59:21.533Z | 0.83372 | 0.83376 | 0.00000 | 0 | 1026
+LAST RECORDS:
+2026-12-17T14:07:57.669Z,0.83897,0.83899,0.00000,0,1026
+2026-12-17T14:07:57.731Z,0.83896,0.83899,0.00000,0,1026
+2026-12-17T14:07:57.828Z,0.83897,0.83900,0.00000,0,1030
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURJPY/m1_bars.csv
+SIZE MB: 52.975
+INVENTORY ROWS: 900023
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:47:00Z | 181.098 | 181.126 | 181.035 | 181.039 | 366 | 0 | 0
+2026-09-04T01:48:00Z | 181.037 | 181.068 | 180.999 | 181.067 | 564 | 0 | 0
+2026-09-04T01:49:00Z | 181.067 | 181.106 | 181.053 | 181.083 | 394 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,172.493,172.535,172.481,172.531,307,2,0
+2026-12-17T14:06:00Z,172.531,172.566,172.519,172.544,292,2,0
+2026-12-17T14:07:00Z,172.545,172.580,172.530,172.578,321,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURJPY/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:11Z | EURJPY | 3 | 0.00100000 | 0.00100000 | 0.619629 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:11Z,EURJPY,3,0.00100000,0.00100000,0.619629,100000.0000,0.0100,500.0000,0.0100,0,1,EUR,JPY,EUR
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURJPY/ticks.csv
+SIZE MB: 0.648
+INVENTORY ROWS: 12359
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:21.224Z | 174.813 | 174.818 | 0.000 | 0 | 1028
+2026-12-10T13:59:21.319Z | 174.814 | 174.818 | 0.000 | 0 | 1026
+2026-12-10T13:59:21.391Z | 174.813 | 174.818 | 0.000 | 0 | 1026
+LAST RECORDS:
+2026-12-17T14:07:57.942Z,172.580,172.582,0.000,0,1028
+2026-12-17T14:07:57.957Z,172.578,172.582,0.000,0,1026
+2026-12-17T14:07:58.159Z,172.576,172.580,0.000,0,1030
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURUSD/m1_bars.csv
+SIZE MB: 206.335
+INVENTORY ROWS: 3478440
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-12-01T21:08:00Z | 1.08568 | 1.08570 | 1.08562 | 1.08562 | 31 | 2 | 0
+2026-12-01T21:09:00Z | 1.08562 | 1.08563 | 1.08557 | 1.08561 | 35 | 2 | 0
+2026-12-01T21:10:00Z | 1.08561 | 1.08564 | 1.08556 | 1.08558 | 25 | 2 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,1.06924,1.06962,1.06916,1.06958,260,2,0
+2026-12-17T14:06:00Z,1.06957,1.06961,1.06944,1.06949,178,2,0
+2026-12-17T14:07:00Z,1.06950,1.06954,1.06920,1.06926,152,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURUSD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:02Z | EURUSD | 5 | 0.00001000 | 0.00001000 | 1.000000 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:02Z,EURUSD,5,0.00001000,0.00001000,1.000000,100000.0000,0.0100,500.0000,0.0100,0,1,EUR,USD,EUR
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURUSD/ticks.csv
+SIZE MB: 3.042
+INVENTORY ROWS: 55935
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-07T08:31:00.121Z | 1.08494 | 1.08498 | 0.00000 | 0 | 1026
+2026-12-07T08:31:01.490Z | 1.08494 | 1.08497 | 0.00000 | 0 | 1028
+2026-12-07T08:31:01.686Z | 1.08494 | 1.08498 | 0.00000 | 0 | 1028
+LAST RECORDS:
+2026-12-17T14:07:57.004Z,1.06925,1.06928,0.00000,0,1026
+2026-12-17T14:07:57.023Z,1.06925,1.06929,0.00000,0,1028
+2026-12-17T14:07:57.045Z,1.06926,1.06929,0.00000,0,1026
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPAUD/m1_bars.csv
+SIZE MB: 41.33
+INVENTORY ROWS: 700021
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:34:00Z | 1.87834 | 1.87838 | 1.87816 | 1.87835 | 142 | 3 | 0
+2026-09-04T01:35:00Z | 1.87835 | 1.87848 | 1.87834 | 1.87836 | 182 | 2 | 0
+2026-09-04T01:36:00Z | 1.87836 | 1.87838 | 1.87827 | 1.87829 | 73 | 3 | 0
+LAST RECORDS:
+2026-12-17T13:59:00Z,1.98460,1.98461,1.98404,1.98408,252,3,0
+2026-12-17T14:00:00Z,1.98408,1.98436,1.98407,1.98423,351,2,0
+2026-12-17T14:06:00Z,1.98428,1.98480,1.98422,1.98454,335,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPAUD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:07:08Z | GBPAUD | 5 | 0.00001000 | 0.00001000 | 0.642230 | 100000.0000 | 0.0100 | 35.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:07:08Z,GBPAUD,5,0.00001000,0.00001000,0.642230,100000.0000,0.0100,35.0000,0.0100,0,1,GBP,AUD,GBP
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPAUD/ticks.csv
+SIZE MB: 0.601
+INVENTORY ROWS: 11057
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:26.044Z | 1.97782 | 1.97793 | 0.00000 | 0 | 1030
+2026-12-10T13:59:26.063Z | 1.97783 | 1.97793 | 0.00000 | 0 | 1026
+2026-12-10T13:59:26.094Z | 1.97782 | 1.97793 | 0.00000 | 0 | 1026
+LAST RECORDS:
+2026-12-17T14:07:57.701Z,1.98423,1.98433,0.00000,0,1028
+2026-12-17T14:07:57.790Z,1.98423,1.98434,0.00000,0,1028
+2026-12-17T14:07:57.867Z,1.98424,1.98434,0.00000,0,1026
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPJPY/m1_bars.csv
+SIZE MB: 58.94
+INVENTORY ROWS: 1000026
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:28:00Z | 210.708 | 210.753 | 210.705 | 210.722 | 423 | 0 | 0
+2026-09-04T01:29:00Z | 210.722 | 210.794 | 210.719 | 210.792 | 387 | 0 | 0
+2026-09-04T01:30:00Z | 210.792 | 210.853 | 210.782 | 210.852 | 303 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:10:00Z,205.696,205.728,205.666,205.672,253,2,0
+2026-12-17T14:11:00Z,205.672,205.708,205.618,205.689,260,3,0
+2026-12-17T14:12:00Z,205.689,205.695,205.623,205.658,318,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPJPY/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:10:50Z | GBPJPY | 3 | 0.00100000 | 0.00100000 | 0.619441 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:10:50Z,GBPJPY,3,0.00100000,0.00100000,0.619441,100000.0000,0.0100,500.0000,0.0100,0,1,GBP,JPY,GBP
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPJPY/ticks.csv
+SIZE MB: 0.437
+INVENTORY ROWS: 8331
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:22.312Z | 209.663 | 209.674 | 0.000 | 0 | 1028
+2026-12-10T13:59:22.323Z | 209.665 | 209.674 | 0.000 | 0 | 1026
+2026-12-10T13:59:22.333Z | 209.665 | 209.676 | 0.000 | 0 | 1028
+LAST RECORDS:
+2026-12-17T14:13:14.327Z,205.679,205.690,0.000,0,1028
+2026-12-17T14:13:14.338Z,205.681,205.690,0.000,0,1026
+2026-12-17T14:13:14.348Z,205.683,205.692,0.000,0,1030
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPUSD/m1_bars.csv
+SIZE MB: 58.761
+INVENTORY ROWS: 1000023
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2024-05-15T19:02:00Z | 1.26819 | 1.26835 | 1.26819 | 1.26830 | 26 | 4 | 0
+2024-05-15T19:03:00Z | 1.26830 | 1.26830 | 1.26819 | 1.26820 | 16 | 4 | 0
+2024-05-15T19:04:00Z | 1.26821 | 1.26823 | 1.26820 | 1.26821 | 9 | 5 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,1.27428,1.27454,1.27409,1.27452,355,2,0
+2026-12-17T14:06:00Z,1.27452,1.27472,1.27440,1.27462,257,2,0
+2026-12-17T14:07:00Z,1.27462,1.27470,1.27440,1.27448,234,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPUSD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:03Z | GBPUSD | 5 | 0.00001000 | 0.00001000 | 1.000000 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:03Z,GBPUSD,5,0.00001000,0.00001000,1.000000,100000.0000,0.0100,500.0000,0.0100,0,1,GBP,USD,GBP
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPUSD/ticks.csv
+SIZE MB: 0.458
+INVENTORY ROWS: 8420
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:16.084Z | 1.30014 | 1.30018 | 0.00000 | 0 | 1030
+2026-12-10T13:59:16.813Z | 1.30013 | 1.30017 | 0.00000 | 0 | 1030
+2026-12-10T13:59:16.822Z | 1.30014 | 1.30018 | 0.00000 | 0 | 1030
+LAST RECORDS:
+2026-12-17T14:07:57.450Z,1.27449,1.27453,0.00000,0,1030
+2026-12-17T14:07:57.639Z,1.27448,1.27452,0.00000,0,1030
+2026-12-17T14:07:57.721Z,1.27449,1.27453,0.00000,0,1030
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDJPY/m1_bars.csv
+SIZE MB: 49.533
+INVENTORY ROWS: 900022
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:34:00Z | 91.742 | 91.754 | 91.727 | 91.753 | 90 | 0 | 0
+2026-09-04T01:35:00Z | 91.753 | 91.753 | 91.710 | 91.721 | 116 | 1 | 0
+2026-09-04T01:36:00Z | 91.721 | 91.739 | 91.720 | 91.731 | 76 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,85.870,85.872,85.856,85.864,54,4,0
+2026-12-17T14:06:00Z,85.864,85.878,85.862,85.872,51,3,0
+2026-12-17T14:07:00Z,85.872,85.906,85.870,85.904,55,4,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDJPY/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:12Z | NZDJPY | 3 | 0.00100000 | 0.00100000 | 0.619671 | 100000.0000 | 0.1000 | 100.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:12Z,NZDJPY,3,0.00100000,0.00100000,0.619671,100000.0000,0.1000,100.0000,0.0100,0,1,NZD,JPY,NZD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDJPY/ticks.csv
+SIZE MB: 0.339
+INVENTORY ROWS: 6705
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:23.172Z | 87.121 | 87.129 | 0.000 | 0 | 1026
+2026-12-10T13:59:23.202Z | 87.121 | 87.128 | 0.000 | 0 | 1028
+2026-12-10T13:59:23.214Z | 87.120 | 87.129 | 0.000 | 0 | 1030
+LAST RECORDS:
+2026-12-17T14:07:57.609Z,85.904,85.912,0.000,0,1028
+2026-12-17T14:07:57.625Z,85.906,85.912,0.000,0,1026
+2026-12-17T14:07:57.790Z,85.904,85.912,0.000,0,1026
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDUSD/m1_bars.csv
+SIZE MB: 52.511
+INVENTORY ROWS: 900023
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:09:00Z | 0.58838 | 0.58842 | 0.58831 | 0.58834 | 146 | 0 | 0
+2026-09-04T01:10:00Z | 0.58833 | 0.58841 | 0.58832 | 0.58839 | 175 | 0 | 0
+2026-09-04T01:11:00Z | 0.58841 | 0.58841 | 0.58833 | 0.58839 | 146 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,0.53230,0.53234,0.53221,0.53231,252,2,0
+2026-12-17T14:06:00Z,0.53230,0.53233,0.53221,0.53228,197,2,0
+2026-12-17T14:07:00Z,0.53228,0.53230,0.53220,0.53226,216,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDUSD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:09Z | NZDUSD | 5 | 0.00001000 | 0.00001000 | 1.000000 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:09Z,NZDUSD,5,0.00001000,0.00001000,1.000000,100000.0000,0.0100,500.0000,0.0100,0,1,NZD,USD,NZD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDUSD/ticks.csv
+SIZE MB: 0.462
+INVENTORY ROWS: 8496
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:20.037Z | 0.54018 | 0.54023 | 0.00000 | 0 | 1026
+2026-12-10T13:59:20.947Z | 0.54019 | 0.54023 | 0.00000 | 0 | 1026
+2026-12-10T13:59:21.279Z | 0.54019 | 0.54024 | 0.00000 | 0 | 1028
+LAST RECORDS:
+2026-12-17T14:07:57.111Z,0.53226,0.53231,0.00000,0,1028
+2026-12-17T14:07:57.135Z,0.53226,0.53230,0.00000,0,1028
+2026-12-17T14:07:57.194Z,0.53226,0.53229,0.00000,0,1028
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCAD/m1_bars.csv
+SIZE MB: 58.615
+INVENTORY ROWS: 1000023
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2026-09-04T01:12:00Z | 1.37914 | 1.37916 | 1.37908 | 1.37914 | 148 | 0 | 0
+2026-09-04T01:13:00Z | 1.37914 | 1.37916 | 1.37908 | 1.37909 | 134 | 0 | 0
+2026-09-04T01:14:00Z | 1.37909 | 1.37909 | 1.37899 | 1.37903 | 113 | 0 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,1.44523,1.44532,1.44513,1.44519,367,2,0
+2026-12-17T14:06:00Z,1.44519,1.44539,1.44511,1.44511,309,2,0
+2026-12-17T14:07:00Z,1.44511,1.44527,1.44499,1.44516,281,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCAD/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:06Z | USDCAD | 5 | 0.00001000 | 0.00001000 | 0.691941 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:06Z,USDCAD,5,0.00001000,0.00001000,0.691941,100000.0000,0.0100,500.0000,0.0100,0,1,USD,CAD,USD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCAD/ticks.csv
+SIZE MB: 0.578
+INVENTORY ROWS: 10624
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:19.029Z | 1.43256 | 1.43261 | 0.00000 | 0 | 1028
+2026-12-10T13:59:19.158Z | 1.43256 | 1.43260 | 0.00000 | 0 | 1028
+2026-12-10T13:59:19.189Z | 1.43256 | 1.43261 | 0.00000 | 0 | 1028
+LAST RECORDS:
+2026-12-17T14:07:57.468Z,1.44515,1.44519,0.00000,0,1030
+2026-12-17T14:07:57.518Z,1.44514,1.44518,0.00000,0,1030
+2026-12-17T14:07:57.572Z,1.44515,1.44519,0.00000,0,1030
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCHF/m1_bars.csv
+SIZE MB: 58.504
+INVENTORY ROWS: 1000023
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2024-05-15T17:51:00Z | 0.90361 | 0.90369 | 0.90355 | 0.90358 | 27 | 1 | 0
+2024-05-15T17:52:00Z | 0.90358 | 0.90358 | 0.90339 | 0.90348 | 26 | 2 | 0
+2024-05-15T17:53:00Z | 0.90348 | 0.90350 | 0.90343 | 0.90344 | 20 | 3 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,0.87035,0.87051,0.87027,0.87030,263,2,0
+2026-12-17T14:06:00Z,0.87030,0.87041,0.87019,0.87019,278,2,0
+2026-12-17T14:07:00Z,0.87019,0.87026,0.87010,0.87024,358,0,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCHF/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:05Z | USDCHF | 5 | 0.00001000 | 0.00001000 | 1.149042 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:05Z,USDCHF,5,0.00001000,0.00001000,1.149042,100000.0000,0.0100,500.0000,0.0100,0,1,USD,CHF,USD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCHF/ticks.csv
+SIZE MB: 0.542
+INVENTORY ROWS: 9966
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:19.108Z | 0.85987 | 0.85991 | 0.00000 | 0 | 1028
+2026-12-10T13:59:19.184Z | 0.85986 | 0.85991 | 0.00000 | 0 | 1026
+2026-12-10T13:59:19.188Z | 0.85987 | 0.85991 | 0.00000 | 0 | 1026
+LAST RECORDS:
+2026-12-17T14:07:57.417Z,0.87024,0.87026,0.00000,0,1026
+2026-12-17T14:07:57.455Z,0.87024,0.87027,0.00000,0,1028
+2026-12-17T14:07:57.581Z,0.87023,0.87027,0.00000,0,1026
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: m1_bars.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDJPY/m1_bars.csv
+SIZE MB: 58.721
+INVENTORY ROWS: 1000024
+FIRST RECORDS:
+timestamp_utc | open | high | low | close | tick_volume | spread | real_volume
+2024-05-15T18:48:00Z | 154.797 | 154.798 | 154.776 | 154.777 | 37 | 5 | 0
+2024-05-15T18:49:00Z | 154.778 | 154.787 | 154.762 | 154.763 | 37 | 5 | 0
+2024-05-15T18:50:00Z | 154.763 | 154.772 | 154.728 | 154.749 | 38 | 4 | 0
+LAST RECORDS:
+2026-12-17T14:05:00Z,161.320,161.323,161.298,161.300,193,2,0
+2026-12-17T14:06:00Z,161.300,161.340,161.300,161.327,168,2,0
+2026-12-17T14:07:00Z,161.327,161.398,161.325,161.394,229,2,0
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: symbol_specs.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDJPY/symbol_specs.csv
+SIZE MB: 0.0
+INVENTORY ROWS: 1
+FIRST RECORDS:
+timestamp_utc | symbol | digits | point | tick_size | tick_value | contract_size | volume_min | volume_max | volume_step | stops_level | spread_float
+2026-12-17T14:08:04Z | USDJPY | 3 | 0.00100000 | 0.00100000 | 0.619613 | 100000.0000 | 0.0100 | 500.0000 | 0.0100 | 0 | 1
+LAST RECORDS:
+timestamp_utc,symbol,digits,point,tick_size,tick_value,contract_size,volume_min,volume_max,volume_step,stops_level,spread_float,currency_base,currency_profit,currency_margin
+2026-12-17T14:08:04Z,USDJPY,3,0.00100000,0.00100000,0.619613,100000.0000,0.0100,500.0000,0.0100,0,1,USD,JPY,USD
+
+=================================================================
+SOURCE: MT5 COLLECTOR
+FILE: ticks.csv
+PATH: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDJPY/ticks.csv
+SIZE MB: 0.371
+INVENTORY ROWS: 7071
+FIRST RECORDS:
+timestamp_utc | bid | ask | last | volume | flags
+2026-12-10T13:59:17.190Z | 161.272 | 161.277 | 0.000 | 0 | 1030
+2026-12-10T13:59:17.390Z | 161.271 | 161.276 | 0.000 | 0 | 1030
+2026-12-10T13:59:17.591Z | 161.272 | 161.277 | 0.000 | 0 | 1030
+LAST RECORDS:
+2026-12-17T14:07:57.771Z,161.395,161.399,0.000,0,1028
+2026-12-17T14:07:57.861Z,161.395,161.398,0.000,0,1028
+2026-12-17T14:07:57.937Z,161.393,161.398,0.000,0,1026
+
+=================================================================
+SOURCE: PARQUET
+FILE: AUDJPY_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/AUDJPY_M1.parquet
+SIZE MB: 2.311
+INVENTORY ROWS: 107215
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x108de5680>
+required group field_id=-1 schema {
+  optional binary field_id=-1 timestamp_utc (String);
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 107215
+FIRST RECORDS:
+[{'timestamp_utc': '2026-09-04T01:21:00Z', 'open': 112.165, 'high': 112.177, 'low': 112.152, 'close': 112.169, 'tick_volume': 172, 'spread': 0, 'real_volume': 0, 'timestamp': datetime.datetime(2026, 9, 4, 1, 21, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'timestamp_utc': '2026-09-04T01:22:00Z', 'open': 112.169, 'high': 112.175, 'low': 112.141, 'close': 112.156, 'tick_volume': 175, 'spread': 0, 'real_volume': 0, 'timestamp': datetime.datetime(2026, 9, 4, 1, 22, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'timestamp_utc': '2026-09-04T01:23:00Z', 'open': 112.156, 'high': 112.16, 'low': 112.141, 'close': 112.16, 'tick_volume': 165, 'spread': 0, 'real_volume': 0, 'timestamp': datetime.datetime(2026, 9, 4, 1, 23, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: AUDUSD_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/AUDUSD_M1.parquet
+SIZE MB: 1.678
+INVENTORY ROWS: 100008
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x10e491540>
+required group field_id=-1 schema {
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp_utc (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100008
+FIRST RECORDS:
+[{'open': 0.7202, 'high': 0.72028, 'low': 0.72011, 'close': 0.72012, 'tick_volume': 143, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 20, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 0.72012, 'high': 0.72012, 'low': 0.72005, 'close': 0.7201, 'tick_volume': 108, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 21, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 0.7201, 'high': 0.72031, 'low': 0.7201, 'close': 0.7203, 'tick_volume': 173, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 22, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: EURAUD_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/EURAUD_M1.parquet
+SIZE MB: 2.453
+INVENTORY ROWS: 107214
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x108de5140>
+required group field_id=-1 schema {
+  optional binary field_id=-1 timestamp_utc (String);
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 107214
+FIRST RECORDS:
+[{'timestamp_utc': '2026-09-04T01:43:00Z', 'open': 1.61418, 'high': 1.61427, 'low': 1.61402, 'close': 1.61406, 'tick_volume': 172, 'spread': 0, 'real_volume': 0, 'timestamp': datetime.datetime(2026, 9, 4, 1, 43, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'timestamp_utc': '2026-09-04T01:44:00Z', 'open': 1.61406, 'high': 1.61427, 'low': 1.61403, 'close': 1.61414, 'tick_volume': 231, 'spread': 0, 'real_volume': 0, 'timestamp': datetime.datetime(2026, 9, 4, 1, 44, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'timestamp_utc': '2026-09-04T01:45:00Z', 'open': 1.61414, 'high': 1.6143, 'low': 1.6141, 'close': 1.61425, 'tick_volume': 226, 'spread': 0, 'real_volume': 0, 'timestamp': datetime.datetime(2026, 9, 4, 1, 45, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: EURCAD_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/EURCAD_M1.parquet
+SIZE MB: 2.24
+INVENTORY ROWS: 100003
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x10e7b7340>
+required group field_id=-1 schema {
+  optional binary field_id=-1 timestamp_utc (String);
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100003
+FIRST RECORDS:
+[{'timestamp_utc': '2026-09-11T01:13:00Z', 'open': 1.60671, 'high': 1.60675, 'low': 1.60666, 'close': 1.60672, 'tick_volume': 61, 'spread': 0, 'real_volume': 0, 'timestamp': datetime.datetime(2026, 9, 11, 1, 13, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'timestamp_utc': '2026-09-11T01:14:00Z', 'open': 1.60672, 'high': 1.60678, 'low': 1.60665, 'close': 1.60666, 'tick_volume': 65, 'spread': 0, 'real_volume': 0, 'timestamp': datetime.datetime(2026, 9, 11, 1, 14, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'timestamp_utc': '2026-09-11T01:15:00Z', 'open': 1.60666, 'high': 1.60668, 'low': 1.6066, 'close': 1.6066, 'tick_volume': 33, 'spread': 3, 'real_volume': 0, 'timestamp': datetime.datetime(2026, 9, 11, 1, 15, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: EURGBP_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/EURGBP_M1.parquet
+SIZE MB: 1.54
+INVENTORY ROWS: 100008
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x10f665940>
+required group field_id=-1 schema {
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp_utc (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100008
+FIRST RECORDS:
+[{'open': 0.85963, 'high': 0.85965, 'low': 0.85961, 'close': 0.85961, 'tick_volume': 77, 'spread': 2, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 10, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 0.85961, 'high': 0.85963, 'low': 0.8596, 'close': 0.85961, 'tick_volume': 49, 'spread': 1, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 11, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 0.85961, 'high': 0.85962, 'low': 0.85957, 'close': 0.85959, 'tick_volume': 101, 'spread': 1, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 12, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: EURUSD_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/EURUSD_M1.parquet
+SIZE MB: 1.735
+INVENTORY ROWS: 100074
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x10f666240>
+required group field_id=-1 schema {
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp_utc (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100074
+FIRST RECORDS:
+[{'open': 1.16235, 'high': 1.1624, 'low': 1.16235, 'close': 1.16236, 'tick_volume': 40, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 0, 13, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 1.16236, 'high': 1.1624, 'low': 1.16236, 'close': 1.16238, 'tick_volume': 28, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 0, 14, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 1.16238, 'high': 1.1624, 'low': 1.16238, 'close': 1.16239, 'tick_volume': 22, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 0, 15, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: GBPJPY_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/GBPJPY_M1.parquet
+SIZE MB: 5.454
+INVENTORY ROWS: 332597
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x115bbb280>
+required group field_id=-1 schema {
+  optional binary field_id=-1 date (String);
+  optional binary field_id=-1 time (String);
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tickvol;
+  optional int64 field_id=-1 vol;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 timestamp (Timestamp(isAdjustedToUTC=false, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 332597
+FIRST RECORDS:
+[{'date': '2026.01.26', 'time': '00:01:00', 'open': 211.298, 'high': 211.298, 'low': 211.278, 'close': 211.278, 'tickvol': 4, 'vol': 0, 'spread': 296, 'timestamp': datetime.datetime(2026, 1, 26, 0, 1)}, {'date': '2026.01.26', 'time': '00:02:00', 'open': 211.278, 'high': 211.329, 'low': 211.278, 'close': 211.321, 'tickvol': 14, 'vol': 0, 'spread': 263, 'timestamp': datetime.datetime(2026, 1, 26, 0, 2)}, {'date': '2026.01.26', 'time': '00:03:00', 'open': 211.339, 'high': 211.468, 'low': 211.339, 'close': 211.442, 'tickvol': 25, 'vol': 0, 'spread': 177, 'timestamp': datetime.datetime(2026, 1, 26, 0, 3)}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: GBPUSD_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/GBPUSD_M1.parquet
+SIZE MB: 1.613
+INVENTORY ROWS: 100009
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x10f678980>
+required group field_id=-1 schema {
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp_utc (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100009
+FIRST RECORDS:
+[{'open': 1.26819, 'high': 1.26835, 'low': 1.26819, 'close': 1.2683, 'tick_volume': 26, 'spread': 4, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2024, 5, 15, 19, 2, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 1.2683, 'high': 1.2683, 'low': 1.26819, 'close': 1.2682, 'tick_volume': 16, 'spread': 4, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2024, 5, 15, 19, 3, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 1.26821, 'high': 1.26823, 'low': 1.2682, 'close': 1.26821, 'tick_volume': 9, 'spread': 5, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2024, 5, 15, 19, 4, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: NZDUSD_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/NZDUSD_M1.parquet
+SIZE MB: 1.654
+INVENTORY ROWS: 100008
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x115bc6b80>
+required group field_id=-1 schema {
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp_utc (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100008
+FIRST RECORDS:
+[{'open': 0.58838, 'high': 0.58842, 'low': 0.58831, 'close': 0.58834, 'tick_volume': 146, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 9, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 0.58833, 'high': 0.58841, 'low': 0.58832, 'close': 0.58839, 'tick_volume': 175, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 10, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 0.58841, 'high': 0.58841, 'low': 0.58833, 'close': 0.58839, 'tick_volume': 146, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 11, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: USDCAD_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/USDCAD_M1.parquet
+SIZE MB: 1.698
+INVENTORY ROWS: 100008
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x115bc67c0>
+required group field_id=-1 schema {
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp_utc (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100008
+FIRST RECORDS:
+[{'open': 1.37914, 'high': 1.37916, 'low': 1.37908, 'close': 1.37914, 'tick_volume': 148, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 12, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 1.37914, 'high': 1.37916, 'low': 1.37908, 'close': 1.37909, 'tick_volume': 134, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 13, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 1.37909, 'high': 1.37909, 'low': 1.37899, 'close': 1.37903, 'tick_volume': 113, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 9, 4, 1, 14, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: USDCHF_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/USDCHF_M1.parquet
+SIZE MB: 1.679
+INVENTORY ROWS: 100008
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x115bc7000>
+required group field_id=-1 schema {
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp_utc (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100008
+FIRST RECORDS:
+[{'open': 0.90361, 'high': 0.90369, 'low': 0.90355, 'close': 0.90358, 'tick_volume': 27, 'spread': 1, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2024, 5, 15, 17, 51, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 0.90358, 'high': 0.90358, 'low': 0.90339, 'close': 0.90348, 'tick_volume': 26, 'spread': 2, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2024, 5, 15, 17, 52, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 0.90348, 'high': 0.9035, 'low': 0.90343, 'close': 0.90344, 'tick_volume': 20, 'spread': 3, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2024, 5, 15, 17, 53, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: USDJPY_M1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/USDJPY_M1.parquet
+SIZE MB: 1.797
+INVENTORY ROWS: 100008
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x115bc7340>
+required group field_id=-1 schema {
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp_utc (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100008
+FIRST RECORDS:
+[{'open': 154.797, 'high': 154.798, 'low': 154.776, 'close': 154.777, 'tick_volume': 37, 'spread': 5, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2024, 5, 15, 18, 48, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 154.778, 'high': 154.787, 'low': 154.762, 'close': 154.763, 'tick_volume': 37, 'spread': 5, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2024, 5, 15, 18, 49, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 154.763, 'high': 154.772, 'low': 154.728, 'close': 154.749, 'tick_volume': 38, 'spread': 4, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2024, 5, 15, 18, 50, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE: PARQUET
+FILE: m1.parquet
+PATH: /Users/philipkwesiga/eurusd_adaptive_bot/data/m1.parquet
+SIZE MB: 1.739
+INVENTORY ROWS: 100074
+SCHEMA: <pyarrow._parquet.ParquetSchema object at 0x115bc7580>
+required group field_id=-1 schema {
+  optional double field_id=-1 open;
+  optional double field_id=-1 high;
+  optional double field_id=-1 low;
+  optional double field_id=-1 close;
+  optional int64 field_id=-1 tick_volume;
+  optional int64 field_id=-1 spread;
+  optional int64 field_id=-1 real_volume;
+  optional int64 field_id=-1 timestamp_utc (Timestamp(isAdjustedToUTC=true, timeUnit=microseconds, is_from_converted_type=false, force_set_converted_type=false));
+}
+
+ROWS: 100074
+FIRST RECORDS:
+[{'open': 1.16172, 'high': 1.16173, 'low': 1.16169, 'close': 1.16171, 'tick_volume': 28, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 8, 31, 20, 11, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 1.16171, 'high': 1.16173, 'low': 1.16168, 'close': 1.16172, 'tick_volume': 25, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 8, 31, 20, 12, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}, {'open': 1.16172, 'high': 1.16173, 'low': 1.16172, 'close': 1.16172, 'tick_volume': 3, 'spread': 0, 'real_volume': 0, 'timestamp_utc': datetime.datetime(2026, 8, 31, 20, 13, tzinfo=zoneinfo.ZoneInfo(key='UTC'))}]
+
+=================================================================
+SOURCE COUNTS
+HISTDATA files: 34
+Parquet files: 13
+MT5 collector files: 57
+
+IMPORTANT:
+This is format reconnaissance, not data validation.
+No source files were modified.
+Do not merge or deduplicate datasets yet.

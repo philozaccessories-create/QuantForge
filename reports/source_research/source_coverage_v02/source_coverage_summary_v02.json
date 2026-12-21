@@ -1,0 +1,17 @@
+{
+  "version": "0.2",
+  "created_utc": "2026-12-21T05:51:05.502409+00:00",
+  "registry_file": "configs/source_registry_v01.json",
+  "rules_file": "configs/source_rules_v01.json",
+  "inherited_source_records": 45,
+  "inherited_rule_records": 0,
+  "source_review_status": "NOT_REVERIFIED",
+  "dropbox_inventory_target": 122,
+  "dropbox_full_review_completed": false,
+  "important": "This is a tracking framework. Inherited records are not evidence that all Dropbox documents have been read or verified.",
+  "outputs": [
+    "reports/source_research/source_coverage_v02/source_coverage_v02.csv",
+    "reports/source_research/source_coverage_v02/rule_evidence_audit_v02.csv",
+    "reports/source_research/source_coverage_v02/source_conflicts_v02.csv"
+  ]
+}

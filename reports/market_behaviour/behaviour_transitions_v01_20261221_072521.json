@@ -1,0 +1,272 @@
+[
+  {
+    "symbol": "AUDJPY",
+    "source": "data/features/market_behaviour_v01/AUDJPY/AUDJPY_market_behaviour_v01_20261221_072315.parquet",
+    "feature_output": "data/features/behaviour_transitions_v01/AUDJPY/AUDJPY_transitions_v01_20261221_072521.parquet",
+    "episode_output": "data/features/behaviour_transitions_v01/AUDJPY/AUDJPY_episodes_v01_20261221_072521.csv",
+    "rows": 107215,
+    "episodes": 35585,
+    "state_episode_counts": {
+      "expansion": 13448,
+      "consolidation": 11930,
+      "transition": 5388,
+      "continuation": 4055,
+      "retracement": 764
+    },
+    "transition_counts": {
+      "consolidation": {
+        "consolidation": 0,
+        "expansion": 9912,
+        "retracement": 279,
+        "continuation": 720,
+        "transition": 1019
+      },
+      "expansion": {
+        "consolidation": 10740,
+        "expansion": 0,
+        "retracement": 140,
+        "continuation": 1120,
+        "transition": 1448
+      },
+      "retracement": {
+        "consolidation": 175,
+        "expansion": 140,
+        "retracement": 0,
+        "continuation": 103,
+        "transition": 346
+      },
+      "continuation": {
+        "consolidation": 422,
+        "expansion": 838,
+        "retracement": 220,
+        "continuation": 0,
+        "transition": 2575
+      },
+      "transition": {
+        "consolidation": 593,
+        "expansion": 2557,
+        "retracement": 125,
+        "continuation": 2112,
+        "transition": 0
+      }
+    },
+    "transition_probabilities": {
+      "consolidation": {
+        "consolidation": 0.0,
+        "expansion": 0.737116085372202,
+        "retracement": 0.36518324607329844,
+        "continuation": 0.17755856966707767,
+        "transition": 0.18912397921306606
+      },
+      "expansion": {
+        "consolidation": 0.9002514668901928,
+        "expansion": 0.0,
+        "retracement": 0.18324607329842932,
+        "continuation": 0.2762022194821208,
+        "transition": 0.26874536005939126
+      },
+      "retracement": {
+        "consolidation": 0.014668901927912825,
+        "expansion": 0.010411244143675169,
+        "retracement": 0.0,
+        "continuation": 0.025400739827373613,
+        "transition": 0.06421677802524128
+      },
+      "continuation": {
+        "consolidation": 0.03537300922045264,
+        "expansion": 0.06231873280285566,
+        "retracement": 0.2879581151832461,
+        "continuation": 0.0,
+        "transition": 0.4779138827023014
+      },
+      "transition": {
+        "consolidation": 0.049706621961441745,
+        "expansion": 0.1901539376812672,
+        "retracement": 0.16361256544502617,
+        "continuation": 0.5208384710234278,
+        "transition": 0.0
+      }
+    },
+    "version": "0.1"
+  },
+  {
+    "symbol": "EURAUD",
+    "source": "data/features/market_behaviour_v01/EURAUD/EURAUD_market_behaviour_v01_20261221_072315.parquet",
+    "feature_output": "data/features/behaviour_transitions_v01/EURAUD/EURAUD_transitions_v01_20261221_072521.parquet",
+    "episode_output": "data/features/behaviour_transitions_v01/EURAUD/EURAUD_episodes_v01_20261221_072521.csv",
+    "rows": 107214,
+    "episodes": 35130,
+    "state_episode_counts": {
+      "expansion": 13517,
+      "consolidation": 12078,
+      "transition": 5141,
+      "continuation": 3772,
+      "retracement": 622
+    },
+    "transition_counts": {
+      "consolidation": {
+        "consolidation": 0,
+        "expansion": 10168,
+        "retracement": 210,
+        "continuation": 652,
+        "transition": 1048
+      },
+      "expansion": {
+        "consolidation": 10945,
+        "expansion": 0,
+        "retracement": 140,
+        "continuation": 1058,
+        "transition": 1374
+      },
+      "retracement": {
+        "consolidation": 135,
+        "expansion": 127,
+        "retracement": 0,
+        "continuation": 96,
+        "transition": 264
+      },
+      "continuation": {
+        "consolidation": 407,
+        "expansion": 739,
+        "retracement": 171,
+        "continuation": 0,
+        "transition": 2455
+      },
+      "transition": {
+        "consolidation": 590,
+        "expansion": 2483,
+        "retracement": 101,
+        "continuation": 1966,
+        "transition": 0
+      }
+    },
+    "transition_probabilities": {
+      "consolidation": {
+        "consolidation": 0.0,
+        "expansion": 0.7522379226159651,
+        "retracement": 0.33762057877813506,
+        "continuation": 0.1728525980911983,
+        "transition": 0.2038513907800039
+      },
+      "expansion": {
+        "consolidation": 0.9062681129419558,
+        "expansion": 0.0,
+        "retracement": 0.22508038585209003,
+        "continuation": 0.2804878048780488,
+        "transition": 0.26726317836996694
+      },
+      "retracement": {
+        "consolidation": 0.011178272749855096,
+        "expansion": 0.009395575941407117,
+        "retracement": 0.0,
+        "continuation": 0.02545068928950159,
+        "transition": 0.05135187706671854
+      },
+      "continuation": {
+        "consolidation": 0.033700422290303886,
+        "expansion": 0.05467189465118,
+        "retracement": 0.27491961414790994,
+        "continuation": 0.0,
+        "transition": 0.47753355378331064
+      },
+      "transition": {
+        "consolidation": 0.04885319201788524,
+        "expansion": 0.1836946067914478,
+        "retracement": 0.16237942122186494,
+        "continuation": 0.5212089077412513,
+        "transition": 0.0
+      }
+    },
+    "version": "0.1"
+  },
+  {
+    "symbol": "EURCAD",
+    "source": "data/features/market_behaviour_v01/EURCAD/EURCAD_market_behaviour_v01_20261221_072315.parquet",
+    "feature_output": "data/features/behaviour_transitions_v01/EURCAD/EURCAD_transitions_v01_20261221_072521.parquet",
+    "episode_output": "data/features/behaviour_transitions_v01/EURCAD/EURCAD_episodes_v01_20261221_072521.csv",
+    "rows": 100003,
+    "episodes": 32812,
+    "state_episode_counts": {
+      "expansion": 12711,
+      "consolidation": 11528,
+      "transition": 4545,
+      "continuation": 3418,
+      "retracement": 610
+    },
+    "transition_counts": {
+      "consolidation": {
+        "consolidation": 0,
+        "expansion": 9792,
+        "retracement": 210,
+        "continuation": 574,
+        "transition": 952
+      },
+      "expansion": {
+        "consolidation": 10396,
+        "expansion": 0,
+        "retracement": 159,
+        "continuation": 917,
+        "transition": 1239
+      },
+      "retracement": {
+        "consolidation": 152,
+        "expansion": 117,
+        "retracement": 0,
+        "continuation": 88,
+        "transition": 253
+      },
+      "continuation": {
+        "consolidation": 418,
+        "expansion": 734,
+        "retracement": 165,
+        "continuation": 0,
+        "transition": 2101
+      },
+      "transition": {
+        "consolidation": 561,
+        "expansion": 2068,
+        "retracement": 76,
+        "continuation": 1839,
+        "transition": 0
+      }
+    },
+    "transition_probabilities": {
+      "consolidation": {
+        "consolidation": 0.0,
+        "expansion": 0.7703563842341279,
+        "retracement": 0.3442622950819672,
+        "continuation": 0.1679344645991808,
+        "transition": 0.20946094609460947
+      },
+      "expansion": {
+        "consolidation": 0.9018825366530754,
+        "expansion": 0.0,
+        "retracement": 0.260655737704918,
+        "continuation": 0.26828554710356933,
+        "transition": 0.2726072607260726
+      },
+      "retracement": {
+        "consolidation": 0.013186431855643272,
+        "expansion": 0.009204625914562191,
+        "retracement": 0.0,
+        "continuation": 0.025746050321825628,
+        "transition": 0.055665566556655666
+      },
+      "continuation": {
+        "consolidation": 0.036262687603019,
+        "expansion": 0.057745260011014085,
+        "retracement": 0.27049180327868855,
+        "continuation": 0.0,
+        "transition": 0.46226622662266226
+      },
+      "transition": {
+        "consolidation": 0.04866834388826234,
+        "expansion": 0.16269372984029581,
+        "retracement": 0.12459016393442623,
+        "continuation": 0.5380339379754242,
+        "transition": 0.0
+      }
+    },
+    "version": "0.1"
+  }
+]

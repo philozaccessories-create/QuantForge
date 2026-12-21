@@ -1,0 +1,72 @@
+{
+  "version": "multi_timeframe_structure_v01",
+  "run_id": "20261221_104005",
+  "timezone": "America/New_York",
+  "timeframes": [
+    "D1",
+    "H1",
+    "M5"
+  ],
+  "results": [
+    {
+      "symbol": "AUDJPY",
+      "source_file": "data/canonical/AUDJPY/PARQUET_AUDJPY_054_20261221_041519.parquet",
+      "m1_rows": 107215,
+      "timeframe_rows": {
+        "D1": 91,
+        "H1": 1790,
+        "M5": 21454
+      },
+      "alignment_counts": {
+        "not_aligned": 18851,
+        "bearish_aligned": 1745,
+        "bullish_aligned": 791,
+        "incomplete": 67
+      },
+      "alignment_file": "data/features/multi_timeframe_structure_v01/20261221_104005/AUDJPY/AUDJPY_M5_alignment_v01.parquet"
+    },
+    {
+      "symbol": "EURAUD",
+      "source_file": "data/canonical/EURAUD/PARQUET_EURAUD_056_20261221_041519.parquet",
+      "m1_rows": 107214,
+      "timeframe_rows": {
+        "D1": 91,
+        "H1": 1790,
+        "M5": 21450
+      },
+      "alignment_counts": {
+        "not_aligned": 17723,
+        "bullish_aligned": 1800,
+        "bearish_aligned": 1792,
+        "incomplete": 135
+      },
+      "alignment_file": "data/features/multi_timeframe_structure_v01/20261221_104005/EURAUD/EURAUD_M5_alignment_v01.parquet"
+    },
+    {
+      "symbol": "EURCAD",
+      "source_file": "data/canonical/EURCAD/PARQUET_EURCAD_057_20261221_041519.parquet",
+      "m1_rows": 100003,
+      "timeframe_rows": {
+        "D1": 85,
+        "H1": 1670,
+        "M5": 20015
+      },
+      "alignment_counts": {
+        "not_aligned": 16020,
+        "bearish_aligned": 3100,
+        "bullish_aligned": 802,
+        "incomplete": 93
+      },
+      "alignment_file": "data/features/multi_timeframe_structure_v01/20261221_104005/EURCAD/EURCAD_M5_alignment_v01.parquet"
+    }
+  ],
+  "errors": [],
+  "limitations": [
+    "Daily structure direction is a structural proxy, not complete daily bias.",
+    "CISD detection is a mechanical first implementation.",
+    "POI validation and Candle 2/Candle 3 rules are not yet included.",
+    "No trade entries, stops, targets or profitability are inferred.",
+    "Resampled candles use New York calendar boundaries.",
+    "M1 source gaps are preserved as reduced source_m1_count values."
+  ]
+}

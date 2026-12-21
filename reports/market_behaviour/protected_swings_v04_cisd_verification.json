@@ -1,0 +1,116 @@
+{
+  "AUDJPY": {
+    "events": 280,
+    "checks": {
+      "sequence_start_matches": {
+        "passed": 280,
+        "failed": 0
+      },
+      "correct_candle_direction": {
+        "passed": 280,
+        "failed": 0
+      },
+      "correct_cisd_close": {
+        "passed": 280,
+        "failed": 0
+      },
+      "correct_protected_level": {
+        "passed": 280,
+        "failed": 0
+      },
+      "source_cisd_flag": {
+        "passed": 280,
+        "failed": 0
+      },
+      "poi_before_cisd": {
+        "passed": 280,
+        "failed": 0
+      },
+      "cisd_inside_htf_candle": {
+        "passed": 280,
+        "failed": 0
+      },
+      "available_after_cisd": {
+        "passed": 280,
+        "failed": 0
+      }
+    },
+    "errors": 0
+  },
+  "EURAUD": {
+    "events": 245,
+    "checks": {
+      "sequence_start_matches": {
+        "passed": 245,
+        "failed": 0
+      },
+      "correct_candle_direction": {
+        "passed": 245,
+        "failed": 0
+      },
+      "correct_cisd_close": {
+        "passed": 245,
+        "failed": 0
+      },
+      "correct_protected_level": {
+        "passed": 245,
+        "failed": 0
+      },
+      "source_cisd_flag": {
+        "passed": 245,
+        "failed": 0
+      },
+      "poi_before_cisd": {
+        "passed": 245,
+        "failed": 0
+      },
+      "cisd_inside_htf_candle": {
+        "passed": 245,
+        "failed": 0
+      },
+      "available_after_cisd": {
+        "passed": 245,
+        "failed": 0
+      }
+    },
+    "errors": 0
+  },
+  "EURCAD": {
+    "events": 245,
+    "checks": {
+      "sequence_start_matches": {
+        "passed": 245,
+        "failed": 0
+      },
+      "correct_candle_direction": {
+        "passed": 245,
+        "failed": 0
+      },
+      "correct_cisd_close": {
+        "passed": 245,
+        "failed": 0
+      },
+      "correct_protected_level": {
+        "passed": 245,
+        "failed": 0
+      },
+      "source_cisd_flag": {
+        "passed": 245,
+        "failed": 0
+      },
+      "poi_before_cisd": {
+        "passed": 245,
+        "failed": 0
+      },
+      "cisd_inside_htf_candle": {
+        "passed": 245,
+        "failed": 0
+      },
+      "available_after_cisd": {
+        "passed": 245,
+        "failed": 0
+      }
+    },
+    "errors": 0
+  }
+}

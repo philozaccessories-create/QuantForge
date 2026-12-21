@@ -1,0 +1,1032 @@
+{
+  "engine": "FVG_POI_ENGINE_V0.1",
+  "run_id": "20261221_112736",
+  "input_directory": "data/features/multi_timeframe_structure_v03/20261221_105144",
+  "output_directory": "data/features/fvg_poi_v01/20261221_112736",
+  "source_rule": "TTrades FVG three-candle non-overlap definition",
+  "files_found": 144,
+  "files_processed": 144,
+  "files_failed": 0,
+  "instruments": {
+    "AUDCAD_D1": {
+      "input_rows": 84,
+      "fvg_count": 15,
+      "bullish_count": 2,
+      "bearish_count": 13,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDCAD/AUDCAD_D1_fvgs_v01.parquet"
+    },
+    "AUDCAD_H1": {
+      "input_rows": 1790,
+      "fvg_count": 353,
+      "bullish_count": 165,
+      "bearish_count": 188,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDCAD/AUDCAD_H1_fvgs_v01.parquet"
+    },
+    "AUDCAD_H4": {
+      "input_rows": 463,
+      "fvg_count": 98,
+      "bullish_count": 43,
+      "bearish_count": 55,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDCAD/AUDCAD_H4_fvgs_v01.parquet"
+    },
+    "AUDCAD_M15": {
+      "input_rows": 7153,
+      "fvg_count": 1511,
+      "bullish_count": 706,
+      "bearish_count": 805,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDCAD/AUDCAD_M15_fvgs_v01.parquet"
+    },
+    "AUDCAD_M1": {
+      "input_rows": 107199,
+      "fvg_count": 21397,
+      "bullish_count": 10547,
+      "bearish_count": 10850,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDCAD/AUDCAD_M1_fvgs_v01.parquet"
+    },
+    "AUDCAD_M5": {
+      "input_rows": 21454,
+      "fvg_count": 4348,
+      "bullish_count": 2078,
+      "bearish_count": 2270,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDCAD/AUDCAD_M5_fvgs_v01.parquet"
+    },
+    "AUDCAD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 2,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDCAD/AUDCAD_MN1_fvgs_v01.parquet"
+    },
+    "AUDCAD_W1": {
+      "input_rows": 16,
+      "fvg_count": 2,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDCAD/AUDCAD_W1_fvgs_v01.parquet"
+    },
+    "AUDJPY_D1": {
+      "input_rows": 84,
+      "fvg_count": 23,
+      "bullish_count": 8,
+      "bearish_count": 15,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDJPY/AUDJPY_D1_fvgs_v01.parquet"
+    },
+    "AUDJPY_H1": {
+      "input_rows": 1790,
+      "fvg_count": 350,
+      "bullish_count": 184,
+      "bearish_count": 166,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDJPY/AUDJPY_H1_fvgs_v01.parquet"
+    },
+    "AUDJPY_H4": {
+      "input_rows": 463,
+      "fvg_count": 98,
+      "bullish_count": 42,
+      "bearish_count": 56,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDJPY/AUDJPY_H4_fvgs_v01.parquet"
+    },
+    "AUDJPY_M15": {
+      "input_rows": 7153,
+      "fvg_count": 1576,
+      "bullish_count": 788,
+      "bearish_count": 788,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDJPY/AUDJPY_M15_fvgs_v01.parquet"
+    },
+    "AUDJPY_M1": {
+      "input_rows": 107215,
+      "fvg_count": 25619,
+      "bullish_count": 12835,
+      "bearish_count": 12784,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDJPY/AUDJPY_M1_fvgs_v01.parquet"
+    },
+    "AUDJPY_M5": {
+      "input_rows": 21454,
+      "fvg_count": 4827,
+      "bullish_count": 2396,
+      "bearish_count": 2431,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDJPY/AUDJPY_M5_fvgs_v01.parquet"
+    },
+    "AUDJPY_MN1": {
+      "input_rows": 4,
+      "fvg_count": 1,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDJPY/AUDJPY_MN1_fvgs_v01.parquet"
+    },
+    "AUDJPY_W1": {
+      "input_rows": 16,
+      "fvg_count": 2,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDJPY/AUDJPY_W1_fvgs_v01.parquet"
+    },
+    "AUDNZD_D1": {
+      "input_rows": 84,
+      "fvg_count": 17,
+      "bullish_count": 7,
+      "bearish_count": 10,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDNZD/AUDNZD_D1_fvgs_v01.parquet"
+    },
+    "AUDNZD_H1": {
+      "input_rows": 1790,
+      "fvg_count": 349,
+      "bullish_count": 178,
+      "bearish_count": 171,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDNZD/AUDNZD_H1_fvgs_v01.parquet"
+    },
+    "AUDNZD_H4": {
+      "input_rows": 463,
+      "fvg_count": 87,
+      "bullish_count": 46,
+      "bearish_count": 41,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDNZD/AUDNZD_H4_fvgs_v01.parquet"
+    },
+    "AUDNZD_M15": {
+      "input_rows": 7153,
+      "fvg_count": 1466,
+      "bullish_count": 730,
+      "bearish_count": 736,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDNZD/AUDNZD_M15_fvgs_v01.parquet"
+    },
+    "AUDNZD_M1": {
+      "input_rows": 107209,
+      "fvg_count": 22308,
+      "bullish_count": 11109,
+      "bearish_count": 11199,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDNZD/AUDNZD_M1_fvgs_v01.parquet"
+    },
+    "AUDNZD_M5": {
+      "input_rows": 21453,
+      "fvg_count": 4379,
+      "bullish_count": 2176,
+      "bearish_count": 2203,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDNZD/AUDNZD_M5_fvgs_v01.parquet"
+    },
+    "AUDNZD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDNZD/AUDNZD_MN1_fvgs_v01.parquet"
+    },
+    "AUDNZD_W1": {
+      "input_rows": 16,
+      "fvg_count": 4,
+      "bullish_count": 1,
+      "bearish_count": 3,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDNZD/AUDNZD_W1_fvgs_v01.parquet"
+    },
+    "AUDUSD_D1": {
+      "input_rows": 84,
+      "fvg_count": 18,
+      "bullish_count": 4,
+      "bearish_count": 14,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDUSD/AUDUSD_D1_fvgs_v01.parquet"
+    },
+    "AUDUSD_H1": {
+      "input_rows": 1790,
+      "fvg_count": 340,
+      "bullish_count": 157,
+      "bearish_count": 183,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDUSD/AUDUSD_H1_fvgs_v01.parquet"
+    },
+    "AUDUSD_H4": {
+      "input_rows": 463,
+      "fvg_count": 93,
+      "bullish_count": 35,
+      "bearish_count": 58,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDUSD/AUDUSD_H4_fvgs_v01.parquet"
+    },
+    "AUDUSD_M15": {
+      "input_rows": 7153,
+      "fvg_count": 1579,
+      "bullish_count": 723,
+      "bearish_count": 856,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDUSD/AUDUSD_M15_fvgs_v01.parquet"
+    },
+    "AUDUSD_M1": {
+      "input_rows": 107211,
+      "fvg_count": 25831,
+      "bullish_count": 12708,
+      "bearish_count": 13123,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDUSD/AUDUSD_M1_fvgs_v01.parquet"
+    },
+    "AUDUSD_M5": {
+      "input_rows": 21453,
+      "fvg_count": 4926,
+      "bullish_count": 2374,
+      "bearish_count": 2552,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDUSD/AUDUSD_M5_fvgs_v01.parquet"
+    },
+    "AUDUSD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 1,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDUSD/AUDUSD_MN1_fvgs_v01.parquet"
+    },
+    "AUDUSD_W1": {
+      "input_rows": 16,
+      "fvg_count": 8,
+      "bullish_count": 0,
+      "bearish_count": 8,
+      "output": "data/features/fvg_poi_v01/20261221_112736/AUDUSD/AUDUSD_W1_fvgs_v01.parquet"
+    },
+    "CADJPY_D1": {
+      "input_rows": 84,
+      "fvg_count": 15,
+      "bullish_count": 9,
+      "bearish_count": 6,
+      "output": "data/features/fvg_poi_v01/20261221_112736/CADJPY/CADJPY_D1_fvgs_v01.parquet"
+    },
+    "CADJPY_H1": {
+      "input_rows": 1790,
+      "fvg_count": 342,
+      "bullish_count": 184,
+      "bearish_count": 158,
+      "output": "data/features/fvg_poi_v01/20261221_112736/CADJPY/CADJPY_H1_fvgs_v01.parquet"
+    },
+    "CADJPY_H4": {
+      "input_rows": 463,
+      "fvg_count": 90,
+      "bullish_count": 45,
+      "bearish_count": 45,
+      "output": "data/features/fvg_poi_v01/20261221_112736/CADJPY/CADJPY_H4_fvgs_v01.parquet"
+    },
+    "CADJPY_M15": {
+      "input_rows": 7153,
+      "fvg_count": 1539,
+      "bullish_count": 823,
+      "bearish_count": 716,
+      "output": "data/features/fvg_poi_v01/20261221_112736/CADJPY/CADJPY_M15_fvgs_v01.parquet"
+    },
+    "CADJPY_M1": {
+      "input_rows": 107206,
+      "fvg_count": 25144,
+      "bullish_count": 12848,
+      "bearish_count": 12296,
+      "output": "data/features/fvg_poi_v01/20261221_112736/CADJPY/CADJPY_M1_fvgs_v01.parquet"
+    },
+    "CADJPY_M5": {
+      "input_rows": 21453,
+      "fvg_count": 4717,
+      "bullish_count": 2423,
+      "bearish_count": 2294,
+      "output": "data/features/fvg_poi_v01/20261221_112736/CADJPY/CADJPY_M5_fvgs_v01.parquet"
+    },
+    "CADJPY_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/CADJPY/CADJPY_MN1_fvgs_v01.parquet"
+    },
+    "CADJPY_W1": {
+      "input_rows": 16,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/CADJPY/CADJPY_W1_fvgs_v01.parquet"
+    },
+    "EURAUD_D1": {
+      "input_rows": 84,
+      "fvg_count": 16,
+      "bullish_count": 8,
+      "bearish_count": 8,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURAUD/EURAUD_D1_fvgs_v01.parquet"
+    },
+    "EURAUD_H1": {
+      "input_rows": 1790,
+      "fvg_count": 365,
+      "bullish_count": 188,
+      "bearish_count": 177,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURAUD/EURAUD_H1_fvgs_v01.parquet"
+    },
+    "EURAUD_H4": {
+      "input_rows": 463,
+      "fvg_count": 94,
+      "bullish_count": 51,
+      "bearish_count": 43,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURAUD/EURAUD_H4_fvgs_v01.parquet"
+    },
+    "EURAUD_M15": {
+      "input_rows": 7152,
+      "fvg_count": 1574,
+      "bullish_count": 779,
+      "bearish_count": 795,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURAUD/EURAUD_M15_fvgs_v01.parquet"
+    },
+    "EURAUD_M1": {
+      "input_rows": 107214,
+      "fvg_count": 25075,
+      "bullish_count": 12618,
+      "bearish_count": 12457,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURAUD/EURAUD_M1_fvgs_v01.parquet"
+    },
+    "EURAUD_M5": {
+      "input_rows": 21450,
+      "fvg_count": 4732,
+      "bullish_count": 2390,
+      "bearish_count": 2342,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURAUD/EURAUD_M5_fvgs_v01.parquet"
+    },
+    "EURAUD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 1,
+      "bullish_count": 1,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURAUD/EURAUD_MN1_fvgs_v01.parquet"
+    },
+    "EURAUD_W1": {
+      "input_rows": 16,
+      "fvg_count": 2,
+      "bullish_count": 2,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURAUD/EURAUD_W1_fvgs_v01.parquet"
+    },
+    "EURCAD_D1": {
+      "input_rows": 78,
+      "fvg_count": 13,
+      "bullish_count": 3,
+      "bearish_count": 10,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCAD/EURCAD_D1_fvgs_v01.parquet"
+    },
+    "EURCAD_H1": {
+      "input_rows": 1670,
+      "fvg_count": 339,
+      "bullish_count": 160,
+      "bearish_count": 179,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCAD/EURCAD_H1_fvgs_v01.parquet"
+    },
+    "EURCAD_H4": {
+      "input_rows": 432,
+      "fvg_count": 93,
+      "bullish_count": 34,
+      "bearish_count": 59,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCAD/EURCAD_H4_fvgs_v01.parquet"
+    },
+    "EURCAD_M15": {
+      "input_rows": 6674,
+      "fvg_count": 1463,
+      "bullish_count": 695,
+      "bearish_count": 768,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCAD/EURCAD_M15_fvgs_v01.parquet"
+    },
+    "EURCAD_M1": {
+      "input_rows": 100003,
+      "fvg_count": 21473,
+      "bullish_count": 10599,
+      "bearish_count": 10874,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCAD/EURCAD_M1_fvgs_v01.parquet"
+    },
+    "EURCAD_M5": {
+      "input_rows": 20015,
+      "fvg_count": 4356,
+      "bullish_count": 2122,
+      "bearish_count": 2234,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCAD/EURCAD_M5_fvgs_v01.parquet"
+    },
+    "EURCAD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 1,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCAD/EURCAD_MN1_fvgs_v01.parquet"
+    },
+    "EURCAD_W1": {
+      "input_rows": 15,
+      "fvg_count": 3,
+      "bullish_count": 0,
+      "bearish_count": 3,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCAD/EURCAD_W1_fvgs_v01.parquet"
+    },
+    "EURCHF_D1": {
+      "input_rows": 84,
+      "fvg_count": 18,
+      "bullish_count": 7,
+      "bearish_count": 11,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCHF/EURCHF_D1_fvgs_v01.parquet"
+    },
+    "EURCHF_H1": {
+      "input_rows": 1790,
+      "fvg_count": 346,
+      "bullish_count": 168,
+      "bearish_count": 178,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCHF/EURCHF_H1_fvgs_v01.parquet"
+    },
+    "EURCHF_H4": {
+      "input_rows": 463,
+      "fvg_count": 83,
+      "bullish_count": 46,
+      "bearish_count": 37,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCHF/EURCHF_H4_fvgs_v01.parquet"
+    },
+    "EURCHF_M15": {
+      "input_rows": 7152,
+      "fvg_count": 1493,
+      "bullish_count": 752,
+      "bearish_count": 741,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCHF/EURCHF_M15_fvgs_v01.parquet"
+    },
+    "EURCHF_M1": {
+      "input_rows": 107207,
+      "fvg_count": 21930,
+      "bullish_count": 11096,
+      "bearish_count": 10834,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCHF/EURCHF_M1_fvgs_v01.parquet"
+    },
+    "EURCHF_M5": {
+      "input_rows": 21449,
+      "fvg_count": 4344,
+      "bullish_count": 2141,
+      "bearish_count": 2203,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCHF/EURCHF_M5_fvgs_v01.parquet"
+    },
+    "EURCHF_MN1": {
+      "input_rows": 4,
+      "fvg_count": 1,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCHF/EURCHF_MN1_fvgs_v01.parquet"
+    },
+    "EURCHF_W1": {
+      "input_rows": 16,
+      "fvg_count": 1,
+      "bullish_count": 1,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURCHF/EURCHF_W1_fvgs_v01.parquet"
+    },
+    "EURGBP_D1": {
+      "input_rows": 84,
+      "fvg_count": 14,
+      "bullish_count": 2,
+      "bearish_count": 12,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURGBP/EURGBP_D1_fvgs_v01.parquet"
+    },
+    "EURGBP_H1": {
+      "input_rows": 1790,
+      "fvg_count": 303,
+      "bullish_count": 141,
+      "bearish_count": 162,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURGBP/EURGBP_H1_fvgs_v01.parquet"
+    },
+    "EURGBP_H4": {
+      "input_rows": 463,
+      "fvg_count": 69,
+      "bullish_count": 32,
+      "bearish_count": 37,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURGBP/EURGBP_H4_fvgs_v01.parquet"
+    },
+    "EURGBP_M15": {
+      "input_rows": 7154,
+      "fvg_count": 1350,
+      "bullish_count": 636,
+      "bearish_count": 714,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURGBP/EURGBP_M15_fvgs_v01.parquet"
+    },
+    "EURGBP_M1": {
+      "input_rows": 107209,
+      "fvg_count": 17883,
+      "bullish_count": 8674,
+      "bearish_count": 9209,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURGBP/EURGBP_M1_fvgs_v01.parquet"
+    },
+    "EURGBP_M5": {
+      "input_rows": 21455,
+      "fvg_count": 3926,
+      "bullish_count": 1885,
+      "bearish_count": 2041,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURGBP/EURGBP_M5_fvgs_v01.parquet"
+    },
+    "EURGBP_MN1": {
+      "input_rows": 4,
+      "fvg_count": 1,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURGBP/EURGBP_MN1_fvgs_v01.parquet"
+    },
+    "EURGBP_W1": {
+      "input_rows": 16,
+      "fvg_count": 4,
+      "bullish_count": 0,
+      "bearish_count": 4,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURGBP/EURGBP_W1_fvgs_v01.parquet"
+    },
+    "EURJPY_D1": {
+      "input_rows": 84,
+      "fvg_count": 14,
+      "bullish_count": 5,
+      "bearish_count": 9,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURJPY/EURJPY_D1_fvgs_v01.parquet"
+    },
+    "EURJPY_H1": {
+      "input_rows": 1790,
+      "fvg_count": 380,
+      "bullish_count": 191,
+      "bearish_count": 189,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURJPY/EURJPY_H1_fvgs_v01.parquet"
+    },
+    "EURJPY_H4": {
+      "input_rows": 463,
+      "fvg_count": 106,
+      "bullish_count": 46,
+      "bearish_count": 60,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURJPY/EURJPY_H4_fvgs_v01.parquet"
+    },
+    "EURJPY_M15": {
+      "input_rows": 7151,
+      "fvg_count": 1565,
+      "bullish_count": 769,
+      "bearish_count": 796,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURJPY/EURJPY_M15_fvgs_v01.parquet"
+    },
+    "EURJPY_M1": {
+      "input_rows": 107211,
+      "fvg_count": 25618,
+      "bullish_count": 12958,
+      "bearish_count": 12660,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURJPY/EURJPY_M1_fvgs_v01.parquet"
+    },
+    "EURJPY_M5": {
+      "input_rows": 21448,
+      "fvg_count": 4829,
+      "bullish_count": 2429,
+      "bearish_count": 2400,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURJPY/EURJPY_M5_fvgs_v01.parquet"
+    },
+    "EURJPY_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURJPY/EURJPY_MN1_fvgs_v01.parquet"
+    },
+    "EURJPY_W1": {
+      "input_rows": 16,
+      "fvg_count": 2,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "output": "data/features/fvg_poi_v01/20261221_112736/EURJPY/EURJPY_W1_fvgs_v01.parquet"
+    },
+    "GBPAUD_D1": {
+      "input_rows": 84,
+      "fvg_count": 19,
+      "bullish_count": 13,
+      "bearish_count": 6,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPAUD/GBPAUD_D1_fvgs_v01.parquet"
+    },
+    "GBPAUD_H1": {
+      "input_rows": 1790,
+      "fvg_count": 327,
+      "bullish_count": 174,
+      "bearish_count": 153,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPAUD/GBPAUD_H1_fvgs_v01.parquet"
+    },
+    "GBPAUD_H4": {
+      "input_rows": 463,
+      "fvg_count": 88,
+      "bullish_count": 48,
+      "bearish_count": 40,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPAUD/GBPAUD_H4_fvgs_v01.parquet"
+    },
+    "GBPAUD_M15": {
+      "input_rows": 7152,
+      "fvg_count": 1491,
+      "bullish_count": 773,
+      "bearish_count": 718,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPAUD/GBPAUD_M15_fvgs_v01.parquet"
+    },
+    "GBPAUD_M1": {
+      "input_rows": 107195,
+      "fvg_count": 23154,
+      "bullish_count": 11772,
+      "bearish_count": 11382,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPAUD/GBPAUD_M1_fvgs_v01.parquet"
+    },
+    "GBPAUD_M5": {
+      "input_rows": 21450,
+      "fvg_count": 4552,
+      "bullish_count": 2324,
+      "bearish_count": 2228,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPAUD/GBPAUD_M5_fvgs_v01.parquet"
+    },
+    "GBPAUD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 1,
+      "bullish_count": 1,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPAUD/GBPAUD_MN1_fvgs_v01.parquet"
+    },
+    "GBPAUD_W1": {
+      "input_rows": 16,
+      "fvg_count": 4,
+      "bullish_count": 4,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPAUD/GBPAUD_W1_fvgs_v01.parquet"
+    },
+    "GBPJPY_D1": {
+      "input_rows": 84,
+      "fvg_count": 17,
+      "bullish_count": 9,
+      "bearish_count": 8,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPJPY/GBPJPY_D1_fvgs_v01.parquet"
+    },
+    "GBPJPY_H1": {
+      "input_rows": 1790,
+      "fvg_count": 346,
+      "bullish_count": 179,
+      "bearish_count": 167,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPJPY/GBPJPY_H1_fvgs_v01.parquet"
+    },
+    "GBPJPY_H4": {
+      "input_rows": 463,
+      "fvg_count": 100,
+      "bullish_count": 52,
+      "bearish_count": 48,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPJPY/GBPJPY_H4_fvgs_v01.parquet"
+    },
+    "GBPJPY_M15": {
+      "input_rows": 7153,
+      "fvg_count": 1546,
+      "bullish_count": 787,
+      "bearish_count": 759,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPJPY/GBPJPY_M15_fvgs_v01.parquet"
+    },
+    "GBPJPY_M1": {
+      "input_rows": 107208,
+      "fvg_count": 25755,
+      "bullish_count": 13102,
+      "bearish_count": 12653,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPJPY/GBPJPY_M1_fvgs_v01.parquet"
+    },
+    "GBPJPY_M5": {
+      "input_rows": 21452,
+      "fvg_count": 4769,
+      "bullish_count": 2414,
+      "bearish_count": 2355,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPJPY/GBPJPY_M5_fvgs_v01.parquet"
+    },
+    "GBPJPY_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPJPY/GBPJPY_MN1_fvgs_v01.parquet"
+    },
+    "GBPJPY_W1": {
+      "input_rows": 16,
+      "fvg_count": 1,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPJPY/GBPJPY_W1_fvgs_v01.parquet"
+    },
+    "GBPUSD_D1": {
+      "input_rows": 163,
+      "fvg_count": 40,
+      "bullish_count": 20,
+      "bearish_count": 20,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPUSD/GBPUSD_D1_fvgs_v01.parquet"
+    },
+    "GBPUSD_H1": {
+      "input_rows": 3324,
+      "fvg_count": 670,
+      "bullish_count": 332,
+      "bearish_count": 338,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPUSD/GBPUSD_H1_fvgs_v01.parquet"
+    },
+    "GBPUSD_H4": {
+      "input_rows": 862,
+      "fvg_count": 187,
+      "bullish_count": 97,
+      "bearish_count": 90,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPUSD/GBPUSD_H4_fvgs_v01.parquet"
+    },
+    "GBPUSD_M15": {
+      "input_rows": 13284,
+      "fvg_count": 2906,
+      "bullish_count": 1428,
+      "bearish_count": 1478,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPUSD/GBPUSD_M15_fvgs_v01.parquet"
+    },
+    "GBPUSD_M1": {
+      "input_rows": 199078,
+      "fvg_count": 48838,
+      "bullish_count": 24423,
+      "bearish_count": 24415,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPUSD/GBPUSD_M1_fvgs_v01.parquet"
+    },
+    "GBPUSD_M5": {
+      "input_rows": 39844,
+      "fvg_count": 9266,
+      "bullish_count": 4586,
+      "bearish_count": 4680,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPUSD/GBPUSD_M5_fvgs_v01.parquet"
+    },
+    "GBPUSD_MN1": {
+      "input_rows": 8,
+      "fvg_count": 3,
+      "bullish_count": 2,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPUSD/GBPUSD_MN1_fvgs_v01.parquet"
+    },
+    "GBPUSD_W1": {
+      "input_rows": 30,
+      "fvg_count": 12,
+      "bullish_count": 6,
+      "bearish_count": 6,
+      "output": "data/features/fvg_poi_v01/20261221_112736/GBPUSD/GBPUSD_W1_fvgs_v01.parquet"
+    },
+    "NZDJPY_D1": {
+      "input_rows": 84,
+      "fvg_count": 16,
+      "bullish_count": 6,
+      "bearish_count": 10,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDJPY/NZDJPY_D1_fvgs_v01.parquet"
+    },
+    "NZDJPY_H1": {
+      "input_rows": 1790,
+      "fvg_count": 337,
+      "bullish_count": 162,
+      "bearish_count": 175,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDJPY/NZDJPY_H1_fvgs_v01.parquet"
+    },
+    "NZDJPY_H4": {
+      "input_rows": 463,
+      "fvg_count": 97,
+      "bullish_count": 47,
+      "bearish_count": 50,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDJPY/NZDJPY_H4_fvgs_v01.parquet"
+    },
+    "NZDJPY_M15": {
+      "input_rows": 7152,
+      "fvg_count": 1521,
+      "bullish_count": 750,
+      "bearish_count": 771,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDJPY/NZDJPY_M15_fvgs_v01.parquet"
+    },
+    "NZDJPY_M1": {
+      "input_rows": 107209,
+      "fvg_count": 23992,
+      "bullish_count": 11996,
+      "bearish_count": 11996,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDJPY/NZDJPY_M1_fvgs_v01.parquet"
+    },
+    "NZDJPY_M5": {
+      "input_rows": 21451,
+      "fvg_count": 4757,
+      "bullish_count": 2388,
+      "bearish_count": 2369,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDJPY/NZDJPY_M5_fvgs_v01.parquet"
+    },
+    "NZDJPY_MN1": {
+      "input_rows": 4,
+      "fvg_count": 1,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDJPY/NZDJPY_MN1_fvgs_v01.parquet"
+    },
+    "NZDJPY_W1": {
+      "input_rows": 16,
+      "fvg_count": 2,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDJPY/NZDJPY_W1_fvgs_v01.parquet"
+    },
+    "NZDUSD_D1": {
+      "input_rows": 84,
+      "fvg_count": 13,
+      "bullish_count": 1,
+      "bearish_count": 12,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDUSD/NZDUSD_D1_fvgs_v01.parquet"
+    },
+    "NZDUSD_H1": {
+      "input_rows": 1790,
+      "fvg_count": 358,
+      "bullish_count": 164,
+      "bearish_count": 194,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDUSD/NZDUSD_H1_fvgs_v01.parquet"
+    },
+    "NZDUSD_H4": {
+      "input_rows": 463,
+      "fvg_count": 98,
+      "bullish_count": 39,
+      "bearish_count": 59,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDUSD/NZDUSD_H4_fvgs_v01.parquet"
+    },
+    "NZDUSD_M15": {
+      "input_rows": 7154,
+      "fvg_count": 1544,
+      "bullish_count": 700,
+      "bearish_count": 844,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDUSD/NZDUSD_M15_fvgs_v01.parquet"
+    },
+    "NZDUSD_M1": {
+      "input_rows": 107209,
+      "fvg_count": 25879,
+      "bullish_count": 12743,
+      "bearish_count": 13136,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDUSD/NZDUSD_M1_fvgs_v01.parquet"
+    },
+    "NZDUSD_M5": {
+      "input_rows": 21456,
+      "fvg_count": 4844,
+      "bullish_count": 2353,
+      "bearish_count": 2491,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDUSD/NZDUSD_M5_fvgs_v01.parquet"
+    },
+    "NZDUSD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 1,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDUSD/NZDUSD_MN1_fvgs_v01.parquet"
+    },
+    "NZDUSD_W1": {
+      "input_rows": 16,
+      "fvg_count": 6,
+      "bullish_count": 1,
+      "bearish_count": 5,
+      "output": "data/features/fvg_poi_v01/20261221_112736/NZDUSD/NZDUSD_W1_fvgs_v01.parquet"
+    },
+    "USDCAD_D1": {
+      "input_rows": 84,
+      "fvg_count": 19,
+      "bullish_count": 12,
+      "bearish_count": 7,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCAD/USDCAD_D1_fvgs_v01.parquet"
+    },
+    "USDCAD_H1": {
+      "input_rows": 1790,
+      "fvg_count": 386,
+      "bullish_count": 209,
+      "bearish_count": 177,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCAD/USDCAD_H1_fvgs_v01.parquet"
+    },
+    "USDCAD_H4": {
+      "input_rows": 463,
+      "fvg_count": 98,
+      "bullish_count": 60,
+      "bearish_count": 38,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCAD/USDCAD_H4_fvgs_v01.parquet"
+    },
+    "USDCAD_M15": {
+      "input_rows": 7154,
+      "fvg_count": 1577,
+      "bullish_count": 801,
+      "bearish_count": 776,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCAD/USDCAD_M15_fvgs_v01.parquet"
+    },
+    "USDCAD_M1": {
+      "input_rows": 107205,
+      "fvg_count": 25275,
+      "bullish_count": 12875,
+      "bearish_count": 12400,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCAD/USDCAD_M1_fvgs_v01.parquet"
+    },
+    "USDCAD_M5": {
+      "input_rows": 21454,
+      "fvg_count": 4830,
+      "bullish_count": 2468,
+      "bearish_count": 2362,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCAD/USDCAD_M5_fvgs_v01.parquet"
+    },
+    "USDCAD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCAD/USDCAD_MN1_fvgs_v01.parquet"
+    },
+    "USDCAD_W1": {
+      "input_rows": 16,
+      "fvg_count": 8,
+      "bullish_count": 6,
+      "bearish_count": 2,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCAD/USDCAD_W1_fvgs_v01.parquet"
+    },
+    "USDCHF_D1": {
+      "input_rows": 167,
+      "fvg_count": 53,
+      "bullish_count": 28,
+      "bearish_count": 25,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCHF/USDCHF_D1_fvgs_v01.parquet"
+    },
+    "USDCHF_H1": {
+      "input_rows": 3414,
+      "fvg_count": 716,
+      "bullish_count": 361,
+      "bearish_count": 355,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCHF/USDCHF_H1_fvgs_v01.parquet"
+    },
+    "USDCHF_H4": {
+      "input_rows": 884,
+      "fvg_count": 173,
+      "bullish_count": 90,
+      "bearish_count": 83,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCHF/USDCHF_H4_fvgs_v01.parquet"
+    },
+    "USDCHF_M15": {
+      "input_rows": 13640,
+      "fvg_count": 3017,
+      "bullish_count": 1536,
+      "bearish_count": 1481,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCHF/USDCHF_M15_fvgs_v01.parquet"
+    },
+    "USDCHF_M1": {
+      "input_rows": 204332,
+      "fvg_count": 50710,
+      "bullish_count": 25628,
+      "bearish_count": 25082,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCHF/USDCHF_M1_fvgs_v01.parquet"
+    },
+    "USDCHF_M5": {
+      "input_rows": 40908,
+      "fvg_count": 9257,
+      "bullish_count": 4737,
+      "bearish_count": 4520,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCHF/USDCHF_M5_fvgs_v01.parquet"
+    },
+    "USDCHF_MN1": {
+      "input_rows": 8,
+      "fvg_count": 4,
+      "bullish_count": 1,
+      "bearish_count": 3,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCHF/USDCHF_MN1_fvgs_v01.parquet"
+    },
+    "USDCHF_W1": {
+      "input_rows": 30,
+      "fvg_count": 10,
+      "bullish_count": 5,
+      "bearish_count": 5,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDCHF/USDCHF_W1_fvgs_v01.parquet"
+    },
+    "USDJPY_D1": {
+      "input_rows": 169,
+      "fvg_count": 43,
+      "bullish_count": 27,
+      "bearish_count": 16,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDJPY/USDJPY_D1_fvgs_v01.parquet"
+    },
+    "USDJPY_H1": {
+      "input_rows": 3444,
+      "fvg_count": 709,
+      "bullish_count": 392,
+      "bearish_count": 317,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDJPY/USDJPY_H1_fvgs_v01.parquet"
+    },
+    "USDJPY_H4": {
+      "input_rows": 892,
+      "fvg_count": 191,
+      "bullish_count": 107,
+      "bearish_count": 84,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDJPY/USDJPY_H4_fvgs_v01.parquet"
+    },
+    "USDJPY_M15": {
+      "input_rows": 13763,
+      "fvg_count": 2941,
+      "bullish_count": 1613,
+      "bearish_count": 1328,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDJPY/USDJPY_M15_fvgs_v01.parquet"
+    },
+    "USDJPY_M1": {
+      "input_rows": 206261,
+      "fvg_count": 53561,
+      "bullish_count": 27639,
+      "bearish_count": 25922,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDJPY/USDJPY_M1_fvgs_v01.parquet"
+    },
+    "USDJPY_M5": {
+      "input_rows": 41282,
+      "fvg_count": 9569,
+      "bullish_count": 5042,
+      "bearish_count": 4527,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDJPY/USDJPY_M5_fvgs_v01.parquet"
+    },
+    "USDJPY_MN1": {
+      "input_rows": 8,
+      "fvg_count": 3,
+      "bullish_count": 2,
+      "bearish_count": 1,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDJPY/USDJPY_MN1_fvgs_v01.parquet"
+    },
+    "USDJPY_W1": {
+      "input_rows": 31,
+      "fvg_count": 10,
+      "bullish_count": 7,
+      "bearish_count": 3,
+      "output": "data/features/fvg_poi_v01/20261221_112736/USDJPY/USDJPY_W1_fvgs_v01.parquet"
+    }
+  },
+  "failures": [],
+  "limitations": [
+    "This version detects FVG formation only.",
+    "Mitigation, CE breach and full inversion are not yet evaluated.",
+    "POI priority is recorded, but protected-swing-to-current-range selection is not yet implemented.",
+    "An FVG is not an entry signal.",
+    "No minimum gap-size or displacement threshold has been invented.",
+    "Input candles are not sorted, deduplicated or modified."
+  ],
+  "total_fvgs": 648073,
+  "total_bullish": 325545,
+  "total_bearish": 322528
+}

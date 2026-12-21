@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-12-21T04:47:33.603992+00:00",
+  "source_count": 45,
+  "rule_count": 23,
+  "rules_with_sources": 23,
+  "unresolved_source_rules": [
+    "TARGET-004",
+    "ENTRY-002",
+    "RISK-001",
+    "TEST-001"
+  ],
+  "outputs": [
+    "configs/source_registry_v01.json",
+    "configs/source_rules_v01.json",
+    "docs/source_model_spec_v01.md"
+  ]
+}

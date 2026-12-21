@@ -1,0 +1,345 @@
+QUANTFORGE — DATASET CLASSIFICATION
+==========================================
+Inventory: data_inventory_20261221_065451.json
+Total candidate files: 109
+
+FILE FORMATS
+.csv: 96
+.parquet: 13
+
+INSPECTION STATUS
+COMPLETED: 109
+
+POTENTIAL OHLC DATASETS
+Candidates with time + OHLC columns: 32
+
+m1_bars.csv
+  Rows: 780351
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDCAD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 1100025
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDJPY/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 807020
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDNZD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 1000023
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDUSD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 900022
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/CADJPY/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 900025
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURAUD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 100003
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCAD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 700020
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCHF/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 900023
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURGBP/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 900023
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURJPY/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 3478440
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURUSD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 700021
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPAUD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 1000026
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPJPY/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 1000023
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPUSD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 900022
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDJPY/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 900023
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDUSD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 1000023
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCAD/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 1000023
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCHF/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+m1_bars.csv
+  Rows: 1000024
+  Format: CSV
+  Path: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDJPY/m1_bars.csv
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume
+
+AUDJPY_M1.parquet
+  Rows: 107215
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/AUDJPY_M1.parquet
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume,timestamp
+
+AUDUSD_M1.parquet
+  Rows: 100008
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/AUDUSD_M1.parquet
+  Columns: open,high,low,close,tick_volume,spread,real_volume,timestamp_utc
+
+EURAUD_M1.parquet
+  Rows: 107214
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/EURAUD_M1.parquet
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume,timestamp
+
+EURCAD_M1.parquet
+  Rows: 100003
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/EURCAD_M1.parquet
+  Columns: timestamp_utc,open,high,low,close,tick_volume,spread,real_volume,timestamp
+
+EURGBP_M1.parquet
+  Rows: 100008
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/EURGBP_M1.parquet
+  Columns: open,high,low,close,tick_volume,spread,real_volume,timestamp_utc
+
+EURUSD_M1.parquet
+  Rows: 100074
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/EURUSD_M1.parquet
+  Columns: open,high,low,close,tick_volume,spread,real_volume,timestamp_utc
+
+GBPJPY_M1.parquet
+  Rows: 332597
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/GBPJPY_M1.parquet
+  Columns: date,time,open,high,low,close,tickvol,vol,spread,timestamp
+
+GBPUSD_M1.parquet
+  Rows: 100009
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/GBPUSD_M1.parquet
+  Columns: open,high,low,close,tick_volume,spread,real_volume,timestamp_utc
+
+NZDUSD_M1.parquet
+  Rows: 100008
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/NZDUSD_M1.parquet
+  Columns: open,high,low,close,tick_volume,spread,real_volume,timestamp_utc
+
+USDCAD_M1.parquet
+  Rows: 100008
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/USDCAD_M1.parquet
+  Columns: open,high,low,close,tick_volume,spread,real_volume,timestamp_utc
+
+USDCHF_M1.parquet
+  Rows: 100008
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/USDCHF_M1.parquet
+  Columns: open,high,low,close,tick_volume,spread,real_volume,timestamp_utc
+
+USDJPY_M1.parquet
+  Rows: 100008
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/USDJPY_M1.parquet
+  Columns: open,high,low,close,tick_volume,spread,real_volume,timestamp_utc
+
+m1.parquet
+  Rows: 100074
+  Format: PARQUET
+  Path: /Users/philipkwesiga/eurusd_adaptive_bot/data/m1.parquet
+  Columns: open,high,low,close,tick_volume,spread,real_volume,timestamp_utc
+
+LARGER FILES (10,000+ ROWS)
+Count: 74
+m1_bars.csv | 3478440 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURUSD/m1_bars.csv
+m1_bars.csv | 1100025 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDJPY/m1_bars.csv
+m1_bars.csv | 1000026 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPJPY/m1_bars.csv
+m1_bars.csv | 1000024 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDJPY/m1_bars.csv
+m1_bars.csv | 1000023 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDUSD/m1_bars.csv
+m1_bars.csv | 1000023 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPUSD/m1_bars.csv
+m1_bars.csv | 1000023 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCAD/m1_bars.csv
+m1_bars.csv | 1000023 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCHF/m1_bars.csv
+m1_bars.csv | 900025 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURAUD/m1_bars.csv
+m1_bars.csv | 900023 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURGBP/m1_bars.csv
+m1_bars.csv | 900023 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURJPY/m1_bars.csv
+m1_bars.csv | 900023 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDUSD/m1_bars.csv
+m1_bars.csv | 900022 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/CADJPY/m1_bars.csv
+m1_bars.csv | 900022 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDJPY/m1_bars.csv
+m1_bars.csv | 807020 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDNZD/m1_bars.csv
+m1_bars.csv | 780351 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDCAD/m1_bars.csv
+m1_bars.csv | 700021 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPAUD/m1_bars.csv
+m1_bars.csv | 700020 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCHF/m1_bars.csv
+DAT_MT_EURUSD_M1_2022.csv | 372864 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12022/DAT_MT_EURUSD_M1_2022.csv
+DAT_MT_USDJPY_M1_2022.csv | 372595 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12022/DAT_MT_USDJPY_M1_2022.csv
+DAT_MT_EURUSD_M1_2024.csv | 372378 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12024/DAT_MT_EURUSD_M1_2024.csv
+DAT_MT_EURUSD_M1_2020.csv | 372334 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12020/DAT_MT_EURUSD_M1_2020.csv
+DAT_MT_USDJPY_M1_2020.csv | 372199 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12020/DAT_MT_USDJPY_M1_2020.csv
+DAT_MT_EURUSD_M1_2025.csv | 372083 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12025/DAT_MT_EURUSD_M1_2025.csv
+DAT_MT_USDJPY_M1_2024.csv | 372082 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12024/DAT_MT_USDJPY_M1_2024.csv
+DAT_MT_USDJPY_M1_2025.csv | 371702 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12025/DAT_MT_USDJPY_M1_2025.csv
+DAT_MT_EURUSD_M1_2021.csv | 369501 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12021/DAT_MT_EURUSD_M1_2021.csv
+DAT_MT_USDJPY_M1_2021.csv | 369392 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12021/DAT_MT_USDJPY_M1_2021.csv
+GBPJPY_M1.parquet | 332597 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/GBPJPY_M1.parquet
+DAT_MT_USDJPY_M1_2023.csv | 322955 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12023/DAT_MT_USDJPY_M1_2023.csv
+DAT_MT_EURUSD_M1_2023.csv | 322637 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12023/DAT_MT_EURUSD_M1_2023.csv
+AUDJPY_M1.parquet | 107215 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/AUDJPY_M1.parquet
+EURAUD_M1.parquet | 107214 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/EURAUD_M1.parquet
+EURUSD_M1.parquet | 100074 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/EURUSD_M1.parquet
+m1.parquet | 100074 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/m1.parquet
+GBPUSD_M1.parquet | 100009 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/GBPUSD_M1.parquet
+AUDUSD_M1.parquet | 100008 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/AUDUSD_M1.parquet
+EURGBP_M1.parquet | 100008 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/EURGBP_M1.parquet
+NZDUSD_M1.parquet | 100008 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/NZDUSD_M1.parquet
+USDCAD_M1.parquet | 100008 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/USDCAD_M1.parquet
+USDCHF_M1.parquet | 100008 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/USDCHF_M1.parquet
+USDJPY_M1.parquet | 100008 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/USDJPY_M1.parquet
+m1_bars.csv | 100003 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCAD/m1_bars.csv
+EURCAD_M1.parquet | 100003 rows | PARQUET | /Users/philipkwesiga/eurusd_adaptive_bot/data/EURCAD_M1.parquet
+ticks.csv | 55935 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURUSD/ticks.csv
+DAT_MT_USDJPY_M1_202607.csv | 32640 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202607/DAT_MT_USDJPY_M1_202607.csv
+DAT_MT_EURUSD_M1_202607.csv | 32536 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202607/DAT_MT_EURUSD_M1_202607.csv
+DAT_MT_EURUSD_M1_202603.csv | 31978 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202603/DAT_MT_EURUSD_M1_202603.csv
+DAT_MT_USDJPY_M1_202603.csv | 31930 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202603/DAT_MT_USDJPY_M1_202603.csv
+DAT_MT_USDJPY_M1_202609.csv | 31610 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202609/DAT_MT_USDJPY_M1_202609.csv
+DAT_MT_EURUSD_M1_202604.csv | 31530 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202604/DAT_MT_EURUSD_M1_202604.csv
+DAT_MT_EURUSD_M1_202606.csv | 31519 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202606/DAT_MT_EURUSD_M1_202606.csv
+DAT_MT_EURUSD_M1_202609.csv | 31505 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202609/DAT_MT_EURUSD_M1_202609.csv
+DAT_MT_USDJPY_M1_202604.csv | 31470 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202604/DAT_MT_USDJPY_M1_202604.csv
+DAT_MT_USDJPY_M1_202606.csv | 31247 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202606/DAT_MT_USDJPY_M1_202606.csv
+DAT_MT_USDJPY_M1_202610.csv | 31198 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202610/DAT_MT_USDJPY_M1_202610.csv
+DAT_MT_EURUSD_M1_202610.csv | 31169 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202610/DAT_MT_EURUSD_M1_202610.csv
+DAT_MT_USDJPY_M1_202608.csv | 30584 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202608/DAT_MT_USDJPY_M1_202608.csv
+DAT_MT_EURUSD_M1_202608.csv | 30495 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202608/DAT_MT_EURUSD_M1_202608.csv
+DAT_MT_EURUSD_M1_202601.csv | 30148 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202601/DAT_MT_EURUSD_M1_202601.csv
+DAT_MT_USDJPY_M1_202601.csv | 30127 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202601/DAT_MT_USDJPY_M1_202601.csv
+DAT_MT_USDJPY_M1_202605.csv | 30053 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202605/DAT_MT_USDJPY_M1_202605.csv
+DAT_MT_EURUSD_M1_202605.csv | 29544 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202605/DAT_MT_EURUSD_M1_202605.csv
+DAT_MT_USDJPY_M1_202602.csv | 28730 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202602/DAT_MT_USDJPY_M1_202602.csv
+DAT_MT_EURUSD_M1_202602.csv | 28702 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202602/DAT_MT_EURUSD_M1_202602.csv
+DAT_MT_USDJPY_M1_202611.csv | 14363 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202611/DAT_MT_USDJPY_M1_202611.csv
+DAT_MT_EURUSD_M1_202611.csv | 14362 rows | CSV | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202611/DAT_MT_EURUSD_M1_202611.csv
+ticks.csv | 13868 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDJPY/ticks.csv
+ticks.csv | 12359 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURJPY/ticks.csv
+ticks.csv | 11510 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/CADJPY/ticks.csv
+ticks.csv | 11285 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURAUD/ticks.csv
+ticks.csv | 11057 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPAUD/ticks.csv
+ticks.csv | 10624 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCAD/ticks.csv
+ticks.csv | 10011 rows | CSV | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDCAD/ticks.csv
+
+FOLDERS CONTAINING CANDIDATES
+ 14 files | /Users/philipkwesiga/eurusd_adaptive_bot/data
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDCAD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDJPY
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDNZD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/AUDUSD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/CADJPY
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURAUD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCAD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURCHF
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURGBP
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURJPY
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/EURUSD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPAUD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPJPY
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/GBPUSD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDJPY
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/NZDUSD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCAD
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDCHF
+  3 files | /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector/USDJPY
+  2 files | reports/data_audit
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12020
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12021
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12022
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12023
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12024
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M12025
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202601
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202602
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202603
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202604
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202605
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202606
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202607
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202608
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202609
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202610
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_EURUSD_M1202611
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12020
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12021
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12022
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12023
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12024
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M12025
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202601
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202602
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202603
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202604
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202605
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202606
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202607
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202608
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202609
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202610
+  1 files | /Users/philipkwesiga/Downloads/info colection/untitled folder 2/untitled folder 2/reaminder/historical market data/HISTDATA_COM_MT_USDJPY_M1202611
+  1 files | /Users/philipkwesiga/Downloads/trading-model-development/03_mathematical_framework
+  1 files | trading-model-development/03_mathematical_framework
+
+IMPORTANT
+Column matching identifies candidates only. It does not certify data quality, provenance or suitability for backtesting.

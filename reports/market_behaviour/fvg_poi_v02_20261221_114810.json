@@ -1,0 +1,2593 @@
+{
+  "engine": "FVG_POI_ENGINE_V0.2",
+  "run_id": "20261221_114810",
+  "input_directory": "data/features/multi_timeframe_structure_v03/20261221_105144",
+  "output_directory": "data/features/fvg_poi_v02/20261221_114810",
+  "timestamp_convention": "Input available_at_utc is the right-labelled candle closing boundary from MTF engine v0.3. FVG availability equals the third candle's closing boundary.",
+  "continuity_policy": "Both adjacent transitions in the three-candle sequence must match the expected timeframe boundary exactly.",
+  "source_rule": "TTrades three-candle non-overlap definition: bullish BISI and bearish SIBI.",
+  "files_found": 144,
+  "files_processed": 144,
+  "files_failed": 0,
+  "instruments": {
+    "AUDCAD_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 2,
+      "bearish_count": 7,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 9,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDCAD/AUDCAD_D1_fvgs_v02.parquet"
+    },
+    "AUDCAD_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 164,
+      "bearish_count": 180,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 344,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDCAD/AUDCAD_H1_fvgs_v02.parquet"
+    },
+    "AUDCAD_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 40,
+      "bearish_count": 52,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 92,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDCAD/AUDCAD_H4_fvgs_v02.parquet"
+    },
+    "AUDCAD_M15": {
+      "input_rows": 7153,
+      "valid_ohlc_rows": 7153,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7151,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7121,
+      "bullish_count": 706,
+      "bearish_count": 787,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7137,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1493,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDCAD/AUDCAD_M15_fvgs_v02.parquet"
+    },
+    "AUDCAD_M1": {
+      "input_rows": 107199,
+      "valid_ohlc_rows": 107199,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107197,
+      "rejected_nonconsecutive_sequences": 103,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107094,
+      "bullish_count": 10532,
+      "bearish_count": 10783,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107146,
+        "TIME_GAP": 52
+      },
+      "fvg_count": 21315,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDCAD/AUDCAD_M1_fvgs_v02.parquet"
+    },
+    "AUDCAD_M5": {
+      "input_rows": 21454,
+      "valid_ohlc_rows": 21454,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21452,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21418,
+      "bullish_count": 2075,
+      "bearish_count": 2246,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21436,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4321,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDCAD/AUDCAD_M5_fvgs_v02.parquet"
+    },
+    "AUDCAD_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 2,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDCAD/AUDCAD_MN1_fvgs_v02.parquet"
+    },
+    "AUDCAD_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 2,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDCAD/AUDCAD_W1_fvgs_v02.parquet"
+    },
+    "AUDJPY_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 6,
+      "bearish_count": 9,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 15,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDJPY/AUDJPY_D1_fvgs_v02.parquet"
+    },
+    "AUDJPY_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 182,
+      "bearish_count": 163,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 345,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDJPY/AUDJPY_H1_fvgs_v02.parquet"
+    },
+    "AUDJPY_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 39,
+      "bearish_count": 55,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 94,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDJPY/AUDJPY_H4_fvgs_v02.parquet"
+    },
+    "AUDJPY_M15": {
+      "input_rows": 7153,
+      "valid_ohlc_rows": 7153,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7151,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7121,
+      "bullish_count": 785,
+      "bearish_count": 773,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7137,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1558,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDJPY/AUDJPY_M15_fvgs_v02.parquet"
+    },
+    "AUDJPY_M1": {
+      "input_rows": 107215,
+      "valid_ohlc_rows": 107215,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107213,
+      "rejected_nonconsecutive_sequences": 94,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107119,
+      "bullish_count": 12824,
+      "bearish_count": 12725,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107165,
+        "TIME_GAP": 49
+      },
+      "fvg_count": 25549,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDJPY/AUDJPY_M1_fvgs_v02.parquet"
+    },
+    "AUDJPY_M5": {
+      "input_rows": 21454,
+      "valid_ohlc_rows": 21454,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21452,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21418,
+      "bullish_count": 2392,
+      "bearish_count": 2408,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21436,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4800,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDJPY/AUDJPY_M5_fvgs_v02.parquet"
+    },
+    "AUDJPY_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDJPY/AUDJPY_MN1_fvgs_v02.parquet"
+    },
+    "AUDJPY_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 2,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDJPY/AUDJPY_W1_fvgs_v02.parquet"
+    },
+    "AUDNZD_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 3,
+      "bearish_count": 5,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 8,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDNZD/AUDNZD_D1_fvgs_v02.parquet"
+    },
+    "AUDNZD_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 176,
+      "bearish_count": 168,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 344,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDNZD/AUDNZD_H1_fvgs_v02.parquet"
+    },
+    "AUDNZD_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 43,
+      "bearish_count": 39,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 82,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDNZD/AUDNZD_H4_fvgs_v02.parquet"
+    },
+    "AUDNZD_M15": {
+      "input_rows": 7153,
+      "valid_ohlc_rows": 7153,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7151,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7121,
+      "bullish_count": 728,
+      "bearish_count": 722,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7137,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1450,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDNZD/AUDNZD_M15_fvgs_v02.parquet"
+    },
+    "AUDNZD_M1": {
+      "input_rows": 107209,
+      "valid_ohlc_rows": 107209,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107207,
+      "rejected_nonconsecutive_sequences": 90,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107117,
+      "bullish_count": 11096,
+      "bearish_count": 11137,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107161,
+        "TIME_GAP": 47
+      },
+      "fvg_count": 22233,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDNZD/AUDNZD_M1_fvgs_v02.parquet"
+    },
+    "AUDNZD_M5": {
+      "input_rows": 21453,
+      "valid_ohlc_rows": 21453,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21451,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21417,
+      "bullish_count": 2174,
+      "bearish_count": 2179,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21435,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4353,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDNZD/AUDNZD_M5_fvgs_v02.parquet"
+    },
+    "AUDNZD_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 0,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDNZD/AUDNZD_MN1_fvgs_v02.parquet"
+    },
+    "AUDNZD_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 1,
+      "bearish_count": 3,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 4,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDNZD/AUDNZD_W1_fvgs_v02.parquet"
+    },
+    "AUDUSD_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 2,
+      "bearish_count": 9,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 11,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDUSD/AUDUSD_D1_fvgs_v02.parquet"
+    },
+    "AUDUSD_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 155,
+      "bearish_count": 178,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 333,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDUSD/AUDUSD_H1_fvgs_v02.parquet"
+    },
+    "AUDUSD_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 31,
+      "bearish_count": 56,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 87,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDUSD/AUDUSD_H4_fvgs_v02.parquet"
+    },
+    "AUDUSD_M15": {
+      "input_rows": 7153,
+      "valid_ohlc_rows": 7153,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7151,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7121,
+      "bullish_count": 718,
+      "bearish_count": 842,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7137,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1560,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDUSD/AUDUSD_M15_fvgs_v02.parquet"
+    },
+    "AUDUSD_M1": {
+      "input_rows": 107211,
+      "valid_ohlc_rows": 107211,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107209,
+      "rejected_nonconsecutive_sequences": 102,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107107,
+      "bullish_count": 12696,
+      "bearish_count": 13060,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107158,
+        "TIME_GAP": 52
+      },
+      "fvg_count": 25756,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDUSD/AUDUSD_M1_fvgs_v02.parquet"
+    },
+    "AUDUSD_M5": {
+      "input_rows": 21453,
+      "valid_ohlc_rows": 21453,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21451,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21417,
+      "bullish_count": 2368,
+      "bearish_count": 2534,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21435,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4902,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDUSD/AUDUSD_M5_fvgs_v02.parquet"
+    },
+    "AUDUSD_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDUSD/AUDUSD_MN1_fvgs_v02.parquet"
+    },
+    "AUDUSD_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 0,
+      "bearish_count": 8,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 8,
+      "output": "data/features/fvg_poi_v02/20261221_114810/AUDUSD/AUDUSD_W1_fvgs_v02.parquet"
+    },
+    "CADJPY_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 5,
+      "bearish_count": 3,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 8,
+      "output": "data/features/fvg_poi_v02/20261221_114810/CADJPY/CADJPY_D1_fvgs_v02.parquet"
+    },
+    "CADJPY_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 183,
+      "bearish_count": 156,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 339,
+      "output": "data/features/fvg_poi_v02/20261221_114810/CADJPY/CADJPY_H1_fvgs_v02.parquet"
+    },
+    "CADJPY_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 43,
+      "bearish_count": 44,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 87,
+      "output": "data/features/fvg_poi_v02/20261221_114810/CADJPY/CADJPY_H4_fvgs_v02.parquet"
+    },
+    "CADJPY_M15": {
+      "input_rows": 7153,
+      "valid_ohlc_rows": 7153,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7151,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7121,
+      "bullish_count": 819,
+      "bearish_count": 704,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7137,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1523,
+      "output": "data/features/fvg_poi_v02/20261221_114810/CADJPY/CADJPY_M15_fvgs_v02.parquet"
+    },
+    "CADJPY_M1": {
+      "input_rows": 107206,
+      "valid_ohlc_rows": 107206,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107204,
+      "rejected_nonconsecutive_sequences": 94,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107110,
+      "bullish_count": 12841,
+      "bearish_count": 12225,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107158,
+        "TIME_GAP": 47
+      },
+      "fvg_count": 25066,
+      "output": "data/features/fvg_poi_v02/20261221_114810/CADJPY/CADJPY_M1_fvgs_v02.parquet"
+    },
+    "CADJPY_M5": {
+      "input_rows": 21453,
+      "valid_ohlc_rows": 21453,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21451,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21417,
+      "bullish_count": 2421,
+      "bearish_count": 2273,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21435,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4694,
+      "output": "data/features/fvg_poi_v02/20261221_114810/CADJPY/CADJPY_M5_fvgs_v02.parquet"
+    },
+    "CADJPY_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 0,
+      "output": "data/features/fvg_poi_v02/20261221_114810/CADJPY/CADJPY_MN1_fvgs_v02.parquet"
+    },
+    "CADJPY_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 0,
+      "output": "data/features/fvg_poi_v02/20261221_114810/CADJPY/CADJPY_W1_fvgs_v02.parquet"
+    },
+    "EURAUD_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 6,
+      "bearish_count": 5,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 11,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURAUD/EURAUD_D1_fvgs_v02.parquet"
+    },
+    "EURAUD_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 185,
+      "bearish_count": 175,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 360,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURAUD/EURAUD_H1_fvgs_v02.parquet"
+    },
+    "EURAUD_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 48,
+      "bearish_count": 40,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 88,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURAUD/EURAUD_H4_fvgs_v02.parquet"
+    },
+    "EURAUD_M15": {
+      "input_rows": 7152,
+      "valid_ohlc_rows": 7152,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7150,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7120,
+      "bullish_count": 770,
+      "bearish_count": 790,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7136,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1560,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURAUD/EURAUD_M15_fvgs_v02.parquet"
+    },
+    "EURAUD_M1": {
+      "input_rows": 107214,
+      "valid_ohlc_rows": 107214,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107212,
+      "rejected_nonconsecutive_sequences": 67,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107145,
+      "bullish_count": 12601,
+      "bearish_count": 12422,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107178,
+        "TIME_GAP": 35
+      },
+      "fvg_count": 25023,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURAUD/EURAUD_M1_fvgs_v02.parquet"
+    },
+    "EURAUD_M5": {
+      "input_rows": 21450,
+      "valid_ohlc_rows": 21450,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21448,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21414,
+      "bullish_count": 2382,
+      "bearish_count": 2330,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21432,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4712,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURAUD/EURAUD_M5_fvgs_v02.parquet"
+    },
+    "EURAUD_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 1,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURAUD/EURAUD_MN1_fvgs_v02.parquet"
+    },
+    "EURAUD_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 2,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 2,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURAUD/EURAUD_W1_fvgs_v02.parquet"
+    },
+    "EURCAD_D1": {
+      "input_rows": 78,
+      "valid_ohlc_rows": 78,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 76,
+      "rejected_nonconsecutive_sequences": 28,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 48,
+      "bullish_count": 1,
+      "bearish_count": 6,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 63,
+        "TIME_GAP": 14
+      },
+      "fvg_count": 7,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCAD/EURCAD_D1_fvgs_v02.parquet"
+    },
+    "EURCAD_H1": {
+      "input_rows": 1670,
+      "valid_ohlc_rows": 1670,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1668,
+      "rejected_nonconsecutive_sequences": 28,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1640,
+      "bullish_count": 158,
+      "bearish_count": 173,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1655,
+        "TIME_GAP": 14
+      },
+      "fvg_count": 331,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCAD/EURCAD_H1_fvgs_v02.parquet"
+    },
+    "EURCAD_H4": {
+      "input_rows": 432,
+      "valid_ohlc_rows": 432,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 430,
+      "rejected_nonconsecutive_sequences": 28,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 402,
+      "bullish_count": 31,
+      "bearish_count": 56,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 417,
+        "TIME_GAP": 14
+      },
+      "fvg_count": 87,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCAD/EURCAD_H4_fvgs_v02.parquet"
+    },
+    "EURCAD_M15": {
+      "input_rows": 6674,
+      "valid_ohlc_rows": 6674,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 6672,
+      "rejected_nonconsecutive_sequences": 28,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 6644,
+      "bullish_count": 692,
+      "bearish_count": 754,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 6659,
+        "TIME_GAP": 14
+      },
+      "fvg_count": 1446,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCAD/EURCAD_M15_fvgs_v02.parquet"
+    },
+    "EURCAD_M1": {
+      "input_rows": 100003,
+      "valid_ohlc_rows": 100003,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 100001,
+      "rejected_nonconsecutive_sequences": 113,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 99888,
+      "bullish_count": 10584,
+      "bearish_count": 10804,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 99943,
+        "TIME_GAP": 59
+      },
+      "fvg_count": 21388,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCAD/EURCAD_M1_fvgs_v02.parquet"
+    },
+    "EURCAD_M5": {
+      "input_rows": 20015,
+      "valid_ohlc_rows": 20015,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 20013,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 19979,
+      "bullish_count": 2119,
+      "bearish_count": 2211,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 19997,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4330,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCAD/EURCAD_M5_fvgs_v02.parquet"
+    },
+    "EURCAD_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCAD/EURCAD_MN1_fvgs_v02.parquet"
+    },
+    "EURCAD_W1": {
+      "input_rows": 15,
+      "valid_ohlc_rows": 15,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 13,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 13,
+      "bullish_count": 0,
+      "bearish_count": 3,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 14
+      },
+      "fvg_count": 3,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCAD/EURCAD_W1_fvgs_v02.parquet"
+    },
+    "EURCHF_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 5,
+      "bearish_count": 8,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 13,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCHF/EURCHF_D1_fvgs_v02.parquet"
+    },
+    "EURCHF_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 167,
+      "bearish_count": 169,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 336,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCHF/EURCHF_H1_fvgs_v02.parquet"
+    },
+    "EURCHF_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 42,
+      "bearish_count": 36,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 78,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCHF/EURCHF_H4_fvgs_v02.parquet"
+    },
+    "EURCHF_M15": {
+      "input_rows": 7152,
+      "valid_ohlc_rows": 7152,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7150,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7120,
+      "bullish_count": 750,
+      "bearish_count": 723,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7136,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1473,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCHF/EURCHF_M15_fvgs_v02.parquet"
+    },
+    "EURCHF_M1": {
+      "input_rows": 107207,
+      "valid_ohlc_rows": 107207,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107205,
+      "rejected_nonconsecutive_sequences": 72,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107133,
+      "bullish_count": 11085,
+      "bearish_count": 10786,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107169,
+        "TIME_GAP": 37
+      },
+      "fvg_count": 21871,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCHF/EURCHF_M1_fvgs_v02.parquet"
+    },
+    "EURCHF_M5": {
+      "input_rows": 21449,
+      "valid_ohlc_rows": 21449,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21447,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21413,
+      "bullish_count": 2139,
+      "bearish_count": 2177,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21431,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4316,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCHF/EURCHF_M5_fvgs_v02.parquet"
+    },
+    "EURCHF_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCHF/EURCHF_MN1_fvgs_v02.parquet"
+    },
+    "EURCHF_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 1,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURCHF/EURCHF_W1_fvgs_v02.parquet"
+    },
+    "EURGBP_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 2,
+      "bearish_count": 6,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 8,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURGBP/EURGBP_D1_fvgs_v02.parquet"
+    },
+    "EURGBP_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 140,
+      "bearish_count": 159,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 299,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURGBP/EURGBP_H1_fvgs_v02.parquet"
+    },
+    "EURGBP_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 30,
+      "bearish_count": 35,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 65,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURGBP/EURGBP_H4_fvgs_v02.parquet"
+    },
+    "EURGBP_M15": {
+      "input_rows": 7154,
+      "valid_ohlc_rows": 7154,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7152,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7122,
+      "bullish_count": 633,
+      "bearish_count": 705,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7138,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1338,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURGBP/EURGBP_M15_fvgs_v02.parquet"
+    },
+    "EURGBP_M1": {
+      "input_rows": 107209,
+      "valid_ohlc_rows": 107209,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107207,
+      "rejected_nonconsecutive_sequences": 122,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107085,
+      "bullish_count": 8660,
+      "bearish_count": 9137,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107146,
+        "TIME_GAP": 62
+      },
+      "fvg_count": 17797,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURGBP/EURGBP_M1_fvgs_v02.parquet"
+    },
+    "EURGBP_M5": {
+      "input_rows": 21455,
+      "valid_ohlc_rows": 21455,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21453,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21419,
+      "bullish_count": 1882,
+      "bearish_count": 2021,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21437,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 3903,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURGBP/EURGBP_M5_fvgs_v02.parquet"
+    },
+    "EURGBP_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURGBP/EURGBP_MN1_fvgs_v02.parquet"
+    },
+    "EURGBP_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 0,
+      "bearish_count": 4,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 4,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURGBP/EURGBP_W1_fvgs_v02.parquet"
+    },
+    "EURJPY_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 4,
+      "bearish_count": 5,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 9,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURJPY/EURJPY_D1_fvgs_v02.parquet"
+    },
+    "EURJPY_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 188,
+      "bearish_count": 181,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 369,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURJPY/EURJPY_H1_fvgs_v02.parquet"
+    },
+    "EURJPY_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 43,
+      "bearish_count": 57,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 100,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURJPY/EURJPY_H4_fvgs_v02.parquet"
+    },
+    "EURJPY_M15": {
+      "input_rows": 7151,
+      "valid_ohlc_rows": 7151,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7149,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7119,
+      "bullish_count": 767,
+      "bearish_count": 779,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7135,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1546,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURJPY/EURJPY_M15_fvgs_v02.parquet"
+    },
+    "EURJPY_M1": {
+      "input_rows": 107211,
+      "valid_ohlc_rows": 107211,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107209,
+      "rejected_nonconsecutive_sequences": 62,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107147,
+      "bullish_count": 12953,
+      "bearish_count": 12620,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107179,
+        "TIME_GAP": 31
+      },
+      "fvg_count": 25573,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURJPY/EURJPY_M1_fvgs_v02.parquet"
+    },
+    "EURJPY_M5": {
+      "input_rows": 21448,
+      "valid_ohlc_rows": 21448,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21446,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21412,
+      "bullish_count": 2427,
+      "bearish_count": 2379,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21430,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4806,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURJPY/EURJPY_M5_fvgs_v02.parquet"
+    },
+    "EURJPY_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 0,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURJPY/EURJPY_MN1_fvgs_v02.parquet"
+    },
+    "EURJPY_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 2,
+      "output": "data/features/fvg_poi_v02/20261221_114810/EURJPY/EURJPY_W1_fvgs_v02.parquet"
+    },
+    "GBPAUD_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 7,
+      "bearish_count": 5,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 12,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPAUD/GBPAUD_D1_fvgs_v02.parquet"
+    },
+    "GBPAUD_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 174,
+      "bearish_count": 151,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 325,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPAUD/GBPAUD_H1_fvgs_v02.parquet"
+    },
+    "GBPAUD_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 46,
+      "bearish_count": 37,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 83,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPAUD/GBPAUD_H4_fvgs_v02.parquet"
+    },
+    "GBPAUD_M15": {
+      "input_rows": 7152,
+      "valid_ohlc_rows": 7152,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7150,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7120,
+      "bullish_count": 770,
+      "bearish_count": 712,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7136,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1482,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPAUD/GBPAUD_M15_fvgs_v02.parquet"
+    },
+    "GBPAUD_M1": {
+      "input_rows": 107195,
+      "valid_ohlc_rows": 107195,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107193,
+      "rejected_nonconsecutive_sequences": 84,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107109,
+      "bullish_count": 11760,
+      "bearish_count": 11329,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107151,
+        "TIME_GAP": 43
+      },
+      "fvg_count": 23089,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPAUD/GBPAUD_M1_fvgs_v02.parquet"
+    },
+    "GBPAUD_M5": {
+      "input_rows": 21450,
+      "valid_ohlc_rows": 21450,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21448,
+      "rejected_nonconsecutive_sequences": 36,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21412,
+      "bullish_count": 2320,
+      "bearish_count": 2213,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21431,
+        "TIME_GAP": 18
+      },
+      "fvg_count": 4533,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPAUD/GBPAUD_M5_fvgs_v02.parquet"
+    },
+    "GBPAUD_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 1,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPAUD/GBPAUD_MN1_fvgs_v02.parquet"
+    },
+    "GBPAUD_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 4,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 4,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPAUD/GBPAUD_W1_fvgs_v02.parquet"
+    },
+    "GBPJPY_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 6,
+      "bearish_count": 5,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 11,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPJPY/GBPJPY_D1_fvgs_v02.parquet"
+    },
+    "GBPJPY_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 179,
+      "bearish_count": 161,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 340,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPJPY/GBPJPY_H1_fvgs_v02.parquet"
+    },
+    "GBPJPY_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 50,
+      "bearish_count": 47,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 97,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPJPY/GBPJPY_H4_fvgs_v02.parquet"
+    },
+    "GBPJPY_M15": {
+      "input_rows": 7153,
+      "valid_ohlc_rows": 7153,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7151,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7121,
+      "bullish_count": 786,
+      "bearish_count": 743,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7137,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1529,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPJPY/GBPJPY_M15_fvgs_v02.parquet"
+    },
+    "GBPJPY_M1": {
+      "input_rows": 107208,
+      "valid_ohlc_rows": 107208,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107206,
+      "rejected_nonconsecutive_sequences": 84,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107122,
+      "bullish_count": 13091,
+      "bearish_count": 12602,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107165,
+        "TIME_GAP": 42
+      },
+      "fvg_count": 25693,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPJPY/GBPJPY_M1_fvgs_v02.parquet"
+    },
+    "GBPJPY_M5": {
+      "input_rows": 21452,
+      "valid_ohlc_rows": 21452,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21450,
+      "rejected_nonconsecutive_sequences": 36,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21414,
+      "bullish_count": 2413,
+      "bearish_count": 2331,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21433,
+        "TIME_GAP": 18
+      },
+      "fvg_count": 4744,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPJPY/GBPJPY_M5_fvgs_v02.parquet"
+    },
+    "GBPJPY_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 0,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPJPY/GBPJPY_MN1_fvgs_v02.parquet"
+    },
+    "GBPJPY_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPJPY/GBPJPY_W1_fvgs_v02.parquet"
+    },
+    "GBPUSD_D1": {
+      "input_rows": 163,
+      "valid_ohlc_rows": 163,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 161,
+      "rejected_nonconsecutive_sequences": 58,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 103,
+      "bullish_count": 14,
+      "bearish_count": 14,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 133,
+        "TIME_GAP": 29
+      },
+      "fvg_count": 28,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPUSD/GBPUSD_D1_fvgs_v02.parquet"
+    },
+    "GBPUSD_H1": {
+      "input_rows": 3324,
+      "valid_ohlc_rows": 3324,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 3322,
+      "rejected_nonconsecutive_sequences": 60,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 3262,
+      "bullish_count": 326,
+      "bearish_count": 329,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3293,
+        "TIME_GAP": 30
+      },
+      "fvg_count": 655,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPUSD/GBPUSD_H1_fvgs_v02.parquet"
+    },
+    "GBPUSD_H4": {
+      "input_rows": 862,
+      "valid_ohlc_rows": 862,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 860,
+      "rejected_nonconsecutive_sequences": 60,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 800,
+      "bullish_count": 90,
+      "bearish_count": 88,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 831,
+        "TIME_GAP": 30
+      },
+      "fvg_count": 178,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPUSD/GBPUSD_H4_fvgs_v02.parquet"
+    },
+    "GBPUSD_M15": {
+      "input_rows": 13284,
+      "valid_ohlc_rows": 13284,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 13282,
+      "rejected_nonconsecutive_sequences": 60,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 13222,
+      "bullish_count": 1418,
+      "bearish_count": 1461,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 13253,
+        "TIME_GAP": 30
+      },
+      "fvg_count": 2879,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPUSD/GBPUSD_M15_fvgs_v02.parquet"
+    },
+    "GBPUSD_M1": {
+      "input_rows": 199078,
+      "valid_ohlc_rows": 199078,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 199076,
+      "rejected_nonconsecutive_sequences": 229,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 198847,
+      "bullish_count": 24373,
+      "bearish_count": 24306,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 198961,
+        "TIME_GAP": 116
+      },
+      "fvg_count": 48679,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPUSD/GBPUSD_M1_fvgs_v02.parquet"
+    },
+    "GBPUSD_M5": {
+      "input_rows": 39844,
+      "valid_ohlc_rows": 39844,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 39842,
+      "rejected_nonconsecutive_sequences": 68,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 39774,
+      "bullish_count": 4575,
+      "bearish_count": 4650,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 39809,
+        "TIME_GAP": 34
+      },
+      "fvg_count": 9225,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPUSD/GBPUSD_M5_fvgs_v02.parquet"
+    },
+    "GBPUSD_MN1": {
+      "input_rows": 8,
+      "valid_ohlc_rows": 8,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 6,
+      "rejected_nonconsecutive_sequences": 2,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 4,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 6,
+        "TIME_GAP": 1
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPUSD/GBPUSD_MN1_fvgs_v02.parquet"
+    },
+    "GBPUSD_W1": {
+      "input_rows": 30,
+      "valid_ohlc_rows": 30,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 28,
+      "rejected_nonconsecutive_sequences": 2,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 26,
+      "bullish_count": 4,
+      "bearish_count": 6,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 28,
+        "TIME_GAP": 1
+      },
+      "fvg_count": 10,
+      "output": "data/features/fvg_poi_v02/20261221_114810/GBPUSD/GBPUSD_W1_fvgs_v02.parquet"
+    },
+    "NZDJPY_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 4,
+      "bearish_count": 6,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 10,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDJPY/NZDJPY_D1_fvgs_v02.parquet"
+    },
+    "NZDJPY_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 160,
+      "bearish_count": 171,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 331,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDJPY/NZDJPY_H1_fvgs_v02.parquet"
+    },
+    "NZDJPY_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 44,
+      "bearish_count": 49,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 93,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDJPY/NZDJPY_H4_fvgs_v02.parquet"
+    },
+    "NZDJPY_M15": {
+      "input_rows": 7152,
+      "valid_ohlc_rows": 7152,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7150,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7120,
+      "bullish_count": 746,
+      "bearish_count": 755,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7136,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1501,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDJPY/NZDJPY_M15_fvgs_v02.parquet"
+    },
+    "NZDJPY_M1": {
+      "input_rows": 107209,
+      "valid_ohlc_rows": 107209,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107207,
+      "rejected_nonconsecutive_sequences": 80,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107127,
+      "bullish_count": 11987,
+      "bearish_count": 11953,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107168,
+        "TIME_GAP": 40
+      },
+      "fvg_count": 23940,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDJPY/NZDJPY_M1_fvgs_v02.parquet"
+    },
+    "NZDJPY_M5": {
+      "input_rows": 21451,
+      "valid_ohlc_rows": 21451,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21449,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21415,
+      "bullish_count": 2384,
+      "bearish_count": 2351,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21433,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4735,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDJPY/NZDJPY_M5_fvgs_v02.parquet"
+    },
+    "NZDJPY_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDJPY/NZDJPY_MN1_fvgs_v02.parquet"
+    },
+    "NZDJPY_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 0,
+      "bearish_count": 2,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 2,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDJPY/NZDJPY_W1_fvgs_v02.parquet"
+    },
+    "NZDUSD_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 1,
+      "bearish_count": 7,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 8,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDUSD/NZDUSD_D1_fvgs_v02.parquet"
+    },
+    "NZDUSD_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 162,
+      "bearish_count": 192,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 354,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDUSD/NZDUSD_H1_fvgs_v02.parquet"
+    },
+    "NZDUSD_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 37,
+      "bearish_count": 56,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 93,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDUSD/NZDUSD_H4_fvgs_v02.parquet"
+    },
+    "NZDUSD_M15": {
+      "input_rows": 7154,
+      "valid_ohlc_rows": 7154,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7152,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7122,
+      "bullish_count": 698,
+      "bearish_count": 839,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7138,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1537,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDUSD/NZDUSD_M15_fvgs_v02.parquet"
+    },
+    "NZDUSD_M1": {
+      "input_rows": 107209,
+      "valid_ohlc_rows": 107209,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107207,
+      "rejected_nonconsecutive_sequences": 123,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107084,
+      "bullish_count": 12728,
+      "bearish_count": 13066,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107144,
+        "TIME_GAP": 64
+      },
+      "fvg_count": 25794,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDUSD/NZDUSD_M1_fvgs_v02.parquet"
+    },
+    "NZDUSD_M5": {
+      "input_rows": 21456,
+      "valid_ohlc_rows": 21456,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21454,
+      "rejected_nonconsecutive_sequences": 34,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21420,
+      "bullish_count": 2349,
+      "bearish_count": 2483,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21438,
+        "TIME_GAP": 17
+      },
+      "fvg_count": 4832,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDUSD/NZDUSD_M5_fvgs_v02.parquet"
+    },
+    "NZDUSD_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 1,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDUSD/NZDUSD_MN1_fvgs_v02.parquet"
+    },
+    "NZDUSD_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 1,
+      "bearish_count": 5,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 6,
+      "output": "data/features/fvg_poi_v02/20261221_114810/NZDUSD/NZDUSD_W1_fvgs_v02.parquet"
+    },
+    "USDCAD_D1": {
+      "input_rows": 84,
+      "valid_ohlc_rows": 84,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 82,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 52,
+      "bullish_count": 8,
+      "bearish_count": 4,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 68,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 12,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCAD/USDCAD_D1_fvgs_v02.parquet"
+    },
+    "USDCAD_H1": {
+      "input_rows": 1790,
+      "valid_ohlc_rows": 1790,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 1788,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 1758,
+      "bullish_count": 208,
+      "bearish_count": 173,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 1774,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 381,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCAD/USDCAD_H1_fvgs_v02.parquet"
+    },
+    "USDCAD_H4": {
+      "input_rows": 463,
+      "valid_ohlc_rows": 463,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 461,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 431,
+      "bullish_count": 58,
+      "bearish_count": 35,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 447,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 93,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCAD/USDCAD_H4_fvgs_v02.parquet"
+    },
+    "USDCAD_M15": {
+      "input_rows": 7154,
+      "valid_ohlc_rows": 7154,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 7152,
+      "rejected_nonconsecutive_sequences": 30,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 7122,
+      "bullish_count": 799,
+      "bearish_count": 761,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 7138,
+        "TIME_GAP": 15
+      },
+      "fvg_count": 1560,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCAD/USDCAD_M15_fvgs_v02.parquet"
+    },
+    "USDCAD_M1": {
+      "input_rows": 107205,
+      "valid_ohlc_rows": 107205,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 107203,
+      "rejected_nonconsecutive_sequences": 111,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107092,
+      "bullish_count": 12861,
+      "bearish_count": 12334,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 107147,
+        "TIME_GAP": 57
+      },
+      "fvg_count": 25195,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCAD/USDCAD_M1_fvgs_v02.parquet"
+    },
+    "USDCAD_M5": {
+      "input_rows": 21454,
+      "valid_ohlc_rows": 21454,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 21452,
+      "rejected_nonconsecutive_sequences": 36,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 21416,
+      "bullish_count": 2465,
+      "bearish_count": 2340,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 21435,
+        "TIME_GAP": 18
+      },
+      "fvg_count": 4805,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCAD/USDCAD_M5_fvgs_v02.parquet"
+    },
+    "USDCAD_MN1": {
+      "input_rows": 4,
+      "valid_ohlc_rows": 4,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 2,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 2,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3
+      },
+      "fvg_count": 0,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCAD/USDCAD_MN1_fvgs_v02.parquet"
+    },
+    "USDCAD_W1": {
+      "input_rows": 16,
+      "valid_ohlc_rows": 16,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 14,
+      "rejected_nonconsecutive_sequences": 0,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 14,
+      "bullish_count": 6,
+      "bearish_count": 2,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 15
+      },
+      "fvg_count": 8,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCAD/USDCAD_W1_fvgs_v02.parquet"
+    },
+    "USDCHF_D1": {
+      "input_rows": 167,
+      "valid_ohlc_rows": 167,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 165,
+      "rejected_nonconsecutive_sequences": 58,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107,
+      "bullish_count": 19,
+      "bearish_count": 18,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 137,
+        "TIME_GAP": 29
+      },
+      "fvg_count": 37,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCHF/USDCHF_D1_fvgs_v02.parquet"
+    },
+    "USDCHF_H1": {
+      "input_rows": 3414,
+      "valid_ohlc_rows": 3414,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 3412,
+      "rejected_nonconsecutive_sequences": 60,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 3352,
+      "bullish_count": 360,
+      "bearish_count": 344,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3383,
+        "TIME_GAP": 30
+      },
+      "fvg_count": 704,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCHF/USDCHF_H1_fvgs_v02.parquet"
+    },
+    "USDCHF_H4": {
+      "input_rows": 884,
+      "valid_ohlc_rows": 884,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 882,
+      "rejected_nonconsecutive_sequences": 60,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 822,
+      "bullish_count": 86,
+      "bearish_count": 78,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 853,
+        "TIME_GAP": 30
+      },
+      "fvg_count": 164,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCHF/USDCHF_H4_fvgs_v02.parquet"
+    },
+    "USDCHF_M15": {
+      "input_rows": 13640,
+      "valid_ohlc_rows": 13640,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 13638,
+      "rejected_nonconsecutive_sequences": 60,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 13578,
+      "bullish_count": 1534,
+      "bearish_count": 1448,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 13609,
+        "TIME_GAP": 30
+      },
+      "fvg_count": 2982,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCHF/USDCHF_M15_fvgs_v02.parquet"
+    },
+    "USDCHF_M1": {
+      "input_rows": 204332,
+      "valid_ohlc_rows": 204332,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 204330,
+      "rejected_nonconsecutive_sequences": 324,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 204006,
+      "bullish_count": 25571,
+      "bearish_count": 24931,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 204161,
+        "TIME_GAP": 170
+      },
+      "fvg_count": 50502,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCHF/USDCHF_M1_fvgs_v02.parquet"
+    },
+    "USDCHF_M5": {
+      "input_rows": 40908,
+      "valid_ohlc_rows": 40908,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 40906,
+      "rejected_nonconsecutive_sequences": 70,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 40836,
+      "bullish_count": 4735,
+      "bearish_count": 4473,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 40872,
+        "TIME_GAP": 35
+      },
+      "fvg_count": 9208,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCHF/USDCHF_M5_fvgs_v02.parquet"
+    },
+    "USDCHF_MN1": {
+      "input_rows": 8,
+      "valid_ohlc_rows": 8,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 6,
+      "rejected_nonconsecutive_sequences": 2,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 4,
+      "bullish_count": 1,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 6,
+        "TIME_GAP": 1
+      },
+      "fvg_count": 2,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCHF/USDCHF_MN1_fvgs_v02.parquet"
+    },
+    "USDCHF_W1": {
+      "input_rows": 30,
+      "valid_ohlc_rows": 30,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 28,
+      "rejected_nonconsecutive_sequences": 2,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 26,
+      "bullish_count": 5,
+      "bearish_count": 3,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 28,
+        "TIME_GAP": 1
+      },
+      "fvg_count": 8,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDCHF/USDCHF_W1_fvgs_v02.parquet"
+    },
+    "USDJPY_D1": {
+      "input_rows": 169,
+      "valid_ohlc_rows": 169,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 167,
+      "rejected_nonconsecutive_sequences": 60,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 107,
+      "bullish_count": 17,
+      "bearish_count": 11,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 138,
+        "TIME_GAP": 30
+      },
+      "fvg_count": 28,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDJPY/USDJPY_D1_fvgs_v02.parquet"
+    },
+    "USDJPY_H1": {
+      "input_rows": 3444,
+      "valid_ohlc_rows": 3444,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 3442,
+      "rejected_nonconsecutive_sequences": 62,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 3380,
+      "bullish_count": 386,
+      "bearish_count": 309,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 3412,
+        "TIME_GAP": 31
+      },
+      "fvg_count": 695,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDJPY/USDJPY_H1_fvgs_v02.parquet"
+    },
+    "USDJPY_H4": {
+      "input_rows": 892,
+      "valid_ohlc_rows": 892,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 890,
+      "rejected_nonconsecutive_sequences": 62,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 828,
+      "bullish_count": 101,
+      "bearish_count": 80,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 860,
+        "TIME_GAP": 31
+      },
+      "fvg_count": 181,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDJPY/USDJPY_H4_fvgs_v02.parquet"
+    },
+    "USDJPY_M15": {
+      "input_rows": 13763,
+      "valid_ohlc_rows": 13763,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 13761,
+      "rejected_nonconsecutive_sequences": 62,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 13699,
+      "bullish_count": 1606,
+      "bearish_count": 1305,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 13731,
+        "TIME_GAP": 31
+      },
+      "fvg_count": 2911,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDJPY/USDJPY_M15_fvgs_v02.parquet"
+    },
+    "USDJPY_M1": {
+      "input_rows": 206261,
+      "valid_ohlc_rows": 206261,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 206259,
+      "rejected_nonconsecutive_sequences": 226,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 206033,
+      "bullish_count": 27601,
+      "bearish_count": 25805,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 206141,
+        "TIME_GAP": 119
+      },
+      "fvg_count": 53406,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDJPY/USDJPY_M1_fvgs_v02.parquet"
+    },
+    "USDJPY_M5": {
+      "input_rows": 41282,
+      "valid_ohlc_rows": 41282,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 41280,
+      "rejected_nonconsecutive_sequences": 68,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 41212,
+      "bullish_count": 5036,
+      "bearish_count": 4484,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 41247,
+        "TIME_GAP": 34
+      },
+      "fvg_count": 9520,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDJPY/USDJPY_M5_fvgs_v02.parquet"
+    },
+    "USDJPY_MN1": {
+      "input_rows": 8,
+      "valid_ohlc_rows": 8,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 6,
+      "rejected_nonconsecutive_sequences": 2,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 4,
+      "bullish_count": 1,
+      "bearish_count": 1,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 6,
+        "TIME_GAP": 1
+      },
+      "fvg_count": 2,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDJPY/USDJPY_MN1_fvgs_v02.parquet"
+    },
+    "USDJPY_W1": {
+      "input_rows": 31,
+      "valid_ohlc_rows": 31,
+      "invalid_ohlc_rows": 0,
+      "candidate_three_candle_sequences": 29,
+      "rejected_nonconsecutive_sequences": 2,
+      "rejected_invalid_ohlc_sequences": 0,
+      "consecutive_three_candle_sequences": 27,
+      "bullish_count": 5,
+      "bearish_count": 3,
+      "continuity_reason_counts": {
+        "NO_PREVIOUS_CANDLE": 1,
+        "CONSECUTIVE": 29,
+        "TIME_GAP": 1
+      },
+      "fvg_count": 8,
+      "output": "data/features/fvg_poi_v02/20261221_114810/USDJPY/USDJPY_W1_fvgs_v02.parquet"
+    }
+  },
+  "failures": [],
+  "limitations": [
+    "This version detects FVG formation only.",
+    "Mitigation, CE breach, invalidation and inversion lifecycle are not evaluated.",
+    "No minimum gap-size or displacement threshold is imposed.",
+    "An FVG is a POI, not an entry signal.",
+    "Continuity policy is deliberately conservative. Legitimate market closures and holidays can cause sequences to be rejected.",
+    "Calendar boundary handling uses America/New_York time. Session-calendar exceptions are not yet modelled.",
+    "D1, W1 and MN1 require further session-calendar validation.",
+    "No source candles are sorted, deduplicated or modified.",
+    "The output is a research feature, not a live execution signal."
+  ],
+  "total_fvgs": 645299,
+  "total_bullish": 324925,
+  "total_bearish": 320374,
+  "total_rejected_nonconsecutive_sequences": 5428,
+  "total_rejected_invalid_ohlc_sequences": 0
+}

@@ -1,1 +1,21 @@
 .env
+
+# Private credentials
+.env
+.env.*
+
+# Market data and generated datasets
+data/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Local market data
+/data/
+
+# Local market data
+/data/

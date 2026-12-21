@@ -1,0 +1,33 @@
+{
+  "version": "multi_timeframe_structure_v01",
+  "run_id": "20261221_103725",
+  "timezone": "America/New_York",
+  "timeframes": [
+    "D1",
+    "H1",
+    "M5"
+  ],
+  "results": [],
+  "errors": [
+    {
+      "symbol": "AUDJPY",
+      "error": "Multiple canonical files found for AUDJPY. Select the intended M1 file explicitly: [PosixPath('data/canonical/AUDJPY/PARQUET_AUDJPY_054_20261221_041519.parquet'), PosixPath('data/canonical/AUDJPY/MT5_AUDJPY_036_20261221_041519.parquet')]"
+    },
+    {
+      "symbol": "EURAUD",
+      "error": "Multiple canonical files found for EURAUD. Select the intended M1 file explicitly: [PosixPath('data/canonical/EURAUD/MT5_EURAUD_040_20261221_041519.parquet'), PosixPath('data/canonical/EURAUD/PARQUET_EURAUD_056_20261221_041519.parquet')]"
+    },
+    {
+      "symbol": "EURCAD",
+      "error": "Multiple canonical files found for EURCAD. Select the intended M1 file explicitly: [PosixPath('data/canonical/EURCAD/PARQUET_EURCAD_057_20261221_041519.parquet'), PosixPath('data/canonical/EURCAD/MT5_EURCAD_041_20261221_041519.parquet')]"
+    }
+  ],
+  "limitations": [
+    "Daily structure direction is a structural proxy, not complete daily bias.",
+    "CISD detection is a mechanical first implementation.",
+    "POI validation and Candle 2/Candle 3 rules are not yet included.",
+    "No trade entries, stops, targets or profitability are inferred.",
+    "Resampled candles use New York calendar boundaries.",
+    "M1 source gaps are preserved as reduced source_m1_count values."
+  ]
+}

@@ -1,0 +1,619 @@
+{
+  "engine": "FVG_POI_ENGINE_V0.1",
+  "run_id": "20261221_112614",
+  "input_directory": "data/features/multi_timeframe_structure_v03/20261221_105144",
+  "output_directory": "data/features/fvg_poi_v01/20261221_112614",
+  "source_rule": "TTrades FVG three-candle non-overlap definition",
+  "files_found": 144,
+  "files_processed": 6,
+  "files_failed": 138,
+  "instruments": {
+    "AUDNZD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112614/AUDNZD/AUDNZD_MN1_fvgs_v01.parquet"
+    },
+    "CADJPY_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112614/CADJPY/CADJPY_MN1_fvgs_v01.parquet"
+    },
+    "CADJPY_W1": {
+      "input_rows": 16,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112614/CADJPY/CADJPY_W1_fvgs_v01.parquet"
+    },
+    "EURJPY_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112614/EURJPY/EURJPY_MN1_fvgs_v01.parquet"
+    },
+    "GBPJPY_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112614/GBPJPY/GBPJPY_MN1_fvgs_v01.parquet"
+    },
+    "USDCAD_MN1": {
+      "input_rows": 4,
+      "fvg_count": 0,
+      "bullish_count": 0,
+      "bearish_count": 0,
+      "output": "data/features/fvg_poi_v01/20261221_112614/USDCAD/USDCAD_MN1_fvgs_v01.parquet"
+    }
+  },
+  "failures": [
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_D1_structure_v02.parquet",
+      "error": "KeyError(9)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_H1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_H4_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_M15_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_M1_structure_v02.parquet",
+      "error": "KeyError(5)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_M5_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_MN1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_W1_structure_v02.parquet",
+      "error": "KeyError(10)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_D1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_H1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_H4_structure_v02.parquet",
+      "error": "KeyError(10)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_M15_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_M1_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_M5_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_MN1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_W1_structure_v02.parquet",
+      "error": "KeyError(10)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_D1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_H1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_H4_structure_v02.parquet",
+      "error": "KeyError(8)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_M15_structure_v02.parquet",
+      "error": "KeyError(7)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_M1_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_M5_structure_v02.parquet",
+      "error": "KeyError(6)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_W1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_D1_structure_v02.parquet",
+      "error": "KeyError(6)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_H1_structure_v02.parquet",
+      "error": "KeyError(7)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_H4_structure_v02.parquet",
+      "error": "KeyError(9)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_M15_structure_v02.parquet",
+      "error": "KeyError(5)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_M1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_M5_structure_v02.parquet",
+      "error": "KeyError(5)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_MN1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_W1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_D1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_H1_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_H4_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_M15_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_M1_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_M5_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_D1_structure_v02.parquet",
+      "error": "KeyError(6)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_H1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_H4_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_M15_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_M1_structure_v02.parquet",
+      "error": "KeyError(11)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_M5_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_MN1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_W1_structure_v02.parquet",
+      "error": "KeyError(10)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_D1_structure_v02.parquet",
+      "error": "KeyError(13)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_H1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_H4_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_M15_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_M1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_M5_structure_v02.parquet",
+      "error": "KeyError(10)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_MN1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_W1_structure_v02.parquet",
+      "error": "KeyError(6)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_D1_structure_v02.parquet",
+      "error": "KeyError(6)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_H1_structure_v02.parquet",
+      "error": "KeyError(23)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_H4_structure_v02.parquet",
+      "error": "KeyError(8)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_M15_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_M1_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_M5_structure_v02.parquet",
+      "error": "KeyError(21)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_MN1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_W1_structure_v02.parquet",
+      "error": "KeyError(15)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_D1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_H1_structure_v02.parquet",
+      "error": "KeyError(7)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_H4_structure_v02.parquet",
+      "error": "KeyError(12)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_M15_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_M1_structure_v02.parquet",
+      "error": "KeyError(5)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_M5_structure_v02.parquet",
+      "error": "KeyError(8)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_MN1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_W1_structure_v02.parquet",
+      "error": "KeyError(5)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_D1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_H1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_H4_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_M15_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_M1_structure_v02.parquet",
+      "error": "KeyError(10)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_M5_structure_v02.parquet",
+      "error": "KeyError(13)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_W1_structure_v02.parquet",
+      "error": "KeyError(5)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_D1_structure_v02.parquet",
+      "error": "KeyError(6)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_H1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_H4_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_M15_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_M1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_M5_structure_v02.parquet",
+      "error": "KeyError(10)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_MN1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_W1_structure_v02.parquet",
+      "error": "KeyError(5)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_D1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_H1_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_H4_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_M15_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_M1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_M5_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_W1_structure_v02.parquet",
+      "error": "KeyError(12)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_D1_structure_v02.parquet",
+      "error": "KeyError(11)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_H1_structure_v02.parquet",
+      "error": "KeyError(5)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_H4_structure_v02.parquet",
+      "error": "KeyError(12)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_M15_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_M1_structure_v02.parquet",
+      "error": "KeyError(5)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_M5_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_MN1_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_W1_structure_v02.parquet",
+      "error": "KeyError(8)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_D1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_H1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_H4_structure_v02.parquet",
+      "error": "KeyError(9)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_M15_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_M1_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_M5_structure_v02.parquet",
+      "error": "KeyError(9)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_MN1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_W1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_D1_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_H1_structure_v02.parquet",
+      "error": "KeyError(8)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_H4_structure_v02.parquet",
+      "error": "KeyError(15)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_M15_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_M1_structure_v02.parquet",
+      "error": "KeyError(6)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_M5_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_MN1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_W1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_D1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_H1_structure_v02.parquet",
+      "error": "KeyError(8)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_H4_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_M15_structure_v02.parquet",
+      "error": "KeyError(29)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_M1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_M5_structure_v02.parquet",
+      "error": "KeyError(8)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_W1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_D1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_H1_structure_v02.parquet",
+      "error": "KeyError(6)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_H4_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_M15_structure_v02.parquet",
+      "error": "KeyError(6)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_M1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_M5_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_MN1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_W1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_D1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_H1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_H4_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_M15_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_M1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_M5_structure_v02.parquet",
+      "error": "KeyError(4)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_MN1_structure_v02.parquet",
+      "error": "KeyError(3)"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_W1_structure_v02.parquet",
+      "error": "KeyError(2)"
+    }
+  ],
+  "limitations": [
+    "This version detects FVG formation only.",
+    "Mitigation, CE breach and full inversion are not yet evaluated.",
+    "POI priority is recorded, but protected-swing-to-current-range selection is not yet implemented.",
+    "An FVG is not an entry signal.",
+    "No minimum gap-size or displacement threshold has been invented.",
+    "Input candles are not sorted, deduplicated or modified."
+  ],
+  "total_fvgs": 0,
+  "total_bullish": 0,
+  "total_bearish": 0
+}

@@ -1,0 +1,12 @@
+QUANTFORGE — CANONICAL INTEGRITY AUDIT
+=======================================================
+Files inspected: 21
+Files with review flags: 17
+Read errors: 0
+Schema errors: 0
+Total rows: 15,902,152
+
+No source or canonical files were modified.
+
+JSON: reports/data_foundation/canonical_integrity_20261221_071741.json
+CSV: reports/data_foundation/canonical_integrity_20261221_071741.csv

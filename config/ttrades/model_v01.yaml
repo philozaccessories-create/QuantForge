@@ -1,0 +1,57 @@
+model:
+  name: QuantForge TTrades Integrated Model
+  version: 0.1.0
+  indicators: false
+  timezone_storage: UTC
+  display_timezone: America/New_York
+
+market_states:
+  - accumulation
+  - manipulation
+  - distribution
+  - expansion
+  - retracement
+  - consolidation
+  - reversal
+  - breakout
+  - transition
+  - unknown
+
+setup_families:
+  - reversal
+  - candle_2
+  - candle_3_continuation
+  - candle_4_continuation
+  - trend_continuation
+  - order_block_continuation
+  - breaker_block_continuation
+  - fvg_continuation
+  - ifvg_continuation
+  - po3_manipulation_reversal
+  - confirmed_breakout
+  - failed_breakout
+
+confluence:
+  smt:
+    enabled: true
+    standalone_entry: false
+  premium_discount:
+    enabled: true
+  equilibrium:
+    enabled: true
+  fibonacci_projections:
+    enabled: true
+  standard_deviation_projections:
+    enabled: true
+  po3:
+    enabled: true
+
+execution:
+  live_trading_enabled: false
+  require_backtest_validation: true
+  require_transaction_costs: true
+
+provenance:
+  required: true
+  preserve_conflicts: true
+  distinguish_fact_from_hypothesis: true

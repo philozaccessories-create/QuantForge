@@ -1,0 +1,105 @@
+{
+  "engine": "Protected Swing Engine v0.4",
+  "comparison": {
+    "v03_total": 1236,
+    "v04_total": 770,
+    "reduction": 466,
+    "reduction_pct": 37.7
+  },
+  "checks": {},
+  "instruments": {
+    "AUDJPY": {
+      "v03_events": 427,
+      "v04_events": 280,
+      "event_reduction": 147,
+      "v04_invalidated": 266,
+      "v04_still_confirmed": 14,
+      "v04_invalidation_rate_pct": 95.0,
+      "median_invalidation_hours": 1.08,
+      "mean_invalidation_hours": 20.18,
+      "poi_types": {
+        "htf_bearish_fvg": 88,
+        "htf_swing_low": 69,
+        "htf_bullish_fvg": 69,
+        "htf_swing_high": 54
+      },
+      "directions": {
+        "bullish": 143,
+        "bearish": 137
+      },
+      "invalidation_reasons": {
+        "Price breached protected level; trend-continuation context not assessed": 266,
+        "NaN": 14
+      },
+      "ordering_checks": {
+        "poi_before_cisd": 280,
+        "cisd_before_availability": 280,
+        "same_or_late_poi_touch": 0
+      },
+      "duplicate_events": 0,
+      "matching_v03_events": 142
+    },
+    "EURAUD": {
+      "v03_events": 401,
+      "v04_events": 245,
+      "event_reduction": 156,
+      "v04_invalidated": 236,
+      "v04_still_confirmed": 9,
+      "v04_invalidation_rate_pct": 96.33,
+      "median_invalidation_hours": 0.98,
+      "mean_invalidation_hours": 18.37,
+      "poi_types": {
+        "htf_bullish_fvg": 78,
+        "htf_bearish_fvg": 69,
+        "htf_swing_low": 50,
+        "htf_swing_high": 48
+      },
+      "directions": {
+        "bearish": 128,
+        "bullish": 117
+      },
+      "invalidation_reasons": {
+        "Price breached protected level; trend-continuation context not assessed": 236,
+        "NaN": 9
+      },
+      "ordering_checks": {
+        "poi_before_cisd": 245,
+        "cisd_before_availability": 245,
+        "same_or_late_poi_touch": 0
+      },
+      "duplicate_events": 0,
+      "matching_v03_events": 126
+    },
+    "EURCAD": {
+      "v03_events": 408,
+      "v04_events": 245,
+      "event_reduction": 163,
+      "v04_invalidated": 232,
+      "v04_still_confirmed": 13,
+      "v04_invalidation_rate_pct": 94.69,
+      "median_invalidation_hours": 1.48,
+      "mean_invalidation_hours": 15.68,
+      "poi_types": {
+        "htf_bearish_fvg": 83,
+        "htf_swing_high": 66,
+        "htf_bullish_fvg": 55,
+        "htf_swing_low": 41
+      },
+      "directions": {
+        "bearish": 135,
+        "bullish": 110
+      },
+      "invalidation_reasons": {
+        "Price breached protected level; trend-continuation context not assessed": 232,
+        "NaN": 13
+      },
+      "ordering_checks": {
+        "poi_before_cisd": 245,
+        "cisd_before_availability": 245,
+        "same_or_late_poi_touch": 0
+      },
+      "duplicate_events": 0,
+      "matching_v03_events": 148
+    }
+  }
+}

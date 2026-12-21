@@ -1,0 +1,14 @@
+{
+  "version": "0.2",
+  "sources_reviewed_in_this_build": 3,
+  "evidence_records": 13,
+  "identified_gaps": 6,
+  "full_dropbox_review_complete": false,
+  "v04_modified": false,
+  "outputs": [
+    "reports/source_research/source_coverage_v02/protected_swing_evidence_matrix_v02.csv",
+    "reports/source_research/source_coverage_v02/protected_swing_gap_register_v02.csv",
+    "reports/source_research/source_coverage_v02/reviewed_dropbox_sources_v02.csv",
+    "reports/source_research/source_coverage_v02/protected_swing_research_findings_v02.md"
+  ]
+}

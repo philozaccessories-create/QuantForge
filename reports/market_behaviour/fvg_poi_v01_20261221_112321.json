@@ -1,0 +1,600 @@
+{
+  "engine": "FVG_POI_ENGINE_V0.1",
+  "run_id": "20261221_112321",
+  "input_directory": "data/features/multi_timeframe_structure_v03/20261221_105144",
+  "output_directory": "data/features/fvg_poi_v01/20261221_112321",
+  "source_rule": "TTrades FVG three-candle non-overlap definition",
+  "files_found": 144,
+  "files_processed": 0,
+  "files_failed": 144,
+  "instruments": {},
+  "failures": [
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDCAD_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDCAD_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDCAD_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDCAD_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDCAD_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDCAD_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDCAD_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/timeframes/AUDCAD_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDCAD_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDJPY_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDJPY_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDJPY_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDJPY_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDJPY_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDJPY_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDJPY_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/timeframes/AUDJPY_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDJPY_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDNZD_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDNZD_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDNZD_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDNZD_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDNZD_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDNZD_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDNZD_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/timeframes/AUDNZD_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDNZD_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDUSD_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDUSD_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDUSD_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDUSD_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDUSD_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDUSD_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDUSD_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/timeframes/AUDUSD_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from AUDUSD_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from CADJPY_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from CADJPY_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from CADJPY_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from CADJPY_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from CADJPY_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from CADJPY_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from CADJPY_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/timeframes/CADJPY_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from CADJPY_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURAUD_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURAUD_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURAUD_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURAUD_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURAUD_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURAUD_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURAUD_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/timeframes/EURAUD_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURAUD_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCAD_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCAD_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCAD_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCAD_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCAD_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCAD_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCAD_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/timeframes/EURCAD_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCAD_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCHF_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCHF_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCHF_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCHF_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCHF_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCHF_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCHF_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/timeframes/EURCHF_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURCHF_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURGBP_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURGBP_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURGBP_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURGBP_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURGBP_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURGBP_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURGBP_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/timeframes/EURGBP_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURGBP_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURJPY_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURJPY_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURJPY_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURJPY_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURJPY_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURJPY_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURJPY_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/timeframes/EURJPY_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from EURJPY_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPAUD_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPAUD_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPAUD_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPAUD_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPAUD_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPAUD_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPAUD_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/timeframes/GBPAUD_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPAUD_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPJPY_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPJPY_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPJPY_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPJPY_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPJPY_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPJPY_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPJPY_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/timeframes/GBPJPY_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPJPY_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPUSD_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPUSD_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPUSD_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPUSD_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPUSD_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPUSD_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPUSD_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/timeframes/GBPUSD_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from GBPUSD_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDJPY_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDJPY_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDJPY_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDJPY_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDJPY_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDJPY_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDJPY_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/timeframes/NZDJPY_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDJPY_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDUSD_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDUSD_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDUSD_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDUSD_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDUSD_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDUSD_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDUSD_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/timeframes/NZDUSD_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from NZDUSD_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCAD_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCAD_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCAD_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCAD_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCAD_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCAD_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCAD_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/timeframes/USDCAD_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCAD_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCHF_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCHF_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCHF_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCHF_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCHF_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCHF_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCHF_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/timeframes/USDCHF_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDCHF_W1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_D1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDJPY_D1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_H1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDJPY_H1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_H4_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDJPY_H4_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_M15_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDJPY_M15_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_M1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDJPY_M1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_M5_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDJPY_M5_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_MN1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDJPY_MN1_structure_v02.parquet')"
+    },
+    {
+      "file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/timeframes/USDJPY_W1_structure_v02.parquet",
+      "error": "ValueError('Cannot identify timeframe from USDJPY_W1_structure_v02.parquet')"
+    }
+  ],
+  "limitations": [
+    "This version detects FVG formation only.",
+    "Mitigation, CE breach and full inversion are not yet evaluated.",
+    "POI priority is recorded, but protected-swing-to-current-range selection is not yet implemented.",
+    "An FVG is not an entry signal.",
+    "No minimum gap-size or displacement threshold has been invented.",
+    "Input candles are not sorted, deduplicated or modified."
+  ],
+  "total_fvgs": 0,
+  "total_bullish": 0,
+  "total_bearish": 0
+}

@@ -1,0 +1,176 @@
+{
+  "generated_utc": "2026-12-21T06:47:05.740057+00:00",
+  "datasets_with_duplicates": 17,
+  "results": [
+    {
+      "symbol": "AUDCAD",
+      "file": "data/canonical/AUDCAD/MT5_AUDCAD_035_20261221_041519.parquet",
+      "rows": 780351,
+      "duplicate_rows": 779409,
+      "duplicate_timestamp_groups": 106258,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 106257,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "AUDJPY",
+      "file": "data/canonical/AUDJPY/MT5_AUDJPY_036_20261221_041519.parquet",
+      "rows": 1100025,
+      "duplicate_rows": 1100020,
+      "duplicate_timestamp_groups": 107210,
+      "conflicting_ohlc_groups": 0,
+      "identical_ohlc_groups": 107210,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "AUDNZD",
+      "file": "data/canonical/AUDNZD/MT5_AUDNZD_037_20261221_041519.parquet",
+      "rows": 807020,
+      "duplicate_rows": 806073,
+      "duplicate_timestamp_groups": 106263,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 106262,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "AUDUSD",
+      "file": "data/canonical/AUDUSD/MT5_AUDUSD_038_20261221_041519.parquet",
+      "rows": 1000023,
+      "duplicate_rows": 1000017,
+      "duplicate_timestamp_groups": 107206,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 107205,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "CADJPY",
+      "file": "data/canonical/CADJPY/MT5_CADJPY_039_20261221_041519.parquet",
+      "rows": 900022,
+      "duplicate_rows": 899076,
+      "duplicate_timestamp_groups": 106261,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 106260,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "EURAUD",
+      "file": "data/canonical/EURAUD/MT5_EURAUD_040_20261221_041519.parquet",
+      "rows": 900025,
+      "duplicate_rows": 900014,
+      "duplicate_timestamp_groups": 107203,
+      "conflicting_ohlc_groups": 0,
+      "identical_ohlc_groups": 107203,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "EURCHF",
+      "file": "data/canonical/EURCHF/MT5_EURCHF_042_20261221_041519.parquet",
+      "rows": 700020,
+      "duplicate_rows": 699072,
+      "duplicate_timestamp_groups": 106260,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 106259,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "EURGBP",
+      "file": "data/canonical/EURGBP/MT5_EURGBP_043_20261221_041519.parquet",
+      "rows": 900023,
+      "duplicate_rows": 899076,
+      "duplicate_timestamp_groups": 106265,
+      "conflicting_ohlc_groups": 2,
+      "identical_ohlc_groups": 106263,
+      "volume_spread_difference_groups": 1
+    },
+    {
+      "symbol": "EURJPY",
+      "file": "data/canonical/EURJPY/MT5_EURJPY_044_20261221_041519.parquet",
+      "rows": 900023,
+      "duplicate_rows": 899076,
+      "duplicate_timestamp_groups": 106266,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 106265,
+      "volume_spread_difference_groups": 1
+    },
+    {
+      "symbol": "GBPAUD",
+      "file": "data/canonical/GBPAUD/MT5_GBPAUD_046_20261221_041519.parquet",
+      "rows": 700021,
+      "duplicate_rows": 699079,
+      "duplicate_timestamp_groups": 106254,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 106253,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "GBPJPY",
+      "file": "data/canonical/GBPJPY/MT5_GBPJPY_047_20261221_041519.parquet",
+      "rows": 1000026,
+      "duplicate_rows": 995039,
+      "duplicate_timestamp_groups": 102223,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 102222,
+      "volume_spread_difference_groups": 1
+    },
+    {
+      "symbol": "GBPUSD",
+      "file": "data/canonical/GBPUSD/MT5_GBPUSD_048_20261221_041519.parquet",
+      "rows": 1000023,
+      "duplicate_rows": 900967,
+      "duplicate_timestamp_groups": 100022,
+      "conflicting_ohlc_groups": 0,
+      "identical_ohlc_groups": 100022,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "NZDJPY",
+      "file": "data/canonical/NZDJPY/MT5_NZDJPY_049_20261221_041519.parquet",
+      "rows": 900022,
+      "duplicate_rows": 899075,
+      "duplicate_timestamp_groups": 106264,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 106263,
+      "volume_spread_difference_groups": 1
+    },
+    {
+      "symbol": "NZDUSD",
+      "file": "data/canonical/NZDUSD/MT5_NZDUSD_050_20261221_041519.parquet",
+      "rows": 900023,
+      "duplicate_rows": 899076,
+      "duplicate_timestamp_groups": 106263,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 106262,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "USDCAD",
+      "file": "data/canonical/USDCAD/MT5_USDCAD_051_20261221_041519.parquet",
+      "rows": 1000023,
+      "duplicate_rows": 1000017,
+      "duplicate_timestamp_groups": 107200,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 107199,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "USDCHF",
+      "file": "data/canonical/USDCHF/MT5_USDCHF_052_20261221_041519.parquet",
+      "rows": 1000023,
+      "duplicate_rows": 895713,
+      "duplicate_timestamp_groups": 100022,
+      "conflicting_ohlc_groups": 0,
+      "identical_ohlc_groups": 100022,
+      "volume_spread_difference_groups": 0
+    },
+    {
+      "symbol": "USDJPY",
+      "file": "data/canonical/USDJPY/MT5_USDJPY_053_20261221_041519.parquet",
+      "rows": 1000024,
+      "duplicate_rows": 893785,
+      "duplicate_timestamp_groups": 100023,
+      "conflicting_ohlc_groups": 1,
+      "identical_ohlc_groups": 100022,
+      "volume_spread_difference_groups": 0
+    }
+  ]
+}

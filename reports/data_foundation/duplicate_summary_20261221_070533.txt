@@ -1,0 +1,7 @@
+QUANTFORGE — DUPLICATE INVESTIGATION v0.1
+Files: 34
+Repeated timestamps: 778
+Cross-file overlaps: 0
+
+EURUSD | unique=2504992 | repeated=310 | cross-file=0 | identical=0 | conflicting=0
+USDJPY | unique=2504415 | repeated=468 | cross-file=0 | identical=0 | conflicting=0

@@ -1,0 +1,29 @@
+QUANTFORGE — DATA FOUNDATION v0.1
+=================================
+
+Generated: 2026-12-21T06:54:51
+Operating system: macOS-14.8.9-x86_64-i386-64bit-Mach-O
+
+Candidate datasets discovered: 109
+Successfully inspected: 109
+Require further inspection: 0
+
+Original files were not modified.
+
+SEARCH LOCATIONS:
+/Users/philipkwesiga/QuantForge
+/Users/philipkwesiga/eurusd_adaptive_bot/data
+/Users/philipkwesiga/Downloads
+/Users/philipkwesiga/Desktop
+/Users/philipkwesiga/Documents
+/Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Files/mt5_collector
+
+REPORTS:
+reports/data_foundation/data_inventory_20261221_065451.csv
+reports/data_foundation/data_inventory_20261221_065451.json
+
+IMPORTANT:
+This is an inventory, not a data-quality certification.
+Timestamp integrity, OHLC integrity, duplicate records,
+missing periods, timezone consistency and provenance
+will be tested in subsequent stages.

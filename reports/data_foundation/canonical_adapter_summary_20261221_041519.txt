@@ -1,0 +1,56 @@
+QUANTFORGE — CANONICAL DATA ADAPTER v0.1
+=======================================================
+Canonical copies created: 21
+Datasets deferred or failed: 45
+Rows copied: 15,902,152
+Invalid timestamps: 0
+Invalid OHLC: 0
+Duplicate timestamp rows: 15,164,584
+
+Deferred datasets:
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+USDJPY | HISTDATA | Deferred: HISTDATA timezone unresolved
+EURUSD | MT5 | Processing error: Error tokenizing data. C error: Expected 8 fields in line 30011, saw 9
+
+AUDUSD | PARQUET | No timestamp_utc column; timestamp interpretation required
+EURGBP | PARQUET | No timestamp_utc column; timestamp interpretation required
+EURUSD | PARQUET | No timestamp_utc column; timestamp interpretation required
+GBPJPY | PARQUET | No timestamp_utc column; timestamp interpretation required
+GBPUSD | PARQUET | No timestamp_utc column; timestamp interpretation required
+NZDUSD | PARQUET | No timestamp_utc column; timestamp interpretation required
+USDCAD | PARQUET | No timestamp_utc column; timestamp interpretation required
+USDCHF | PARQUET | No timestamp_utc column; timestamp interpretation required
+USDJPY | PARQUET | No timestamp_utc column; timestamp interpretation required
+EURUSD | PARQUET | No timestamp_utc column; timestamp interpretation required

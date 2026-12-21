@@ -1,0 +1,330 @@
+{
+  "registry_version": "0.1",
+  "created_utc": "2026-12-21T04:47:33.603992+00:00",
+  "source_folder": "/TTrades/TTRADES - KNOWLEDGE BASE",
+  "folder_entries_discovered": 111,
+  "sources": [
+    {
+      "source_key": "TT_FRACTAL_PLAYBOOK",
+      "title": "Fractal Model Playbook – Daily, Hourly, and 5-Minute Chart Alignment - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAbg",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_PHASES_ALL",
+      "title": "Phases of Price – Putting it all Together - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAGQ",
+      "review_status": "previously_extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_PHASE_CONSOLIDATION",
+      "title": "Phases of Price – Part 1: How to Identify and Trade Consolidations - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAbQ",
+      "review_status": "partial",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_PHASE_EXPANSION",
+      "title": "Phases of Price – Part 2: How to Identify and Trade Expansion - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAXA",
+      "review_status": "partial",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_PHASE_RETRACEMENT",
+      "title": "Phases of Price – Part 3: How to Identify and Trade Retracements - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAALA",
+      "review_status": "pending_full_review",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_MSS_CISD",
+      "title": "Market Structure Shift vs Change in State of Delivery Explained - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAMg",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_CISD",
+      "title": "Understanding Change in State of Delivery (CISD) - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAASw",
+      "review_status": "pending_full_review",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_CISD_SWINGS",
+      "title": "How Change in the State of Delivery (CISD) Confirms Swing Points - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAVA",
+      "review_status": "pending_full_review",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_IC_CISD",
+      "title": "Intracandle CISD (IC-CISD) - Improve Your Entries - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAANQ",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_PROTECTED_SWINGS",
+      "title": "Protected Swings in Trading - Identify and Confirm - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAARQ",
+      "review_status": "pending_full_review",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_STOP_PROTECTED",
+      "title": "Stop Loss Mastery – Using Protected Swings for Invalidation - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAPA",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_STOP_BETTER",
+      "title": "How to Have Better Stop Losses for Trading (TTFM) - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAYQ",
+      "review_status": "pending_full_review",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_A_PLUS",
+      "title": "A+ Entry Checklist - TTrades Fractal Model - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAARA",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_TARGETS",
+      "title": "How to Set Price Targets Using the Fractal Model - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAATg",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_IRL_ERL",
+      "title": "Internal & External Liquidity Using the TTrades Fractal Model - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAFA",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_POI",
+      "title": "The Only Points of Interest That Actually Matter For Trading - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAQQ",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_CANDLE3",
+      "title": "Candle 3 Closure Guide for Traders Using The Fractal Model - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAUw",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_CANDLE2",
+      "title": "How to Trade Candle 2 in the Fractal Model - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAIw",
+      "review_status": "pending_full_review",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_CANDLE2_CLOSE",
+      "title": "Understanding Candle 2 Closures in the Fractal Model - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAJA",
+      "review_status": "pending_full_review",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_CANDLE3_MODEL",
+      "title": "How to Trade Candle 3 in the Fractal Model - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAANg",
+      "review_status": "partial",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_TIME_RANGE",
+      "title": "When To Take Entries For Trading Expansions (Time & Range) - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAWQ",
+      "review_status": "partial",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_TIME_EXIT",
+      "title": "Using Time Based Exits For Trading Expansions (TTFM) - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAYA",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_SMT_EXIT",
+      "title": "When To Take Profit Using SMT - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAQw",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_FIB",
+      "title": "Understanding Fibonacci Projections With The Fractal Model - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAcA",
+      "review_status": "partial_visual_review_required",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_STDDEV",
+      "title": "Standard Deviation Projections Trading Guide - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAQA",
+      "review_status": "previously_extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_STDDEV_AMD",
+      "title": "Standard Deviation Projections With AMD - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAaw",
+      "review_status": "previously_extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_POSITION_SIZE",
+      "title": "Position Sizing in Trading: The Key to Consistent Profits - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAYw",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_BACKTEST",
+      "title": "Backtesting Simplified: A Clear Step-by-Step Approach - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAALg",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_DEALING_RANGE",
+      "title": "Understanding Dealing Ranges in Trading (Get Better Risk Reward) - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAcQ",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_TIMEFRAME_ALIGNMENT",
+      "title": "Time Frame Alignment - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAeQ",
+      "review_status": "partial",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_TOP_DOWN",
+      "title": "Top-Down Analysis in Trading - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAIA",
+      "review_status": "extracted",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_HRLR_LRLR",
+      "title": "High Resistance vs Low Resistance Liquidity in Trading - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAVw",
+      "review_status": "partial",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_BREAKER_CONT",
+      "title": "Trading Breaker Blocks for Continuations - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAgA",
+      "review_status": "partial",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_BREAKER",
+      "title": "Breaker Blocks Simplified - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAWg",
+      "review_status": "partial",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_ORDERBLOCK_CONT",
+      "title": "Using Order Blocks for Continuations - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAZg",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_FVG",
+      "title": "Understanding Fair Value Gaps - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAATA",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_IFVG",
+      "title": "Inversion Fair Value Gaps Explained (IFVG) - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAVQ",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_LIQUIDITY",
+      "title": "Understanding Liquidity: Buy Side, Sell Side, and Swing Points - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAJQ",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_DAILY_BIAS",
+      "title": "Easy Daily Bias Using a Mechanical Trading Framework - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAJg",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_DAILY_INVALIDATION",
+      "title": "Trading the Invalidation of Daily Bias - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAMA",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_ADR",
+      "title": "How to Use Average Daily Range (ADR) with PDH / PDL - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAASg",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_POSITIONAL_ENTRY",
+      "title": "Positional Entries - Enter Before The Expansion - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAaA",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_RELATIVE_STRENGTH",
+      "title": "Relative Strength & Weakness + SMT Divergence (Full Guide) - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAcw",
+      "review_status": "pending_extraction",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_FRACTAL_INDICATOR",
+      "title": "TTrades Fractal Model Indicator - Full Guide - TTrades.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAPQ",
+      "review_status": "not_extracted_size_over_5MiB",
+      "authority": "primary_source_guide"
+    },
+    {
+      "source_key": "TT_TSPOT",
+      "title": "Understanding20T-spot20TTrades20PDF.pdf",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAZA",
+      "review_status": "not_extracted_size_over_5MiB",
+      "authority": "primary_source_guide"
+    }
+  ],
+  "limitations": [
+    "The source folder listing contains 111 entries; this registry currently indexes the core documents selected for the first implementation pass.",
+    "The 27 MB Fractal Model Indicator guide exceeds the Dropbox text extraction limit and requires an alternate review route.",
+    "The 6 MB T-spot PDF exceeds the Dropbox text extraction limit and requires an alternate review route.",
+    "Some extraction output was truncated and additional fetches encountered a rate limit.",
+    "A source marked partial or pending has not been treated as fully reviewed."
+  ]
+}

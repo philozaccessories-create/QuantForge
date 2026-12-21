@@ -1,0 +1,1235 @@
+{
+  "version": "multi_timeframe_structure_v03",
+  "run_id": "20261221_105144",
+  "timezone": "America/New_York",
+  "session_convention": {
+    "daily": "5 PM New York to 5 PM next day",
+    "weekly": "Sunday 5 PM to following Sunday 5 PM",
+    "monthly": "First calendar day 5 PM to next month's first day 5 PM"
+  },
+  "hierarchies": {
+    "monthly_daily_hourly": {
+      "higher": "MN1",
+      "intermediate": "D1",
+      "entry": "H1"
+    },
+    "weekly_4h_15m": {
+      "higher": "W1",
+      "intermediate": "H4",
+      "entry": "M15"
+    },
+    "daily_hourly_5m": {
+      "higher": "D1",
+      "intermediate": "H1",
+      "entry": "M5"
+    },
+    "4h_15m_1m": {
+      "higher": "H4",
+      "intermediate": "M15",
+      "entry": "M1"
+    }
+  },
+  "results": [
+    {
+      "symbol": "AUDCAD",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/AUDCAD/AUDCAD_resolved_v01.parquet",
+      "m1_rows": 107199,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7153,
+        "M5": 21454,
+        "M1": 107199
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/monthly_daily_hourly/AUDCAD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7153,
+          "alignment_counts": {
+            "not_aligned": 5355,
+            "bearish_aligned": 1715,
+            "incomplete": 83
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/weekly_4h_15m/AUDCAD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21454,
+          "alignment_counts": {
+            "not_aligned": 17281,
+            "bearish_aligned": 3258,
+            "bullish_aligned": 679,
+            "incomplete": 236
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/daily_hourly_5m/AUDCAD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107199,
+          "alignment_counts": {
+            "not_aligned": 90637,
+            "bearish_aligned": 11610,
+            "bullish_aligned": 4730,
+            "incomplete": 222
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDCAD/4h_15m_1m/AUDCAD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "AUDJPY",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/AUDJPY/AUDJPY_resolved_v01.parquet",
+      "m1_rows": 107215,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7153,
+        "M5": 21454,
+        "M1": 107215
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/monthly_daily_hourly/AUDJPY_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7153,
+          "alignment_counts": {
+            "not_aligned": 6100,
+            "bearish_aligned": 970,
+            "incomplete": 83
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/weekly_4h_15m/AUDJPY_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21454,
+          "alignment_counts": {
+            "not_aligned": 17815,
+            "bearish_aligned": 2319,
+            "bullish_aligned": 1085,
+            "incomplete": 235
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/daily_hourly_5m/AUDJPY_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107215,
+          "alignment_counts": {
+            "not_aligned": 89631,
+            "bearish_aligned": 9290,
+            "bullish_aligned": 8075,
+            "incomplete": 219
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDJPY/4h_15m_1m/AUDJPY_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "AUDNZD",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/AUDNZD/AUDNZD_resolved_v01.parquet",
+      "m1_rows": 107209,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7153,
+        "M5": 21453,
+        "M1": 107209
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/monthly_daily_hourly/AUDNZD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7153,
+          "alignment_counts": {
+            "not_aligned": 6945,
+            "bearish_aligned": 125,
+            "incomplete": 83
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/weekly_4h_15m/AUDNZD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21453,
+          "alignment_counts": {
+            "not_aligned": 17435,
+            "bearish_aligned": 2412,
+            "bullish_aligned": 1371,
+            "incomplete": 235
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/daily_hourly_5m/AUDNZD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107209,
+          "alignment_counts": {
+            "not_aligned": 90452,
+            "bearish_aligned": 8961,
+            "bullish_aligned": 7442,
+            "incomplete": 354
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDNZD/4h_15m_1m/AUDNZD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "AUDUSD",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/AUDUSD/AUDUSD_resolved_v01.parquet",
+      "m1_rows": 107211,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7153,
+        "M5": 21453,
+        "M1": 107211
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/monthly_daily_hourly/AUDUSD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7153,
+          "alignment_counts": {
+            "not_aligned": 5737,
+            "bearish_aligned": 1333,
+            "incomplete": 83
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/weekly_4h_15m/AUDUSD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21453,
+          "alignment_counts": {
+            "not_aligned": 17267,
+            "bearish_aligned": 2893,
+            "bullish_aligned": 1058,
+            "incomplete": 235
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/daily_hourly_5m/AUDUSD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107211,
+          "alignment_counts": {
+            "not_aligned": 88724,
+            "bearish_aligned": 13515,
+            "bullish_aligned": 4752,
+            "incomplete": 220
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/AUDUSD/4h_15m_1m/AUDUSD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "CADJPY",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/CADJPY/CADJPY_resolved_v01.parquet",
+      "m1_rows": 107206,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7153,
+        "M5": 21453,
+        "M1": 107206
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/monthly_daily_hourly/CADJPY_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7153,
+          "alignment_counts": {
+            "not_aligned": 6723,
+            "incomplete": 430
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/weekly_4h_15m/CADJPY_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21453,
+          "alignment_counts": {
+            "not_aligned": 18230,
+            "bullish_aligned": 1927,
+            "bearish_aligned": 1061,
+            "incomplete": 235
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/daily_hourly_5m/CADJPY_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107206,
+          "alignment_counts": {
+            "not_aligned": 92977,
+            "bullish_aligned": 7388,
+            "bearish_aligned": 6625,
+            "incomplete": 216
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/CADJPY/4h_15m_1m/CADJPY_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "EURAUD",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/EURAUD/EURAUD_resolved_v01.parquet",
+      "m1_rows": 107214,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7152,
+        "M5": 21450,
+        "M1": 107214
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/monthly_daily_hourly/EURAUD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7152,
+          "alignment_counts": {
+            "not_aligned": 6411,
+            "bearish_aligned": 549,
+            "bullish_aligned": 99,
+            "incomplete": 93
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/weekly_4h_15m/EURAUD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21450,
+          "alignment_counts": {
+            "not_aligned": 18666,
+            "bearish_aligned": 1593,
+            "bullish_aligned": 960,
+            "incomplete": 231
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/daily_hourly_5m/EURAUD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107214,
+          "alignment_counts": {
+            "not_aligned": 89403,
+            "bullish_aligned": 9373,
+            "bearish_aligned": 8241,
+            "incomplete": 197
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURAUD/4h_15m_1m/EURAUD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "EURCHF",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/EURCHF/EURCHF_resolved_v01.parquet",
+      "m1_rows": 107207,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7152,
+        "M5": 21449,
+        "M1": 107207
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/monthly_daily_hourly/EURCHF_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7152,
+          "alignment_counts": {
+            "not_aligned": 6927,
+            "bearish_aligned": 143,
+            "incomplete": 82
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/weekly_4h_15m/EURCHF_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21449,
+          "alignment_counts": {
+            "not_aligned": 17354,
+            "bearish_aligned": 2180,
+            "bullish_aligned": 1684,
+            "incomplete": 231
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/daily_hourly_5m/EURCHF_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107207,
+          "alignment_counts": {
+            "not_aligned": 89192,
+            "bullish_aligned": 10745,
+            "bearish_aligned": 7073,
+            "incomplete": 197
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCHF/4h_15m_1m/EURCHF_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "EURGBP",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/EURGBP/EURGBP_resolved_v01.parquet",
+      "m1_rows": 107209,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7154,
+        "M5": 21455,
+        "M1": 107209
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/monthly_daily_hourly/EURGBP_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7154,
+          "alignment_counts": {
+            "not_aligned": 7027,
+            "incomplete": 127
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/weekly_4h_15m/EURGBP_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21455,
+          "alignment_counts": {
+            "not_aligned": 18185,
+            "bearish_aligned": 1886,
+            "bullish_aligned": 1147,
+            "incomplete": 237
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/daily_hourly_5m/EURGBP_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107209,
+          "alignment_counts": {
+            "not_aligned": 90875,
+            "bearish_aligned": 9422,
+            "bullish_aligned": 6682,
+            "incomplete": 230
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURGBP/4h_15m_1m/EURGBP_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "EURJPY",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/EURJPY/EURJPY_resolved_v01.parquet",
+      "m1_rows": 107211,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7151,
+        "M5": 21448,
+        "M1": 107211
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/monthly_daily_hourly/EURJPY_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7151,
+          "alignment_counts": {
+            "not_aligned": 6456,
+            "bearish_aligned": 587,
+            "incomplete": 108
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/weekly_4h_15m/EURJPY_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21448,
+          "alignment_counts": {
+            "not_aligned": 17824,
+            "bearish_aligned": 2338,
+            "bullish_aligned": 1056,
+            "incomplete": 230
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/daily_hourly_5m/EURJPY_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107211,
+          "alignment_counts": {
+            "not_aligned": 90603,
+            "bearish_aligned": 8953,
+            "bullish_aligned": 7462,
+            "incomplete": 193
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURJPY/4h_15m_1m/EURJPY_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "GBPAUD",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/GBPAUD/GBPAUD_resolved_v01.parquet",
+      "m1_rows": 107195,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7152,
+        "M5": 21450,
+        "M1": 107195
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/monthly_daily_hourly/GBPAUD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7152,
+          "alignment_counts": {
+            "not_aligned": 6476,
+            "bullish_aligned": 594,
+            "incomplete": 82
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/weekly_4h_15m/GBPAUD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21450,
+          "alignment_counts": {
+            "not_aligned": 18790,
+            "bullish_aligned": 1390,
+            "bearish_aligned": 1037,
+            "incomplete": 233
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/daily_hourly_5m/GBPAUD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107195,
+          "alignment_counts": {
+            "not_aligned": 90756,
+            "bullish_aligned": 8533,
+            "bearish_aligned": 7700,
+            "incomplete": 206
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPAUD/4h_15m_1m/GBPAUD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "GBPJPY",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/GBPJPY/GBPJPY_resolved_v01.parquet",
+      "m1_rows": 107208,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7153,
+        "M5": 21452,
+        "M1": 107208
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/monthly_daily_hourly/GBPJPY_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7153,
+          "alignment_counts": {
+            "not_aligned": 7019,
+            "incomplete": 110,
+            "bullish_aligned": 24
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/weekly_4h_15m/GBPJPY_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21452,
+          "alignment_counts": {
+            "not_aligned": 17954,
+            "bullish_aligned": 2542,
+            "bearish_aligned": 722,
+            "incomplete": 234
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/daily_hourly_5m/GBPJPY_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107208,
+          "alignment_counts": {
+            "not_aligned": 90451,
+            "bullish_aligned": 8957,
+            "bearish_aligned": 7408,
+            "incomplete": 392
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPJPY/4h_15m_1m/GBPJPY_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "GBPUSD",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/GBPUSD/GBPUSD_resolved_v01.parquet",
+      "m1_rows": 199078,
+      "timeframe_rows": {
+        "MN1": 8,
+        "W1": 30,
+        "D1": 163,
+        "H4": 862,
+        "H1": 3324,
+        "M15": 13284,
+        "M5": 39844,
+        "M1": 199078
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 3324,
+          "alignment_counts": {
+            "not_aligned": 3033,
+            "incomplete": 291
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/monthly_daily_hourly/GBPUSD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 13284,
+          "alignment_counts": {
+            "not_aligned": 12528,
+            "bullish_aligned": 552,
+            "incomplete": 204
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/weekly_4h_15m/GBPUSD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 39844,
+          "alignment_counts": {
+            "not_aligned": 33024,
+            "bearish_aligned": 3502,
+            "bullish_aligned": 3295,
+            "incomplete": 23
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/daily_hourly_5m/GBPUSD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 199078,
+          "alignment_counts": {
+            "not_aligned": 169174,
+            "bearish_aligned": 15296,
+            "bullish_aligned": 14430,
+            "incomplete": 178
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/GBPUSD/4h_15m_1m/GBPUSD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "NZDJPY",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/NZDJPY/NZDJPY_resolved_v01.parquet",
+      "m1_rows": 107209,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7152,
+        "M5": 21451,
+        "M1": 107209
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/monthly_daily_hourly/NZDJPY_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7152,
+          "alignment_counts": {
+            "not_aligned": 6055,
+            "bearish_aligned": 1015,
+            "incomplete": 82
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/weekly_4h_15m/NZDJPY_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21451,
+          "alignment_counts": {
+            "not_aligned": 17690,
+            "bearish_aligned": 2920,
+            "bullish_aligned": 608,
+            "incomplete": 233
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/daily_hourly_5m/NZDJPY_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107209,
+          "alignment_counts": {
+            "not_aligned": 89048,
+            "bearish_aligned": 10923,
+            "bullish_aligned": 7032,
+            "incomplete": 206
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDJPY/4h_15m_1m/NZDJPY_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "NZDUSD",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/NZDUSD/NZDUSD_resolved_v01.parquet",
+      "m1_rows": 107209,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7154,
+        "M5": 21456,
+        "M1": 107209
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/monthly_daily_hourly/NZDUSD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7154,
+          "alignment_counts": {
+            "not_aligned": 7070,
+            "incomplete": 84
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/weekly_4h_15m/NZDUSD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21456,
+          "alignment_counts": {
+            "not_aligned": 17064,
+            "bearish_aligned": 3712,
+            "bullish_aligned": 442,
+            "incomplete": 238
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/daily_hourly_5m/NZDUSD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107209,
+          "alignment_counts": {
+            "not_aligned": 92017,
+            "bearish_aligned": 9141,
+            "bullish_aligned": 5820,
+            "incomplete": 231
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/NZDUSD/4h_15m_1m/NZDUSD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "USDCAD",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/USDCAD/USDCAD_resolved_v01.parquet",
+      "m1_rows": 107205,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 16,
+        "D1": 84,
+        "H4": 463,
+        "H1": 1790,
+        "M15": 7154,
+        "M5": 21454,
+        "M1": 107205
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1790,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 475
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/monthly_daily_hourly/USDCAD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 7154,
+          "alignment_counts": {
+            "not_aligned": 6817,
+            "bullish_aligned": 253,
+            "incomplete": 84
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/weekly_4h_15m/USDCAD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 21454,
+          "alignment_counts": {
+            "not_aligned": 18117,
+            "bullish_aligned": 2893,
+            "incomplete": 237,
+            "bearish_aligned": 207
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/daily_hourly_5m/USDCAD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 107205,
+          "alignment_counts": {
+            "not_aligned": 89087,
+            "bullish_aligned": 11596,
+            "bearish_aligned": 6294,
+            "incomplete": 228
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCAD/4h_15m_1m/USDCAD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "USDCHF",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/USDCHF/USDCHF_resolved_v01.parquet",
+      "m1_rows": 204332,
+      "timeframe_rows": {
+        "MN1": 8,
+        "W1": 30,
+        "D1": 167,
+        "H4": 884,
+        "H1": 3414,
+        "M15": 13640,
+        "M5": 40908,
+        "M1": 204332
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 3414,
+          "alignment_counts": {
+            "not_aligned": 3121,
+            "incomplete": 293
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/monthly_daily_hourly/USDCHF_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 13640,
+          "alignment_counts": {
+            "not_aligned": 10603,
+            "bearish_aligned": 1984,
+            "bullish_aligned": 721,
+            "incomplete": 332
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/weekly_4h_15m/USDCHF_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 40908,
+          "alignment_counts": {
+            "not_aligned": 34195,
+            "bullish_aligned": 3997,
+            "bearish_aligned": 2643,
+            "incomplete": 73
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/daily_hourly_5m/USDCHF_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 204332,
+          "alignment_counts": {
+            "not_aligned": 170183,
+            "bullish_aligned": 18917,
+            "bearish_aligned": 15043,
+            "incomplete": 189
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDCHF/4h_15m_1m/USDCHF_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "USDJPY",
+      "source_file": "data/canonical_resolved_v01/20261221_104821/USDJPY/USDJPY_resolved_v01.parquet",
+      "m1_rows": 206261,
+      "timeframe_rows": {
+        "MN1": 8,
+        "W1": 31,
+        "D1": 169,
+        "H4": 892,
+        "H1": 3444,
+        "M15": 13763,
+        "M5": 41282,
+        "M1": 206261
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 3444,
+          "alignment_counts": {
+            "not_aligned": 3152,
+            "incomplete": 292
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/monthly_daily_hourly/USDJPY_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 13763,
+          "alignment_counts": {
+            "not_aligned": 12747,
+            "bullish_aligned": 691,
+            "incomplete": 205,
+            "bearish_aligned": 120
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/weekly_4h_15m/USDJPY_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 41282,
+          "alignment_counts": {
+            "not_aligned": 35422,
+            "bullish_aligned": 3250,
+            "bearish_aligned": 2584,
+            "incomplete": 26
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/daily_hourly_5m/USDJPY_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 206261,
+          "alignment_counts": {
+            "not_aligned": 174256,
+            "bullish_aligned": 17592,
+            "bearish_aligned": 14281,
+            "incomplete": 132
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/USDJPY/4h_15m_1m/USDJPY_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    },
+    {
+      "symbol": "EURCAD",
+      "source_file": "data/canonical/EURCAD/PARQUET_EURCAD_057_20261221_041519.parquet",
+      "m1_rows": 100003,
+      "timeframe_rows": {
+        "MN1": 4,
+        "W1": 15,
+        "D1": 78,
+        "H4": 432,
+        "H1": 1670,
+        "M15": 6674,
+        "M5": 20015,
+        "M1": 100003
+      },
+      "hierarchies": {
+        "monthly_daily_hourly": {
+          "higher_timeframe": "MN1",
+          "intermediate_timeframe": "D1",
+          "entry_timeframe": "H1",
+          "entry_bars": 1670,
+          "alignment_counts": {
+            "not_aligned": 1315,
+            "incomplete": 355
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/monthly_daily_hourly/EURCAD_monthly_daily_hourly_alignment_v02.parquet"
+        },
+        "weekly_4h_15m": {
+          "higher_timeframe": "W1",
+          "intermediate_timeframe": "H4",
+          "entry_timeframe": "M15",
+          "entry_bars": 6674,
+          "alignment_counts": {
+            "not_aligned": 6067,
+            "bearish_aligned": 523,
+            "incomplete": 84
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/weekly_4h_15m/EURCAD_weekly_4h_15m_alignment_v02.parquet"
+        },
+        "daily_hourly_5m": {
+          "higher_timeframe": "D1",
+          "intermediate_timeframe": "H1",
+          "entry_timeframe": "M5",
+          "entry_bars": 20015,
+          "alignment_counts": {
+            "not_aligned": 16790,
+            "bearish_aligned": 1882,
+            "bullish_aligned": 1106,
+            "incomplete": 237
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/daily_hourly_5m/EURCAD_daily_hourly_5m_alignment_v02.parquet"
+        },
+        "4h_15m_1m": {
+          "higher_timeframe": "H4",
+          "intermediate_timeframe": "M15",
+          "entry_timeframe": "M1",
+          "entry_bars": 100003,
+          "alignment_counts": {
+            "not_aligned": 87880,
+            "bearish_aligned": 7000,
+            "bullish_aligned": 4896,
+            "incomplete": 227
+          },
+          "output_file": "data/features/multi_timeframe_structure_v03/20261221_105144/EURCAD/4h_15m_1m/EURCAD_4h_15m_1m_alignment_v02.parquet"
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "discovery_errors": [],
+  "limitations": [
+    "Structure direction is a mechanical structural proxy, not full source-defined bias.",
+    "CISD remains a provisional mechanical implementation.",
+    "POI, Candle 2/Candle 3, protected swing and liquidity rules are not yet integrated.",
+    "No trade entries, stops, targets or profitability are inferred.",
+    "New York session boundaries are used for daily, weekly and monthly bars.",
+    "Intraday resampling uses New York timezone-aware boundaries.",
+    "Partial bars at the start/end of datasets are retained and identified by source_m1_count.",
+    "Automatic discovery skips symbols with multiple unapproved canonical files.",
+    "M1 structure processing can take longer because it evaluates every source candle."
+  ]
+}

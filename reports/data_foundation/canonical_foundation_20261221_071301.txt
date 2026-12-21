@@ -1,0 +1,13 @@
+QUANTFORGE — CANONICAL DATA FOUNDATION v0.1
+=======================================================
+Inventory used: data_inventory_20261221_065451.json
+Registered datasets: 65
+
+HISTDATA: 34
+MT5: 19
+PARQUET: 12
+
+Canonical conversion: NOT PERFORMED
+Original data: UNMODIFIED
+Machine-learning extension contract: DEFINED
+Backtesting extension contract: DEFINED

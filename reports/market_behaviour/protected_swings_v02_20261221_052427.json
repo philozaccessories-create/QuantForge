@@ -1,0 +1,61 @@
+{
+  "engine": "QuantForge Protected Swing Engine",
+  "version": "0.2",
+  "run_id": "20261221_052427",
+  "input": "data/features/protected_swings_v01/20261221_052157",
+  "higher_timeframe": "1h",
+  "results": [
+    {
+      "symbol": "AUDJPY",
+      "rows": 107215,
+      "bullish_candidates": 5824,
+      "bearish_candidates": 5890,
+      "bullish_confirmed": 458,
+      "bearish_confirmed": 496,
+      "bullish_sweep_route": 1558,
+      "bearish_sweep_route": 1536,
+      "bullish_fvg_route": 5309,
+      "bearish_fvg_route": 5309,
+      "bullish_invalidations": 405,
+      "bearish_invalidations": 423,
+      "output": "data/features/protected_swings_v02/20261221_052427/AUDJPY_protected_swings_v02.parquet"
+    },
+    {
+      "symbol": "EURAUD",
+      "rows": 107214,
+      "bullish_candidates": 5782,
+      "bearish_candidates": 5909,
+      "bullish_confirmed": 480,
+      "bearish_confirmed": 494,
+      "bullish_sweep_route": 1499,
+      "bearish_sweep_route": 1621,
+      "bullish_fvg_route": 5219,
+      "bearish_fvg_route": 5349,
+      "bullish_invalidations": 431,
+      "bearish_invalidations": 437,
+      "output": "data/features/protected_swings_v02/20261221_052427/EURAUD_protected_swings_v02.parquet"
+    },
+    {
+      "symbol": "EURCAD",
+      "rows": 100003,
+      "bullish_candidates": 5137,
+      "bearish_candidates": 5179,
+      "bullish_confirmed": 411,
+      "bearish_confirmed": 431,
+      "bullish_sweep_route": 1319,
+      "bearish_sweep_route": 1392,
+      "bullish_fvg_route": 4587,
+      "bearish_fvg_route": 4692,
+      "bullish_invalidations": 351,
+      "bearish_invalidations": 378,
+      "output": "data/features/protected_swings_v02/20261221_052427/EURCAD_protected_swings_v02.parquet"
+    }
+  ],
+  "limitations": [
+    "Candle 2 and Candle 3 rules are mechanical interpretations.",
+    "FVG interaction is detected on the input timeframe.",
+    "The engine does not yet enforce the complete higher-timeframe point-of-interest and bias workflow.",
+    "The latest-level invalidation tracker is provisional.",
+    "No trade entries, stops, targets, or profitability are inferred."
+  ]
+}

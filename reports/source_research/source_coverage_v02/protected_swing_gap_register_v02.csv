@@ -1,0 +1,7 @@
+gap_id,topic,current_v04,required,priority
+GAP_001,Relevant versus raw swings,Uses structural events but does not implement the three-HTF-candle relevance filter.,"Separate raw pivot, relevant swing, failure swing and protected swing states.",HIGH
+GAP_002,Valid separation,No source-defined separation assessment.,Measure swing separation while preserving the source's lack of a fixed numerical threshold.,HIGH
+GAP_003,PSP,No correlated-asset candle-close comparison.,Separate PSP feature and confirmation workflow.,MEDIUM
+GAP_004,Intracandle CISD,Detects LTF CISD inside an HTF candle but does not fully model opposing wick formation and subsequent continuation.,Build a dedicated IC-CISD state machine.,HIGH
+GAP_005,HTF bias and POI,"POI touch and CISD ordering are checked, but the complete valid fractal workflow is not enforced.","Connect bias, POI, opposing LTF delivery, CISD and continuation.",HIGH
+GAP_006,Candle timing,No source-based early-versus-late IC-CISD assessment.,Record confirmation position within the HTF candle and validate timing empirically.,MEDIUM

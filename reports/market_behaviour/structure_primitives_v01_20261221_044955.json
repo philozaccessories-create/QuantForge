@@ -1,0 +1,152 @@
+{
+  "engine": "structure_primitives_v0.1",
+  "run_id": "20261221_044955",
+  "created_utc": "2026-12-21T04:50:36.098427+00:00",
+  "source_documents": {
+    "relevant_swings": {
+      "title": "Relevant Swings: Which Swing Highs and Lows Matter in Trading?",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAfA",
+      "pages": "3-7"
+    },
+    "cisd": {
+      "title": "Understanding Change in State of Delivery (CISD)",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAASw",
+      "pages": "3-5"
+    },
+    "market_structure": {
+      "title": "Understanding Basic Market Structure in Trading",
+      "dropbox_id": "id:D-mBjrbN8HoAAAAAAAAAdQ",
+      "pages": "3-6"
+    }
+  },
+  "methodology": {
+    "swing_confirmation": "One candle on either side; pivot becomes available only after the right-hand candle closes.",
+    "cisd": "Close through the first candle's open in the preceding consecutive opposing candle sequence.",
+    "relevant_swing_classification": "Not yet implemented. Requires higher-timeframe three-candle relevance window and separation assessment.",
+    "protected_swing_classification": "Not yet implemented. Requires source-specific CISD/structure confirmation."
+  },
+  "results": [
+    {
+      "symbol": "AUDJPY",
+      "input_rows": 107215,
+      "swing_highs_confirmed": 20485,
+      "swing_lows_confirmed": 20337,
+      "bearish_cisd_events": 7488,
+      "bullish_cisd_events": 7464,
+      "higher_swing_highs": 9824,
+      "higher_swing_lows": 9969,
+      "output": "data/features/structure_primitives_v01/20261221_044955/AUDJPY_structure_v01.parquet"
+    },
+    {
+      "symbol": "EURAUD",
+      "input_rows": 107214,
+      "swing_highs_confirmed": 20709,
+      "swing_lows_confirmed": 20710,
+      "bearish_cisd_events": 7560,
+      "bullish_cisd_events": 7382,
+      "higher_swing_highs": 10037,
+      "higher_swing_lows": 10154,
+      "output": "data/features/structure_primitives_v01/20261221_044955/EURAUD_structure_v01.parquet"
+    },
+    {
+      "symbol": "EURCAD",
+      "input_rows": 100003,
+      "swing_highs_confirmed": 18530,
+      "swing_lows_confirmed": 18244,
+      "bearish_cisd_events": 6760,
+      "bullish_cisd_events": 6685,
+      "higher_swing_highs": 8819,
+      "higher_swing_lows": 8782,
+      "output": "data/features/structure_primitives_v01/20261221_044955/EURCAD_structure_v01.parquet"
+    },
+    {
+      "symbol": "EURCAD",
+      "input_rows": 100003,
+      "swing_highs_confirmed": 18530,
+      "swing_lows_confirmed": 18244,
+      "bearish_cisd_events": 6760,
+      "bullish_cisd_events": 6685,
+      "higher_swing_highs": 8819,
+      "higher_swing_lows": 8782,
+      "output": "data/features/structure_primitives_v01/20261221_044955/EURCAD_structure_v01.parquet"
+    }
+  ],
+  "errors": [
+    {
+      "file": "data/canonical/AUDCAD/MT5_AUDCAD_035_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/AUDJPY/MT5_AUDJPY_036_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/AUDNZD/MT5_AUDNZD_037_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/AUDUSD/MT5_AUDUSD_038_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/CADJPY/MT5_CADJPY_039_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/EURAUD/MT5_EURAUD_040_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/EURCHF/MT5_EURCHF_042_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/EURGBP/MT5_EURGBP_043_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/EURJPY/MT5_EURJPY_044_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/GBPAUD/MT5_GBPAUD_046_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/GBPJPY/MT5_GBPJPY_047_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/GBPUSD/MT5_GBPUSD_048_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/NZDJPY/MT5_NZDJPY_049_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/NZDUSD/MT5_NZDUSD_050_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/USDCAD/MT5_USDCAD_051_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/USDCHF/MT5_USDCHF_052_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    },
+    {
+      "file": "data/canonical/USDJPY/MT5_USDJPY_053_20261221_041519.parquet",
+      "error": "Duplicate timestamps detected. Resolve upstream before structural calculations; original data was not modified."
+    }
+  ],
+  "raw_data_modified": false,
+  "limitations": [
+    "CISD minimum sequence length is not numerically specified by the source.",
+    "Swing candidates are not automatically relevant or protected swings.",
+    "Higher-timeframe relevance filtering is not yet implemented.",
+    "No trade entries, stops or targets are generated by this engine.",
+    "Pivot prices are backdated for reference; confirmation timestamps must be used for live availability."
+  ]
+}

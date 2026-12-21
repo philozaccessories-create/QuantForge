@@ -1,0 +1,42 @@
+QUANTFORGE — HISTDATA AUDIT v0.1
+=======================================================
+Files found: 34
+Total records: 5,010,196
+Malformed records: 0
+Duplicate timestamps: 789
+Invalid OHLC records: 0
+
+DAT_MT_EURUSD_M1_2020.csv | rows=372,335 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_2021.csv | rows=369,502 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_2022.csv | rows=372,865 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_2023.csv | rows=322,638 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_2024.csv | rows=372,379 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_2025.csv | rows=372,084 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202601.csv | rows=30,149 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202602.csv | rows=28,703 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202603.csv | rows=31,979 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202604.csv | rows=31,531 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202605.csv | rows=29,545 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202606.csv | rows=31,520 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202607.csv | rows=32,537 | duplicates=4 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202608.csv | rows=30,496 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202609.csv | rows=31,506 | duplicates=2 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202610.csv | rows=31,170 | duplicates=2 | invalid=0 | malformed=0
+DAT_MT_EURUSD_M1_202611.csv | rows=14,363 | duplicates=2 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_2020.csv | rows=372,200 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_2021.csv | rows=369,393 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_2022.csv | rows=372,596 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_2023.csv | rows=322,956 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_2024.csv | rows=372,083 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_2025.csv | rows=371,703 | duplicates=60 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202601.csv | rows=30,128 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202602.csv | rows=28,731 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202603.csv | rows=31,931 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202604.csv | rows=31,471 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202605.csv | rows=30,054 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202606.csv | rows=31,248 | duplicates=0 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202607.csv | rows=32,641 | duplicates=57 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202608.csv | rows=30,585 | duplicates=22 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202609.csv | rows=31,611 | duplicates=24 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202610.csv | rows=31,199 | duplicates=12 | invalid=0 | malformed=0
+DAT_MT_USDJPY_M1_202611.csv | rows=14,364 | duplicates=4 | invalid=0 | malformed=0

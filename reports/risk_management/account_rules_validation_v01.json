@@ -1,0 +1,32 @@
+{
+  "component": "Account Rules Validation v0.1",
+  "tests_passed": 5,
+  "tests_failed": 0,
+  "results": [
+    {
+      "test": "Daily loss limit blocks trades",
+      "passed": true,
+      "detail": "Daily result -2.00R"
+    },
+    {
+      "test": "Daily limit resets next day",
+      "passed": true,
+      "detail": "New-day daily result 0.00R"
+    },
+    {
+      "test": "Overall drawdown persists across days",
+      "passed": true,
+      "detail": "Maximum drawdown 5.00R"
+    },
+    {
+      "test": "Excess combined open exposure blocked",
+      "passed": true,
+      "detail": "Combined exposure 2.50R"
+    },
+    {
+      "test": "Exposure exactly at limit allowed",
+      "passed": true,
+      "detail": "Combined exposure 2.00R"
+    }
+  ]
+}
