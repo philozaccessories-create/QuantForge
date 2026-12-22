@@ -1,0 +1,1999 @@
+========== GIT STATUS ==========
+?? =
+?? c[open]
+?? events[event_time]
+?? liquidity_dealing_range_engine_pre_hrlr_ob_fix.py
+?? p[open]
+?? price_delivery_engine.py
+?? price_delivery_engine.py.backup_20261222_134554
+?? price_delivery_hardening.py
+?? price_delivery_hardening.py.bak
+?? prior_highs
+?? quantforge_integrated_review.txt
+?? test_price_delivery_engine.py
+?? test_price_delivery_engine.py.backup_20261222_134554
+?? test_price_delivery_hardening.py
+
+========== PRICE DELIVERY FUNCTIONS ==========
+"""
+QUANTFORGE — INTEGRATED PRICE DELIVERY ENGINE
+Version: 0.1.0
+
+Purpose
+-------
+Integrates TTrades price-delivery research into one deterministic context
+engine. It does not place orders or claim a profitable strategy.
+
+Input contract
+--------------
+- OHLC data in a pandas DataFrame.
+- DatetimeIndex must be timezone-aware.
+- Index timestamps represent candle OPEN times.
+- Historical candles supplied to this engine are assumed completed.
+- All internal timestamps are converted to UTC.
+- New York session calculations use America/New_York (DST-aware).
+
+Primary source groups
+--------------------
+Price phases:       #2, #7, #17, #26, #79
+Daily bias:         #21, #23, #105
+Candle anatomy:     #24, #43, #66, #80, #95
+Time/session:       #9, #11, #35, #61, #62, #97
+Weekly profiles:    #27, #41, #44, #69, #108
+Manipulation:       #52, #59, #89
+Continuation:       #7, #88, #90, #110
+Framework:          #85
+
+All thresholds are configurable. Source concepts are not treated as
+statistically validated trading edges.
+"""
+
+from __future__ import annotations
+
+from dataclasses import dataclass, asdict
+from typing import Optional, Dict, Any, Iterable
+import math
+
+import numpy as np
+import pandas as pd
+
+
+ENGINE_NAME = "QuantForge Price Delivery Engine"
+ENGINE_VERSION = "0.1.0"
+UTC = "UTC"
+NY = "America/New_York"
+
+OHLC = ["open", "high", "low", "close"]
+
+
+# ---------------------------------------------------------------------
+# 1. SOURCE REGISTER
+# ---------------------------------------------------------------------
+
+SOURCE_REGISTER = {
+    "#2": {
+        "title": "Phases of Price: Putting it all Together",
+        "concepts": ["integrated_phases", "phase_transitions", "bias_context"],
+    },
+    "#7": {
+        "title": "Phases of Price – Part 2: Expansion",
+        "concepts": ["expansion", "protected_swings", "continuation"],
+    },
+    "#9": {
+        "title": "When To Take Entries For Trading Expansions (Time & Range)",
+        "concepts": ["entry_timing", "remaining_time", "remaining_range"],
+    },
+    "#11": {
+        "title": "ICT London Reversal & New York Continuation Explained",
+        "concepts": ["london_reversal", "new_york_continuation"],
+    },
+    "#17": {
+        "title": "Mastering Price Reversals: Expansion Met with Expansion",
+        "concepts": ["opposing_expansion", "reversal"],
+    },
+    "#21": {
+        "title": "Easy Daily Bias Using a Mechanical Trading Framework",
+        "concepts": ["daily_bias", "previous_day", "equilibrium"],
+    },
+# ---------------------------------------------------------------------
+
+@dataclass
+class PriceDeliveryConfig:
+    timezone: str = NY
+
+    # Candle anatomy
+    expansion_body_ratio: float = 0.60
+    expansion_close_location: float = 0.75
+    small_opposing_wick_ratio: float = 0.20
+    large_wick_ratio: float = 0.45
+
+    # Range / consolidation
+    consolidation_lookback: int = 12
+    consolidation_max_range_atr: float = 2.5
+    breakout_buffer_atr: float = 0.05
+
+    # Volatility
+    atr_period: int = 14
+    adr_period: int = 20
+
+    # Daily / weekly bias
+    bias_minimum_body_ratio: float = 0.35
+    equilibrium_tolerance_atr: float = 0.10
+
+    # Time / range filters
+    preferred_entry_elapsed_max: float = 0.50
+    late_entry_elapsed_min: float = 0.75
+    minimum_remaining_range_ratio: float = 0.15
+
+    # Wick midpoint rule from #43
+    wick_midpoint_confirmation: bool = True
+
+    # Session windows in New York local time.
+    # Source time labels are preserved as local wall-clock times.
+    asia_start: str = "20:00"
+    asia_end: str = "00:00"
+    london_start: str = "02:00"
+    london_end: str = "05:00"
+    ny_start: str = "08:30"
+    ny_end: str = "12:00"
+
+    # Profiles / classification
+    two_sided_sweep_lookback: int = 12
+    weekly_early_days: int = 2
+    weekly_expansion_min_days: int = 2
+def _in_clock_window(index: pd.DatetimeIndex, start: str, end: str):
+    local = index.tz_convert(NY)
+    minute = local.hour * 60 + local.minute
+    a, b = _time_minutes(start), _time_minutes(end)
+
+    if a <= b:
+        return (minute >= a) & (minute < b)
+
+    return (minute >= a) | (minute < b)
+
+
+def _session_day(index: pd.DatetimeIndex):
+    """
+    FX trading day key: New York 17:00 to next New York 17:00.
+    Localising before subtracting preserves DST-aware wall time.
+    """
+    local = index.tz_convert(NY)
+    shifted = local - pd.Timedelta(hours=17)
+    return pd.Index(shifted.date)
+
+
+def _safe_ratio(numerator, denominator):
+    if denominator is None or not np.isfinite(denominator) or denominator == 0:
+        return np.nan
+    return numerator / denominator
+
+
+# ---------------------------------------------------------------------
+# 4. CANDLE ANATOMY — #24, #43, #66, #80, #95
+# ---------------------------------------------------------------------
+
+def calculate_candle_features(data: pd.DataFrame) -> pd.DataFrame:
+    df = validate_ohlc(data)
+    out = pd.DataFrame(index=df.index)
+
+    candle_range = (df["high"] - df["low"]).clip(lower=0)
+    body_high = df[["open", "close"]].max(axis=1)
+    body_low = df[["open", "close"]].min(axis=1)
+    body = (df["close"] - df["open"]).abs()
+
+    upper_wick = (df["high"] - body_high).clip(lower=0)
+    lower_wick = (body_low - df["low"]).clip(lower=0)
+
+    out["candle_range"] = candle_range
+    out["body"] = body
+    out["body_ratio"] = body / candle_range.replace(0, np.nan)
+    previous_close = df["close"].shift(1)
+
+    tr = pd.concat(
+        [
+            df["high"] - df["low"],
+            (df["high"] - previous_close).abs(),
+            (df["low"] - previous_close).abs(),
+        ],
+        axis=1,
+    ).max(axis=1)
+
+    return tr.rolling(period, min_periods=period).mean().rename("atr")
+
+
+# ---------------------------------------------------------------------
+# 5. DAILY / WEEKLY BAR CONSTRUCTION — #21, #23, #27, #41, #44, #69, #108
+# ---------------------------------------------------------------------
+
+def resample_trading_bars(
+    data: pd.DataFrame,
+    timeframe: str = "1D",
+) -> pd.DataFrame:
+    """
+    Resample using New York local time.
+
+    Daily bars are aligned to the 17:00 New York FX rollover.
+    Weekly bars use Sunday 17:00 New York as the trading-week boundary.
+    """
+    df = validate_ohlc(data)
+    local = df.tz_convert(NY)
+
+    agg = {
+        "open": "first",
+        "high": "max",
+        "low": "min",
+        "close": "last",
+    }
+    if "volume" in local.columns:
+        agg["volume"] = "sum"
+
+    # Shift wall-clock labels so resampling boundaries line up at 17:00.
+    shifted = local.copy()
+    shifted.index = shifted.index - pd.Timedelta(hours=17)
+
+    if timeframe == "1D":
+        result = shifted.resample(
+            "1D", label="left", closed="left"
+        ).agg(agg)
+    elif timeframe == "1W":
+        result = shifted.resample(
+            "W-SUN", label="left", closed="left"
+        ).agg(agg)
+    else:
+        raise ValueError("timeframe must be '1D' or '1W'")
+
+    result = result.dropna(subset=OHLC)
+    result.index = result.index + pd.Timedelta(hours=17)
+    result.index = result.index.tz_convert(UTC)
+    result.index.name = "timestamp_utc"
+    return result
+
+
+def calculate_adr(daily: pd.DataFrame, period: int = 20) -> pd.DataFrame:
+    df = validate_ohlc(daily)
+    out = pd.DataFrame(index=df.index)
+
+    out["daily_range"] = df["high"] - df["low"]
+    out["adr"] = out["daily_range"].shift(1).rolling(
+        period, min_periods=max(3, period // 2)
+    ).mean()
+
+    out["adr_consumed"] = (
+        out["daily_range"] / out["adr"].replace(0, np.nan)
+    )
+
+    out["adr_remaining"] = (
+        out["adr"] - out["daily_range"]
+    ).clip(lower=0)
+
+    out["adr_remaining_ratio"] = (
+        out["adr_remaining"] / out["adr"].replace(0, np.nan)
+    )
+
+    return out
+
+
+def add_previous_period_levels(data: pd.DataFrame, period: str) -> pd.DataFrame:
+    """
+    Add previous completed daily or weekly high/low/equilibrium.
+    The reference values are shifted, so current-period data is not used
+    as its own previous-period level.
+    """
+    df = validate_ohlc(data)
+    out = df.copy()
+
+    out["previous_high"] = df["high"].shift(1)
+    out["previous_low"] = df["low"].shift(1)
+    out["previous_eq"] = (
+        out["previous_high"] + out["previous_low"]
+    ) / 2
+
+
+    out["manipulation_state"] = "NONE"
+    out.loc[two_sided, "manipulation_state"] = "TWO_SIDED_SWEEP"
+    out.loc[
+        out["bearish_manipulation_candidate"],
+        "manipulation_state"
+    ] = "BEARISH_REVERSAL_EXPECTED"
+    out.loc[
+        out["bullish_manipulation_candidate"],
+        "manipulation_state"
+    ] = "BULLISH_REVERSAL_EXPECTED"
+
+    out.loc[
+        out["bullish_breakout_candidate"],
+        "manipulation_state"
+    ] = "BULLISH_BREAKOUT_CANDIDATE"
+    out.loc[
+        out["bearish_breakout_candidate"],
+        "manipulation_state"
+    ] = "BEARISH_BREAKOUT_CANDIDATE"
+
+    out["source_ids"] = "#52|#59|#89|#105"
+    return out
+
+
+def add_confirmation_evidence(
+    manipulation: pd.DataFrame,
+    cisd_events: Optional[pd.DataFrame] = None,
+    protected_swings: Optional[pd.DataFrame] = None,
+) -> pd.DataFrame:
+    """
+    Optional integration with existing QuantForge confirmation engine.
+
+    Accepted CISD columns:
+      direction, available_at
+
+    Accepted protected swing columns:
+      direction, available_at
+
+    These events are only used if they have become available by the
+    current candle's availability time.
+    """
+    out = manipulation.copy()
+    out["cisd_confirmed"] = False
+    out["protected_swing_confirmed"] = False
+
+    if cisd_events is not None and not cisd_events.empty:
+        required = {"direction", "available_at"}
+        if not required.issubset(cisd_events.columns):
+            raise ValueError(
+                f"cisd_events must contain {sorted(required)}"
+            )
+
+        cisd = cisd_events.copy()
+        cisd["available_at"] = pd.to_datetime(
+            cisd["available_at"], utc=True
+        )
+
+        for ts in out.index:
+            available = ts + infer_interval_from_index(out.index)
+            out.loc[ts, "cisd_confirmed"] = bool(
+                (cisd["available_at"] <= available).any()
+            )
+
+    if protected_swings is not None and not protected_swings.empty:
+        if "available_at" not in protected_swings.columns:
+            raise ValueError(
+                "protected_swings must contain available_at"
+            )
+
+        protected = protected_swings.copy()
+        protected["available_at"] = pd.to_datetime(
+            protected["available_at"], utc=True
+        )
+
+        for ts in out.index:
+            available = ts + infer_interval_from_index(out.index)
+            out.loc[ts, "protected_swing_confirmed"] = bool(
+                (protected["available_at"] <= available).any()
+            )
+
+    out["manipulation_outcome"] = "UNCONFIRMED"
+
+    expected = out["manipulation_state"].isin(
+        ["BULLISH_REVERSAL_EXPECTED", "BEARISH_REVERSAL_EXPECTED"]
+    )
+
+    out.loc[expected & out["cisd_confirmed"], "manipulation_outcome"] = (
+        "REVERSAL_CONFIRMATION_AVAILABLE"
+    )
+
+    out.loc[
+        expected & ~out["cisd_confirmed"]
+        & out["bullish_breakout_candidate"],
+        "manipulation_outcome"
+    ] = "REVERSAL_NOT_CONFIRMED_BREAKOUT_CANDIDATE"
+
+    out["source_ids"] = "#59|#62|#95"
+    return out
+
+
+def infer_interval_from_index(index: pd.DatetimeIndex) -> pd.Timedelta:
+    diffs = index.to_series().diff().dropna()
+    if diffs.empty:
+        return pd.Timedelta(0)
+    return diffs.median()
+
+        if bullish > bearish:
+            return "BULLISH"
+        if bearish > bullish:
+            return "BEARISH"
+        if bullish == 1 and bearish == 1:
+            return "CONFLICTING"
+        return "NEUTRAL"
+
+    out["daily_bias"] = out.apply(combine, axis=1)
+    out["source_ids"] = "#21|#23|#105"
+    return out
+
+
+# ---------------------------------------------------------------------
+# 10. DAILY SESSION PROFILES — #11, #35, #52, #61, #62, #97
+# ---------------------------------------------------------------------
+
+def build_session_ranges(
+    data: pd.DataFrame,
+    config: Optional[PriceDeliveryConfig] = None,
+) -> pd.DataFrame:
+    cfg = config or PriceDeliveryConfig()
+    df = validate_ohlc(data)
+    local = df.tz_convert(NY)
+
+    out = pd.DataFrame(index=df.index)
+    out["session"] = "OTHER"
+
+    windows = [
+        ("ASIA", cfg.asia_start, cfg.asia_end),
+        ("LONDON", cfg.london_start, cfg.london_end),
+        ("NEW_YORK", cfg.ny_start, cfg.ny_end),
+    ]
+
+    for name, start, end in windows:
+        mask = _in_clock_window(df.index, start, end)
+        out.loc[mask, "session"] = name
+
+    out["trading_day"] = _session_day(df.index)
+
+    # Session high/low are cumulative within each session/day.
+    out["session_high"] = np.nan
+    out["session_low"] = np.nan
+
+    for (day, session), positions in out.groupby(
+        ["trading_day", "session"], sort=False
+    ).groups.items():
+        if session == "OTHER":
+            continue
+        subset = df.loc[positions]
+        out.loc[positions, "session_high"] = subset["high"].cummax()
+        out.loc[positions, "session_low"] = subset["low"].cummin()
+
+    out["source_ids"] = "#11|#35|#61|#62|#97"
+    return out
+
+
+def classify_daily_session_profiles(
+    data: pd.DataFrame,
+    config: Optional[PriceDeliveryConfig] = None,
+) -> pd.DataFrame:
+    """
+    Produces profile candidates from session range behaviour.
+
+    It deliberately does not call a session sweep a confirmed reversal.
+    CISD/protected-swing evidence must be supplied separately.
+    """
+    cfg = config or PriceDeliveryConfig()
+    df = validate_ohlc(data)
+    sessions = build_session_ranges(df, cfg)
+
+    local = df.tz_convert(NY)
+    out = pd.DataFrame(index=df.index)
+    out["profile_candidate"] = "NONE"
+    out["profile_status"] = "UNCONFIRMED"
+
+    for day in pd.unique(sessions["trading_day"]):
+        mask = sessions["trading_day"] == day
+        day_idx = sessions.index[mask]
+        day_data = df.loc[day_idx]
+        day_sessions = sessions.loc[day_idx]
+
+        asia = day_sessions[day_sessions["session"] == "ASIA"]
+        london = day_sessions[day_sessions["session"] == "LONDON"]
+        ny = day_sessions[day_sessions["session"] == "NEW_YORK"]
+
+        if asia.empty or london.empty:
+            continue
+
+        asia_high = day_data.loc[asia.index, "high"].max()
+        asia_low = day_data.loc[asia.index, "low"].min()
+        london_high = day_data.loc[london.index, "high"].max()
+        london_low = day_data.loc[london.index, "low"].min()
+
+        london_close = day_data.loc[london.index[-1], "close"]
+        london_swept_asia_high = london_high > asia_high
+        london_swept_asia_low = london_low < asia_low
+
+        london_both_sides = (
+            london_swept_asia_high and london_swept_asia_low
+        )
+
+        # London reversal / New York continuation profile.
+        if london_swept_asia_low and london_close > asia_low:
+            out.loc[ny.index, "profile_candidate"] = (
+                "LONDON_REVERSAL_NY_CONTINUATION_BULLISH"
+            )
+        elif london_swept_asia_high and london_close < asia_high:
+            out.loc[ny.index, "profile_candidate"] = (
+                "LONDON_REVERSAL_NY_CONTINUATION_BEARISH"
+            )
+
+        # New York manipulation: London remains contained in Asia range,
+        # then NY sweeps one side and closes back within the London range.
+        london_inside_asia = (
+            london_high <= asia_high and london_low >= asia_low
+        )
+
+        if london_inside_asia and not ny.empty:
+            ny_data = day_data.loc[ny.index]
+            ny_sweeps_low = ny_data["low"] < london_low
+            ny_sweeps_high = ny_data["high"] > london_high
+
+            if ny_sweeps_low.any():
+                out.loc[ny.index, "profile_candidate"] = (
+                    "NY_MANIPULATION_BULLISH_CANDIDATE"
+                )
+            elif ny_sweeps_high.any():
+                out.loc[ny.index, "profile_candidate"] = (
+                    "NY_MANIPULATION_BEARISH_CANDIDATE"
+                )
+
+        # NY reversal profile: London has not reached the Asia-side
+        # objective; NY extends beyond London and rejects back.
+        if not ny.empty:
+            ny_data = day_data.loc[ny.index]
+            if (
+                not london_swept_asia_high
+                and (ny_data["high"] > london_high).any()
+                and (ny_data["close"] < london_high).any()
+            ):
+                out.loc[ny.index, "profile_candidate"] = (
+                    "NY_REVERSAL_BEARISH_CANDIDATE"
+                )
+            elif (
+                not london_swept_asia_low
+                and (ny_data["low"] < london_low).any()
+                and (ny_data["close"] > london_low).any()
+            ):
+                out.loc[ny.index, "profile_candidate"] = (
+                    "NY_REVERSAL_BULLISH_CANDIDATE"
+                )
+
+        # Seek and Destroy: both sides of Asia range taken in London,
+        # without a sustained directional close outside.
+        if london_both_sides:
+            out.loc[day_idx, "profile_candidate"] = "SEEK_AND_DESTROY_CANDIDATE"
+
+    out["source_ids"] = "#11|#52|#61|#97"
+    return out
+
+
+# ---------------------------------------------------------------------
+# 11. WEEKLY PROFILE RECOGNITION — #27, #41, #44, #69, #108
+# ---------------------------------------------------------------------
+
+def classify_weekly_profiles(weekly: pd.DataFrame) -> pd.DataFrame:
+    """
+    Classifies weekly profile candidates from completed weekly OHLC bars.
+
+    These are rule-based candidate labels, not guaranteed outcomes.
+    """
+    df = validate_ohlc(weekly)
+    candles = calculate_candle_features(df)
+
+    out = pd.DataFrame(index=df.index)
+    out["weekly_direction"] = candles["direction"]
+    out["weekly_range"] = df["high"] - df["low"]
+    out["weekly_eq"] = (df["high"] + df["low"]) / 2
+    out["weekly_profile"] = "UNCLASSIFIED"
+
+    if len(df) < 4:
+        out["source_ids"] = "#27|#41|#44|#69|#108"
+        return out
+
+    for i in range(3, len(df)):
+        current = df.iloc[i]
+        previous = df.iloc[i - 1]
+        prior2 = df.iloc[i - 2]
+        prior3 = df.iloc[i - 3]
+
+        # Broad profile: weekly candle reverses prior-week direction.
+        if (
+            prior3["close"] > prior3["open"]
+            and current["close"] < current["open"]
+        ):
+            out.iloc[i, out.columns.get_loc("weekly_profile")] = (
+                "BEARISH_WEEKLY_REVERSAL_CANDIDATE"
+            )
+        elif (
+            prior3["close"] < prior3["open"]
+            and current["close"] > current["open"]
+        ):
+            out.iloc[i, out.columns.get_loc("weekly_profile")] = (
+                "BULLISH_WEEKLY_REVERSAL_CANDIDATE"
+            )
+
+        # Classic expansion: multiple aligned directional weekly bars.
+        if (
+            previous["close"] > previous["open"]
+            and current["close"] > current["open"]
+            and current["close"] > previous["close"]
+        ):
+            out.iloc[i, out.columns.get_loc("weekly_profile")] = (
+                "CLASSIC_BULLISH_EXPANSION_CANDIDATE"
+            )
+        elif (
+            previous["close"] < previous["open"]
+            and current["close"] < current["open"]
+            and current["close"] < previous["close"]
+        ):
+            out.iloc[i, out.columns.get_loc("weekly_profile")] = (
+                "CLASSIC_BEARISH_EXPANSION_CANDIDATE"
+            )
+
+        # Consolidation followed by range sweep and close back inside.
+        early_high = max(prior3["high"], prior2["high"], previous["high"])
+        early_low = min(prior3["low"], prior2["low"], previous["low"])
+
+        if (
+            current["high"] > early_high
+            and current["close"] < early_high
+        ):
+            out.iloc[i, out.columns.get_loc("weekly_profile")] = (
+                "CONSOLIDATION_REVERSAL_BEARISH_CANDIDATE"
+            )
+        elif (
+            current["low"] < early_low
+            and current["close"] > early_low
+        ):
+            out.iloc[i, out.columns.get_loc("weekly_profile")] = (
+                "CONSOLIDATION_REVERSAL_BULLISH_CANDIDATE"
+            )
+
+    out["source_ids"] = "#27|#41|#44|#69|#108"
+    return out
+
+
+# ---------------------------------------------------------------------
+# 12. MULTI-TIMEFRAME ALIGNMENT — #7, #66, #110
+# ---------------------------------------------------------------------
+
+def evaluate_timeframe_alignment(
+    timeframe_data: Dict[str, pd.DataFrame],
+    config: Optional[PriceDeliveryConfig] = None,
+) -> dict:
+    cfg = config or PriceDeliveryConfig()
+    results = {}
+
+    for name, data in timeframe_data.items():
+        df = validate_ohlc(data)
+        if len(df) < 2:
+            results[name] = {
+                "direction": "UNKNOWN",
+                "expansion": False,
+            }
+            continue
+
+        candle = calculate_candle_features(df).iloc[-1]
+        direction = candle["direction"]
+
+        expansion = bool(
+            candle["bullish_expansion_candle"]
+            or candle["bearish_expansion_candle"]
+        )
+
+        results[name] = {
+            "direction": direction.upper(),
+            "expansion": expansion,
+            "body_ratio": float(candle["body_ratio"])
+                if pd.notna(candle["body_ratio"]) else None,
+            "upper_wick_ratio": float(candle["upper_wick_ratio"])
+                if pd.notna(candle["upper_wick_ratio"]) else None,
+            "lower_wick_ratio": float(candle["lower_wick_ratio"])
+                if pd.notna(candle["lower_wick_ratio"]) else None,
+        }
+
+    bullish = sum(
+        x["direction"] == "BULLISH" and x["expansion"]
+        for x in results.values()
+    )
+    bearish = sum(
+        x["direction"] == "BEARISH" and x["expansion"]
+        for x in results.values()
+    )
+
+    if bullish >= 2 and bullish > bearish:
+        state = "BULLISH_ALIGNED"
+    elif bearish >= 2 and bearish > bullish:
+        state = "BEARISH_ALIGNED"
+    elif bullish or bearish:
+        state = "PARTIALLY_ALIGNED"
+    else:
+        state = "NO_EXPANSION_ALIGNMENT"
+
+    return {
+        "timeframes": results,
+        "bullish_expansion_count": int(bullish),
+        "bearish_expansion_count": int(bearish),
+        "alignment": state,
+        "alignment": state,
+        "source_ids": "#7|#66|#110",
+        "source_ids": "#7|#66|#110",
+    }
+    }
+
+
+
+
+# ---------------------------------------------------------------------
+# ---------------------------------------------------------------------
+# 13. ENTRY TIME / RANGE QUALIFICATION — #9, #23, #66, #90, #110
+# 13. ENTRY TIME / RANGE QUALIFICATION — #9, #23, #66, #90, #110
+# ---------------------------------------------------------------------
+# ---------------------------------------------------------------------
+
+
+def evaluate_entry_timing(
+def evaluate_entry_timing(
+    data: pd.DataFrame,
+    data: pd.DataFrame,
+    adr_row: Optional[pd.Series] = None,
+    config: Optional[PriceDeliveryConfig] = None,
+    candle_duration: Optional[pd.Timedelta] = None,
+) -> dict:
+    cfg = config or PriceDeliveryConfig()
+    df = validate_ohlc(data)
+
+    if df.empty:
+        raise ValueError("No candles supplied")
+
+    interval = candle_duration or infer_interval(df)
+    latest = df.iloc[-1]
+    now = df.index[-1] + interval
+
+    local_open = df.index[-1].tz_convert(NY)
+    elapsed = (
+        (now - df.index[-1]).total_seconds()
+        / interval.total_seconds()
+    )
+    elapsed = min(max(elapsed, 0.0), 1.0)
+
+    candle_range = float(latest["high"] - latest["low"])
+    adr_value = None
+    remaining = None
+    remaining_ratio = None
+
+    if adr_row is not None:
+        adr_value = adr_row.get("adr", np.nan)
+        adr_value = float(adr_value) if pd.notna(adr_value) else None
+
+        consumed = adr_row.get("daily_range", np.nan)
+        if pd.notna(consumed) and adr_value and adr_value > 0:
+            remaining = max(adr_value - float(consumed), 0.0)
+            remaining_ratio = remaining / adr_value
+
+    if elapsed >= cfg.late_entry_elapsed_min:
+        timing = "LATE"
+    elif elapsed <= cfg.preferred_entry_elapsed_max:
+        timing = "PREFERRED_WINDOW"
+    else:
+        timing = "ACCEPTABLE_BUT_NOT_PREFERRED"
+
+    if (
+        remaining_ratio is not None
+        and remaining_ratio < cfg.minimum_remaining_range_ratio
+    ):
+        range_state = "RANGE_EXHAUSTED_OR_LOW_REMAINING"
+    elif remaining_ratio is None:
+        range_state = "RANGE_BUDGET_UNKNOWN"
+    else:
+        range_state = "RANGE_REMAINS"
+
+    eligible = (
+        timing != "LATE"
+        and range_state != "RANGE_EXHAUSTED_OR_LOW_REMAINING"
+    )
+
+    return {
+        "candle_open_utc": df.index[-1],
+        "evaluated_at_utc": now,
+        "new_york_time": local_open.isoformat(),
+        "elapsed_fraction": float(elapsed),
+        "remaining_time_fraction": float(1.0 - elapsed),
+        "timing_state": timing,
+        "adr": adr_value,
+        "estimated_remaining_range": remaining,
+        "remaining_range_ratio": remaining_ratio,
+        "range_state": range_state,
+        "entry_timing_eligible": bool(eligible),
+        "source_ids": "#9|#23|#66|#90|#110",
+    }
+
+
+# ---------------------------------------------------------------------
+# 14. BROADENING / SEEK-AND-DESTROY CONTEXT — #52, #89
+# ---------------------------------------------------------------------
+
+def detect_broadening_conditions(
+    data: pd.DataFrame,
+    lookback: int = 20,
+) -> pd.DataFrame:
+    df = validate_ohlc(data)
+
+    prior_high = df["high"].shift(1).rolling(
+        lookback, min_periods=lookback
+    ).max()
+    prior_low = df["low"].shift(1).rolling(
+        lookback, min_periods=lookback
+    ).min()
+
+    new_high = df["high"] > prior_high
+    new_low = df["low"] < prior_low
+
+    high_count = new_high.rolling(lookback).sum()
+    low_count = new_low.rolling(lookback).sum()
+
+    out = pd.DataFrame(index=df.index)
+    out["rolling_reference_high"] = prior_high
+    out["rolling_reference_low"] = prior_low
+    out["new_high_sweep"] = new_high
+    out["new_low_sweep"] = new_low
+    out["high_sweep_count"] = high_count
+    out["low_sweep_count"] = low_count
+
+    out["broadening_candidate"] = (
+        (high_count >= 2) & (low_count >= 2)
+    )
+
+    out["condition"] = "NORMAL"
+    out.loc[
+        out["broadening_candidate"],
+        "condition"
+    ] = "BROADENING_OR_SEEK_AND_DESTROY_CANDIDATE"
+
+    out["source_ids"] = "#52|#89"
+    return out
+
+
+# ---------------------------------------------------------------------
+# 15. FINAL CONTEXT AND ENTRY GATE
+# 15. FINAL CONTEXT AND ENTRY GATE
+# ---------------------------------------------------------------------
+# ---------------------------------------------------------------------
+
+
+def build_price_delivery_context(
+def build_price_delivery_context(
+    data: pd.DataFrame,
+    data: pd.DataFrame,
+    config: Optional[PriceDeliveryConfig] = None,
+    config: Optional[PriceDeliveryConfig] = None,
+    daily_data: Optional[pd.DataFrame] = None,
+    weekly_data: Optional[pd.DataFrame] = None,
+    timeframe_data: Optional[Dict[str, pd.DataFrame]] = None,
+    cisd_events: Optional[pd.DataFrame] = None,
+    protected_swings: Optional[pd.DataFrame] = None,
+) -> dict:
+    """
+    Main public interface.
+
+    Inputs:
+      data:
+        Primary execution/analysis timeframe OHLC.
+      daily_data:
+        Optional completed daily OHLC. If absent, derived from data.
+      weekly_data:
+        Optional completed weekly OHLC. If absent, derived from daily.
+      timeframe_data:
+        Optional dict, e.g. {"1D": daily, "4H": h4, "15M": m15}.
+      cisd_events:
+        Optional existing QuantForge confirmation-engine output.
+      protected_swings:
+        Optional existing protected-swing output.
+
+    Output is research context, not an order instruction.
+    """
+    cfg = config or PriceDeliveryConfig()
+    df = validate_ohlc(data)
+
+    if len(df) < max(cfg.atr_period, cfg.consolidation_lookback) + 2:
+        raise ValueError(
+            "Insufficient data. Supply at least "
+            f"{max(cfg.atr_period, cfg.consolidation_lookback) + 2} candles."
+        )
+
+    daily = (
+        validate_ohlc(daily_data)
+        if daily_data is not None
+        else resample_trading_bars(df, "1D")
+    )
+
+    if daily.empty:
+        raise ValueError(
+            "Daily bars unavailable. Supply daily_data or more intraday data."
+        )
+
+    weekly = (
+        validate_ohlc(weekly_data)
+        if weekly_data is not None
+        else resample_trading_bars(daily, "1W")
+    )
+
+    candles = calculate_candle_features(df)
+    phases = classify_price_phases(df, cfg)
+    wick_lifecycle = classify_wick_lifecycle(df)
+    manipulation = detect_range_manipulation(
+        df, cfg.two_sided_sweep_lookback, cfg
+    )
+    manipulation = add_confirmation_evidence(
+        manipulation,
+        cisd_events=cisd_events,
+        protected_swings=protected_swings,
+    )
+
+    adr = calculate_adr(daily, cfg.adr_period)
+    daily_bias = classify_daily_bias(daily, adr)
+    daily_profiles = classify_daily_session_profiles(df, cfg)
+    weekly_profiles = classify_weekly_profiles(weekly)
+    broadening = detect_broadening_conditions(
+        df, cfg.consolidation_lookback
+    )
+
+    alignment = (
+        evaluate_timeframe_alignment(timeframe_data, cfg)
+        if timeframe_data
+        else {
+            "timeframes": {},
+            "alignment": "NOT_SUPPLIED",
+            "source_ids": "#7|#66|#110",
+        }
+    )
+
+    latest_phase = str(phases["phase"].iloc[-1])
+    latest_manipulation = str(
+        manipulation["manipulation_state"].iloc[-1]
+    )
+    latest_profile = str(
+        daily_profiles["profile_candidate"].iloc[-1]
+    )
+    latest_broadening = bool(
+        broadening["broadening_candidate"].iloc[-1]
+    )
+
+    latest_bias = str(daily_bias["daily_bias"].iloc[-1])
+    latest_weekly_profile = (
+        str(weekly_profiles["weekly_profile"].iloc[-1])
+        if not weekly_profiles.empty
+        else "UNAVAILABLE"
+    )
+
+    # Latest ADR row corresponds to the latest daily candle, not necessarily
+    # the still-forming current day. The user should supply completed daily
+    # bars and separately track current-day range when using live data.
+    adr_row = adr.iloc[-1] if not adr.empty else None
+
+    timing = evaluate_entry_timing(
+        df,
+        adr_row=adr_row,
+        config=cfg,
+    )
+
+    reasons = []
+    direction = "NEUTRAL"
+
+    if latest_bias in ("BULLISH", "BEARISH"):
+        direction = latest_bias
+
+    if latest_phase == "CONSOLIDATION":
+        reasons.append("Current phase classified as consolidation")
+
+    if latest_phase == "RETRACEMENT":
+        reasons.append("Current phase classified as retracement")
+
+    if latest_phase == "REVERSAL_CANDIDATE":
+        reasons.append("Opposing expansion detected; reversal still needs confirmation")
+
+    if latest_manipulation in (
+        "BULLISH_REVERSAL_EXPECTED",
+        "BEARISH_REVERSAL_EXPECTED",
+    ):
+        reasons.append("Liquidity manipulation candidate detected")
+
+    if latest_manipulation == "TWO_SIDED_SWEEP":
+        reasons.append("Both sides swept; directional resolution is unclear")
+
+    if latest_broadening:
+        reasons.append("Broadening / repeated-sweep condition detected")
+
+    if latest_profile == "SEEK_AND_DESTROY_CANDIDATE":
+        reasons.append("Seek-and-destroy profile candidate")
+
+    if latest_bias == "CONFLICTING":
+        reasons.append("Daily candle and liquidity bias conflict")
+
+    if not timing["entry_timing_eligible"]:
+        reasons.append("Time/range gate is not eligible")
+
+    # Conservative gate. No automatic trade signal from a profile label.
+    no_trade_conditions = (
+        latest_bias in ("NEUTRAL", "CONFLICTING")
+        or latest_phase == "CONSOLIDATION"
+        or latest_manipulation == "TWO_SIDED_SWEEP"
+        or latest_profile == "SEEK_AND_DESTROY_CANDIDATE"
+        or latest_broadening
+        or not timing["entry_timing_eligible"]
+    )
+
+    if no_trade_conditions:
+        assessment = "NO_TRADE"
+    elif latest_phase in ("EXPANSION", "RETRACEMENT", "REVERSAL_CANDIDATE"):
+        assessment = "CONTEXT_ONLY"
+        reasons.append(
+            "No complete entry rule is established by this context engine"
+        )
+    else:
+        assessment = "CONTEXT_ONLY"
+
+    summary = {
+        "engine": ENGINE_NAME,
+        "version": ENGINE_VERSION,
+        "bars_processed": len(df),
+        "latest_candle_open_utc": df.index[-1],
+        "latest_candle_available_at_utc": (
+            df.index[-1] + infer_interval(df)
+        ),
+        "latest_close": float(df["close"].iloc[-1]),
+        "phase": latest_phase,
+        "daily_bias": latest_bias,
+        "weekly_profile": latest_weekly_profile,
+        "daily_profile_candidate": latest_profile,
+        "manipulation_state": latest_manipulation,
+        "broadening_candidate": latest_broadening,
+        "timeframe_alignment": alignment["alignment"],
+        "entry_timing": timing["timing_state"],
+        "entry_timing_eligible": timing["entry_timing_eligible"],
+        "assessment": assessment,
+        "directional_context": direction,
+        "reasons": reasons,
+        "status": "RESEARCH_CONTEXT_NOT_TRADE_SIGNAL",
+    }
+
+
+========== HARDENING HELPER ==========
+"""
+QuantForge price-delivery hardening utilities.
+"""
+
+from __future__ import annotations
+
+from typing import Any
+
+import pandas as pd
+
+NEW_YORK = "America/New_York"
+
+
+def validate_datetime_index(index: pd.DatetimeIndex) -> pd.DatetimeIndex:
+    if not isinstance(index, pd.DatetimeIndex):
+        raise TypeError("Expected a pandas DatetimeIndex.")
+
+    if index.tz is None:
+        raise ValueError("DatetimeIndex must be timezone-aware.")
+
+    if index.has_duplicates:
+        raise ValueError("DatetimeIndex contains duplicate timestamps.")
+
+    if not index.is_monotonic_increasing:
+        raise ValueError("DatetimeIndex must be sorted.")
+
+    return index.tz_convert("UTC")
+
+
+def fx_trading_day(index, rollover_hour=17, timezone=NEW_YORK):
+    """
+    Assign FX trading dates using the New York rollover.
+
+    Before rollover: current New York calendar date.
+    At or after rollover: next New York calendar date.
+    """
+    if not 0 <= rollover_hour <= 23:
+        raise ValueError("rollover_hour must be between 0 and 23")
+
+    validate_datetime_index(index)
+    local_index = index.tz_convert(timezone)
+
+    labels = []
+    for timestamp in local_index:
+        trading_date = timestamp.date()
+
+        if timestamp.hour >= rollover_hour:
+            trading_date = (
+                pd.Timestamp(trading_date) + pd.Timedelta(days=1)
+            ).date()
+
+        labels.append(trading_date)
+
+    return pd.Series(labels, index=index, name="fx_trading_day")
+
+
+
+def bar_available_at(
+    index: pd.DatetimeIndex,
+    bar_duration: str | pd.Timedelta,
+) -> pd.DatetimeIndex:
+    utc_index = validate_datetime_index(index)
+    duration = pd.Timedelta(bar_duration)
+
+    if duration <= pd.Timedelta(0):
+        raise ValueError("bar_duration must be positive.")
+
+    return utc_index + duration
+
+
+def assert_no_future_availability(
+    events: pd.DataFrame,
+    decision_time_column: str = "decision_time",
+    available_column: str = "available_at",
+) -> None:
+    required = {decision_time_column, available_column}
+    missing = required.difference(events.columns)
+
+    if missing:
+        raise KeyError(f"Missing columns: {sorted(missing)}")
+
+    decision = pd.to_datetime(events[decision_time_column], utc=True)
+    available = pd.to_datetime(events[available_column], utc=True)
+
+    invalid = available > decision
+
+    if invalid.any():
+        bad_rows = events.index[invalid].tolist()[:10]
+        raise AssertionError(
+            f"Future information detected. Rows: {bad_rows}"
+        )
+
+
+def compare_prefix_frames(
+    full_frame: pd.DataFrame,
+    prefix_frame: pd.DataFrame,
+    cutoff: pd.Timestamp,
+    *,
+    excluded_columns: tuple[str, ...] = (),
+) -> None:
+    cutoff = pd.Timestamp(cutoff)
+
+    if cutoff.tzinfo is None:
+        raise ValueError("cutoff must be timezone-aware.")
+
+    cutoff = cutoff.tz_convert("UTC")
+
+    full = full_frame.loc[full_frame.index <= cutoff].copy()
+    prefix = prefix_frame.loc[prefix_frame.index <= cutoff].copy()
+
+    columns = [
+        c for c in full.columns
+        if c not in excluded_columns and c in prefix.columns
+    ]
+
+    if not full.index.equals(prefix.index):
+        raise AssertionError("Historical output indices differ.")
+
+    if columns:
+        pd.testing.assert_frame_equal(
+            full[columns],
+            prefix[columns],
+            check_dtype=False,
+            check_exact=False,
+            rtol=1e-10,
+            atol=1e-12,
+        )
+
+
+def compare_engine_prefix(
+    full_result: dict[str, Any],
+    prefix_result: dict[str, Any],
+    cutoff: pd.Timestamp,
+    *,
+    excluded_outputs: tuple[str, ...] = (
+        "daily",
+        "weekly",
+        "adr",
+        "summary",
+    ),
+) -> list[str]:
+    checked = []
+
+    for key, full_value in full_result.items():
+        if key in excluded_outputs:
+            continue
+
+        prefix_value = prefix_result.get(key)
+
+        if not isinstance(full_value, pd.DataFrame):
+            continue
+
+        if not isinstance(prefix_value, pd.DataFrame):
+            continue
+
+        if not isinstance(full_value.index, pd.DatetimeIndex):
+            continue
+
+        if not isinstance(prefix_value.index, pd.DatetimeIndex):
+            continue
+
+        compare_prefix_frames(full_value, prefix_value, cutoff)
+        checked.append(key)
+
+    return checked
+
+========== HARDENING TESTS ==========
+import unittest
+
+import pandas as pd
+
+from price_delivery_hardening import (
+    validate_datetime_index,
+    fx_trading_day,
+    bar_available_at,
+    assert_no_future_availability,
+    compare_prefix_frames,
+)
+
+
+class TestPriceDeliveryHardening(unittest.TestCase):
+
+    def test_naive_index_is_rejected(self):
+        index = pd.date_range("2026-01-01", periods=3, freq="h")
+
+        with self.assertRaises(ValueError):
+            validate_datetime_index(index)
+
+    def test_unsorted_index_is_rejected(self):
+        index = pd.DatetimeIndex([
+            "2026-01-01 02:00:00+00:00",
+            "2026-01-01 01:00:00+00:00",
+        ])
+
+        with self.assertRaises(ValueError):
+            validate_datetime_index(index)
+
+    def test_fx_rollover_before_and_after_17_new_york(self):
+        index = pd.DatetimeIndex([
+            "2026-12-21 21:59:00+00:00",
+            "2026-12-21 22:00:00+00:00",
+        ])
+
+        labels = fx_trading_day(index)
+
+        self.assertEqual(str(labels.iloc[0]), "2026-12-21")
+        self.assertEqual(str(labels.iloc[1]), "2026-12-22")
+
+    def test_fx_rollover_handles_dst(self):
+        # New York is UTC-5 in January and UTC-4 in July.
+        index = pd.DatetimeIndex([
+            "2026-01-15 21:59:00+00:00",
+            "2026-01-15 22:00:00+00:00",
+            "2026-07-15 20:59:00+00:00",
+            "2026-07-15 21:00:00+00:00",
+        ])
+
+        labels = fx_trading_day(index)
+
+        self.assertEqual(str(labels.iloc[0]), "2026-01-15")
+        self.assertEqual(str(labels.iloc[1]), "2026-01-16")
+        self.assertEqual(str(labels.iloc[2]), "2026-07-15")
+        self.assertEqual(str(labels.iloc[3]), "2026-07-16")
+
+    def test_bar_availability_is_after_bar_open(self):
+        index = pd.DatetimeIndex([
+            "2026-01-01 10:00:00+00:00",
+            "2026-01-01 10:05:00+00:00",
+        ])
+
+        available = bar_available_at(index, "5min")
+
+        self.assertEqual(
+            available[0],
+            pd.Timestamp("2026-01-01 10:05:00+00:00"),
+        )
+        self.assertEqual(
+            available[1],
+            pd.Timestamp("2026-01-01 10:10:00+00:00"),
+        )
+
+    def test_future_event_availability_is_rejected(self):
+        events = pd.DataFrame({
+            "decision_time": ["2026-01-01 10:00:00+00:00"],
+            "available_at": ["2026-01-01 10:05:00+00:00"],
+        })
+
+        with self.assertRaises(AssertionError):
+            assert_no_future_availability(events)
+
+    def test_valid_event_availability_passes(self):
+        events = pd.DataFrame({
+            "decision_time": ["2026-01-01 10:05:00+00:00"],
+            "available_at": ["2026-01-01 10:05:00+00:00"],
+        })
+
+        assert_no_future_availability(events)
+
+    def test_prefix_comparison_detects_changed_history(self):
+        index = pd.date_range(
+            "2026-01-01",
+            periods=4,
+            freq="h",
+            tz="UTC",
+        )
+
+        full = pd.DataFrame({"signal": [0, 1, 1, 0]}, index=index)
+        prefix = pd.DataFrame({"signal": [0, 0, 1]}, index=index[:3])
+
+        with self.assertRaises(AssertionError):
+            compare_prefix_frames(full, prefix, index[2])
+
+    def test_prefix_comparison_accepts_identical_history(self):
+        index = pd.date_range(
+            "2026-01-01",
+            periods=4,
+            freq="h",
+            tz="UTC",
+        )
+
+        full = pd.DataFrame({"signal": [0, 1, 1, 0]}, index=index)
+        prefix = pd.DataFrame({"signal": [0, 1, 1]}, index=index[:3])
+
+        compare_prefix_frames(full, prefix, index[2])
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)
+
+========== CONFIRMATION ENGINE ==========
+"""
+QUANTFORGE — INTEGRATED MARKET STRUCTURE & CONFIRMATION ENGINE
+
+Integrates:
+- Existing hierarchical market structure (#10, #56, #71)
+- HTF C2/C3 closure candidates and POI gating (#15, #65)
+- Full CISD detection (#3, #15, #38)
+- MSS detection, distinct from CISD (#3, #56)
+- Protected swings: liquidity sweep and FVG reaction (#16)
+- Protected-swing lifecycle and invalidation (#16)
+- HTF/LTF confirmation relationships (#15, #65)
+- Ideal Formation detection (#65)
+- Optional correlated-asset PSP comparison (#98)
+
+All input timestamps represent candle OPEN times.
+Events become usable only at their recorded available_at timestamps.
+
+This is a detection and research component, not a trade execution system.
+"""
+
+from dataclasses import dataclass
+from typing import Optional
+
+import pandas as pd
+
+from fractal_architecture import (
+    validate_ohlcv,
+    detect_fractal_closures,
+)
+from market_structure_engine import (
+    StructureConfig,
+    build_market_structure,
+)
+
+
+# ============================================================
+# CONFIGURATION
+# ============================================================
+
+@dataclass
+class ConfirmationConfig:
+    htf_duration: str = "1h"
+    ltf_duration: str = "5min"
+    cisd_min_series_length: int = 1
+    cisd_max_series_length: int = 20
+    require_poi_for_ideal_formation: bool = True
+    invalidation_mode: str = "wick"  # "wick" or "close"
+    fvg_lookback_bars: int = 100
+    mss_link_lookback_bars: int = 20
+    structure_config: Optional[StructureConfig] = None
+
+
+def _duration(value):
+    duration = pd.Timedelta(value)
+    if duration <= pd.Timedelta(0):
+        raise ValueError("Timeframe duration must be positive.")
+    return duration
+
+
+def _empty(columns):
+    return pd.DataFrame(columns=columns)
+
+
+# ============================================================
+# 1. CISD — CHANGE IN STATE OF DELIVERY
+# ============================================================
+
+def detect_cisd(data, config=None):
+    """
+    Detect CISD using the opening price of the first candle
+    in the preceding consecutive directional candle series.
+
+    Bullish CISD:
+        Previous down-close series, then close above its first open.
+
+    Bearish CISD:
+        Previous up-close series, then close below its first open.
+
+    The event is only available after the confirming candle closes.
+    """
+
+    config = config or ConfirmationConfig()
+    df = validate_ohlcv(data)
+
+    minimum = config.cisd_min_series_length
+    maximum = config.cisd_max_series_length
+
+    if minimum < 1 or maximum < minimum:
+        raise ValueError("Invalid CISD series-length settings.")
+
+    duration = _duration(config.ltf_duration)
+    records = []
+
+    for i in range(1, len(df)):
+        previous_direction = None
+
+        if df["close"].iloc[i - 1] > df["open"].iloc[i - 1]:
+            previous_direction = "up"
+        elif df["close"].iloc[i - 1] < df["open"].iloc[i - 1]:
+            previous_direction = "down"
+        else:
+            continue
+
+        # Walk backwards through the consecutive candle series.
+        start = i - 1
+        while start > 0 and (i - start) < maximum:
+            o = df["open"].iloc[start - 1]
+            c = df["close"].iloc[start - 1]
+
+            if previous_direction == "up" and c > o:
+                start -= 1
+            elif previous_direction == "down" and c < o:
+                start -= 1
+            else:
+                break
+
+        series_length = i - start
+        if series_length < minimum:
+            continue
+
+        reference_open = float(df["open"].iloc[start])
+        confirming_close = float(df["close"].iloc[i])
+
+        if previous_direction == "down" and confirming_close > reference_open:
+            direction = "bullish"
+        elif previous_direction == "up" and confirming_close < reference_open:
+            direction = "bearish"
+        else:
+            continue
+
+        records.append({
+            "event_time": df.index[i],
+            "available_at": df.index[i] + duration,
+            "direction": direction,
+            "reference_price": reference_open,
+            "confirming_close": confirming_close,
+            "series_start": df.index[start],
+            "series_end": df.index[i - 1],
+            "series_length": series_length,
+            "source": "cisd",
+        })
+
+    return pd.DataFrame(records)
+
+
+# ============================================================
+# 2. FAIR VALUE GAPS — USED FOR PROTECTED-SWING METHOD 2
+# ============================================================
+
+def detect_fvgs(data):
+    """
+    Three-candle imbalance detection.
+
+    Bullish FVG: current low > high two candles earlier.
+    Bearish FVG: current high < low two candles earlier.
+
+    FVG detection alone does not make a protected swing.
+    A subsequent reaction and CISD are also required.
+    """
+
+    df = validate_ohlcv(data)
+    records = []
+
+    for i in range(2, len(df)):
+        old = df.iloc[i - 2]
+        current = df.iloc[i]
+
+        if current["low"] > old["high"]:
+            records.append({
+                "formed_at": df.index[i],
+                "direction": "bullish",
+                "lower": float(old["high"]),
+                "upper": float(current["low"]),
+            })
+
+        if current["high"] < old["low"]:
+            records.append({
+                "formed_at": df.index[i],
+                "direction": "bearish",
+                "lower": float(current["high"]),
+                "upper": float(old["low"]),
+            })
+
+    return pd.DataFrame(
+        records,
+        columns=["formed_at", "direction", "lower", "upper"],
+    )
+
+
+def _fvg_reaction_exists(ltf, fvgs, direction, start_time, end_time):
+    """Check whether price traded into a matching FVG before CISD."""
+
+    if fvgs.empty:
+        return False
+
+    relevant = fvgs[
+        (fvgs["direction"] == direction)
+        & (fvgs["formed_at"] <= end_time)
+    ]
+
+    for _, zone in relevant.iterrows():
+        candles = ltf.loc[
+            (ltf.index >= max(start_time, zone["formed_at"]))
+            & (ltf.index <= end_time)
+        ]
+
+        if candles.empty:
+            continue
+
+        touched = (
+            (candles["low"] <= zone["upper"])
+            & (candles["high"] >= zone["lower"])
+        )
+
+        if touched.any():
+            return True
+
+    return False
+
+
+# ============================================================
+# 3. MSS — MARKET STRUCTURE SHIFT
+# ============================================================
+
+def detect_mss(data, structure_result, config=None):
+    """
+    Detect a close beyond the latest confirmed structural swing.
+
+    Bullish MSS: close above a previously confirmed swing high.
+    Bearish MSS: close below a previously confirmed swing low.
+
+    MSS and CISD remain separate event types.
+    """
+
+    config = config or ConfirmationConfig()
+    df = validate_ohlcv(data)
+    pivots = structure_result["pivots"]
+
+    if pivots.empty:
+        return _empty([
+            "event_time", "available_at", "direction",
+            "broken_level", "broken_price", "source",
+        ])
+
+    duration = _duration(config.ltf_duration)
+    records = []
+
+    for i in range(len(df)):
+        timestamp = df.index[i]
+        close = float(df["close"].iloc[i])
+
+        known = pivots[pivots["confirmed_at"] <= timestamp]
+        highs = known[known["type"] == "high"]
+        lows = known[known["type"] == "low"]
+
+        if not highs.empty:
+            latest_high = highs.sort_values("confirmed_at").iloc[-1]
+
+            previous_close = float(df["close"].iloc[i - 1]) if i > 0 else close
+            if previous_close <= float(latest_high["price"]) and close > float(latest_high["price"]):
+
+========== REMAINING CONFIRMATION ENGINE ==========
+                records.append({
+                    "event_time": timestamp,
+                    "available_at": timestamp + duration,
+                    "direction": "bullish",
+                    "broken_level": latest_high["pivot_time"],
+                    "broken_price": float(latest_high["price"]),
+                    "source": "mss",
+                })
+
+        if not lows.empty:
+            latest_low = lows.sort_values("confirmed_at").iloc[-1]
+
+            previous_close = float(df["close"].iloc[i - 1]) if i > 0 else close
+            if previous_close >= float(latest_low["price"]) and close < float(latest_low["price"]):
+                records.append({
+                    "event_time": timestamp,
+                    "available_at": timestamp + duration,
+                    "direction": "bearish",
+                    "broken_level": latest_low["pivot_time"],
+                    "broken_price": float(latest_low["price"]),
+                    "source": "mss",
+                })
+
+    return pd.DataFrame(records)
+
+
+# ============================================================
+# 3B. CISD ↔ MSS RELATIONSHIP
+# ============================================================
+
+def link_cisd_to_mss(cisd_events, mss_events, config=None):
+    """
+    Link a preceding same-direction CISD to an MSS.
+
+    This records event sequence and timing; it does not claim
+    that CISD and MSS are interchangeable or that every CISD
+    must lead to an MSS.
+    """
+
+    config = config or ConfirmationConfig()
+    columns = [
+        "cisd_time", "mss_time", "direction",
+        "cisd_reference_price", "mss_broken_price",
+        "time_between", "relationship",
+    ]
+
+    if cisd_events.empty or mss_events.empty:
+        return _empty(columns)
+
+    lookback = (
+        _duration(config.ltf_duration)
+        * config.mss_link_lookback_bars
+    )
+    records = []
+
+    for _, mss in mss_events.iterrows():
+        candidates = cisd_events[
+            (cisd_events["direction"] == mss["direction"])
+            & (cisd_events["available_at"] <= mss["event_time"])
+            & (cisd_events["available_at"] >= mss["event_time"] - lookback)
+        ]
+
+        if candidates.empty:
+            continue
+
+        cisd = candidates.sort_values("available_at").iloc[-1]
+
+        records.append({
+            "cisd_time": cisd["event_time"],
+            "mss_time": mss["event_time"],
+            "direction": mss["direction"],
+            "cisd_reference_price": cisd["reference_price"],
+            "mss_broken_price": mss["broken_price"],
+            "time_between": (
+                mss["event_time"] - cisd["available_at"]
+            ),
+            "relationship": "cisd_preceded_mss",
+        })
+
+    return pd.DataFrame(records, columns=columns)
+
+
+# ============================================================
+# 4. HTF CLOSURE + LTF CISD RELATIONSHIP
+# ============================================================
+
+def link_htf_closures_to_cisd(
+    htf_data,
+    ltf_data,
+    cisd_events,
+    poi_confirmed=None,
+    config=None,
+):
+    """
+    Match each HTF C2/C3 closure to same-direction LTF CISD
+    occurring inside that HTF candle.
+
+    The relationship becomes available only when BOTH events
+    are confirmed. An LTF event after the HTF candle closes
+    cannot confirm that HTF candle.
+    """
+
+    config = config or ConfirmationConfig()
+    htf = validate_ohlcv(htf_data)
+    ltf = validate_ohlcv(ltf_data)
+
+    htf_duration = _duration(config.htf_duration)
+    ltf_duration = _duration(config.ltf_duration)
+
+    closures = detect_fractal_closures(
+        htf,
+        poi_confirmed=poi_confirmed,
+    )
+
+    records = []
+
+    for timestamp, row in closures.iterrows():
+        closure_type = row["closure_type"]
+
+        if closure_type.startswith("BULLISH"):
+            direction = "bullish"
+        elif closure_type.startswith("BEARISH"):
+            direction = "bearish"
+        else:
+            continue
+
+        htf_close_time = timestamp + htf_duration
+
+        matches = cisd_events[
+            (cisd_events["direction"] == direction)
+            & (cisd_events["event_time"] >= timestamp)
+            & (cisd_events["event_time"] < htf_close_time)
+            & (cisd_events["available_at"] <= htf_close_time)
+        ]
+
+        # Check the closure candle and up to two preceding HTF
+        # candles for the relevant liquidity sweep.
+        position = htf.index.get_loc(timestamp)
+        sweep_start = max(1, position - 2)
+        sweep_rows = htf.iloc[sweep_start:position + 1]
+        prior_lows = htf["low"].shift(1).reindex(sweep_rows.index)
+        prior_highs = htf["high"].shift(1).reindex(sweep_rows.index)
+
+        if direction == "bullish":
+            swept = sweep_rows["low"] < prior_lows
+            sweep_present = bool(swept.any())
+            sweep_extreme = (
+                float(sweep_rows.loc[swept, "low"].min())
+                if sweep_present else float("nan")
+            )
+        else:
+            swept = sweep_rows["high"] > prior_highs
+            sweep_present = bool(swept.any())
+            sweep_extreme = (
+                float(sweep_rows.loc[swept, "high"].max())
+                if sweep_present else float("nan")
+            )
+
+        for _, cisd in matches.iterrows():
+            records.append({
+                "htf_open": timestamp,
+                "htf_close": htf_close_time,
+                "direction": direction,
+                "closure_type": closure_type,
+                "poi_confirmed": bool(row["poi_confirmed"]),
+                "sweep_present": sweep_present,
+                "sweep_extreme": sweep_extreme,
+                "cisd_time": cisd["event_time"],
+                "cisd_available_at": cisd["available_at"],
+                "cisd_reference_price": cisd["reference_price"],
+                "available_at": max(
+                    htf_close_time,
+                    cisd["available_at"],
+                ),
+                "confirmation_status": "htf_ltf_confirmed",
+            })
+
+    return pd.DataFrame(records)
+
+
+# ============================================================
+# 5. PROTECTED SWINGS — BOTH CONFIRMATION METHODS
+# ============================================================
+
+def build_protected_swings(
+    htf_data,
+    ltf_data,
+    confirmations,
+    fvgs,
+    config=None,
+):
+    """
+    Method 1: liquidity_sweep
+        HTF C2 sweep + matching LTF CISD.
+
+    Method 2: fvg_reaction
+        Price trades into a directionally matching FVG,
+        then matching LTF CISD confirms the reaction.
+
+    The protected level is the HTF extreme associated with
+    the closure. Each swing receives a persistent lifecycle.
+    """
+
+    config = config or ConfirmationConfig()
+    htf = validate_ohlcv(htf_data)
+    ltf = validate_ohlcv(ltf_data)
+    ltf_duration = _duration(config.ltf_duration)
+
+    records = []
+
+    for _, confirmation in confirmations.iterrows():
+        direction = confirmation["direction"]
+        htf_open = confirmation["htf_open"]
+        cisd_time = confirmation["cisd_time"]
+
+        htf_row = htf.loc[htf_open]
+
+        if direction == "bullish":
+            protected_price = (
+                float(confirmation["sweep_extreme"])
+                if confirmation["sweep_present"]
+                else float(htf_row["low"])
+            )
+        else:
+            protected_price = (
+                float(confirmation["sweep_extreme"])
+                if confirmation["sweep_present"]
+                else float(htf_row["high"])
+            )
+
+        methods = []
+
+        if confirmation["sweep_present"]:
+            methods.append("liquidity_sweep")
+
+        # FVG reaction is independently checked.
+        if _fvg_reaction_exists(
+            ltf, fvgs, direction, htf_open, cisd_time
+        ):
+            methods.append("fvg_reaction")
+
+        for method in methods:
+            records.append({
+                "protected_swing_time": htf_open,
+                "confirmation_time": confirmation["available_at"],
+                "direction": direction,
+                "method": method,
+                "protected_price": protected_price,
+                "htf_closure_type": confirmation["closure_type"],
+                "cisd_time": cisd_time,
+                "poi_confirmed": confirmation["poi_confirmed"],
+                "status": "active",
+                "invalidated_at": pd.NaT,
+                "invalidation_price": float("nan"),
+                "available_at": confirmation["available_at"],
+            })
+
+    protected = pd.DataFrame(records)
+
+    if protected.empty:
+        return protected
+
+    # Evaluate only candles occurring after confirmation.
+    for idx, swing in protected.iterrows():
+        later = ltf[
+            ltf.index >= swing["confirmation_time"]
+        ]
+
+        for candle_time, candle in later.iterrows():
+            if swing["direction"] == "bullish":
+                breach = (
+                    candle["low"] <= swing["protected_price"]
+                    if config.invalidation_mode == "wick"
+                    else candle["close"] <= swing["protected_price"]
+                )
+            else:
+                breach = (
+                    candle["high"] >= swing["protected_price"]
+                    if config.invalidation_mode == "wick"
+                    else candle["close"] >= swing["protected_price"]
+                )
+
+            if breach:
+                protected.at[idx, "status"] = "invalidated"
+                protected.at[idx, "invalidated_at"] = (
+                    candle_time + ltf_duration
+                )
+                protected.at[idx, "invalidation_price"] = (
+                    float(candle["low"])
+                    if swing["direction"] == "bullish"
+                    else float(candle["high"])
+                )
+                break
+
+    return protected
+
+
+# ============================================================
+# 6. IDEAL FORMATION
+# ============================================================
+
+def detect_ideal_formations(confirmations, protected_swings, config=None):
+    """
+    Ideal Formation requires:
+    - HTF closure candidate
+    - matching LTF CISD
+    - confirmed protected swing
+    - POI when configured as mandatory
+
+    A C3 route is retained as a separate confirmation route.
+    It is not silently treated as a C2 sweep.
+    """
+
+    config = config or ConfirmationConfig()
+    records = []
+
+    if confirmations.empty or protected_swings.empty:
+        return _empty([
+            "htf_open", "direction", "confirmation_route",
+            "cisd_time", "protected_method", "protected_price",
+            "available_at", "status",
+        ])
+
+    for _, confirmation in confirmations.iterrows():
+        if (
+            config.require_poi_for_ideal_formation
+            and not confirmation["poi_confirmed"]
+        ):
+            continue
+
+        if not confirmation["sweep_present"]:
+            continue
+
+        matches = protected_swings[
+            (protected_swings["direction"] == confirmation["direction"])
+            & (protected_swings["protected_swing_time"] == confirmation["htf_open"])
+            & (protected_swings["cisd_time"] == confirmation["cisd_time"])
+        ]
+
+        for _, swing in matches.iterrows():
+            records.append({
+                "htf_open": confirmation["htf_open"],
+                "direction": confirmation["direction"],
+                "confirmation_route": confirmation["closure_type"],
+                "cisd_time": confirmation["cisd_time"],
+                "protected_method": swing["method"],
+                "protected_price": swing["protected_price"],
+                "available_at": max(
+                    confirmation["available_at"],
+                    swing["confirmation_time"],
+                ),
+                "status": "confirmed_ideal_formation",
+            })
+
+    return pd.DataFrame(records)
+
+
+# ============================================================
+# 7. PSP — PRECISION SWING POINT / CORRELATED ASSET CLOSURES
+# ============================================================
+
+========== TEST RESULTS ==========
+test_bullish_fvg_is_detected (test_liquidity_dealing_range_engine.TestLiquidityEngine.test_bullish_fvg_is_detected) ... ok
+test_confirmed_swings_are_detected (test_liquidity_dealing_range_engine.TestLiquidityEngine.test_confirmed_swings_are_detected) ... ok
+test_liquidity_sweeps_are_detected (test_liquidity_dealing_range_engine.TestLiquidityEngine.test_liquidity_sweeps_are_detected) ... ok
+test_sweeps_are_not_available_before_their_candle (test_liquidity_dealing_range_engine.TestLiquidityEngine.test_sweeps_are_not_available_before_their_candle) ... ok
+test_bearish_fvg_is_detected (test_liquidity_engine_edge_cases.TestLiquidityEngineEdgeCases.test_bearish_fvg_is_detected) ... ok
+test_fvg_is_not_available_before_its_event (test_liquidity_engine_edge_cases.TestLiquidityEngineEdgeCases.test_fvg_is_not_available_before_its_event) ... ok
+test_order_block_uses_body_midpoint_and_invalidates (test_liquidity_lifecycle.TestLiquidityLifecycle.test_order_block_uses_body_midpoint_and_invalidates) ... ok
+test_reversal_can_confirm_hrlr (test_liquidity_lifecycle.TestLiquidityLifecycle.test_reversal_can_confirm_hrlr) ... ok
+test_sweep_without_reversal_remains_pending (test_liquidity_lifecycle.TestLiquidityLifecycle.test_sweep_without_reversal_remains_pending) ... ok
+test_untouched_failure_swing_can_form_lrlr_pool (test_liquidity_lifecycle.TestLiquidityLifecycle.test_untouched_failure_swing_can_form_lrlr_pool) ... ok
+test_adr_uses_previous_daily_ranges (test_price_delivery_engine.TestPriceDeliveryEngine.test_adr_uses_previous_daily_ranges) ... ok
+test_all_requested_sources_registered (test_price_delivery_engine.TestPriceDeliveryEngine.test_all_requested_sources_registered) ... ok
+test_candle_features_exist (test_price_delivery_engine.TestPriceDeliveryEngine.test_candle_features_exist) ... ok
+test_daily_bias_has_separate_methods (test_price_delivery_engine.TestPriceDeliveryEngine.test_daily_bias_has_separate_methods) ... ok
+test_full_context_pipeline (test_price_delivery_engine.TestPriceDeliveryEngine.test_full_context_pipeline) ... ok
+test_manipulation_output (test_price_delivery_engine.TestPriceDeliveryEngine.test_manipulation_output) ... ok
+test_ml_features_are_same_length (test_price_delivery_engine.TestPriceDeliveryEngine.test_ml_features_are_same_length) ... ok
+test_phase_classifier_returns_valid_states (test_price_delivery_engine.TestPriceDeliveryEngine.test_phase_classifier_returns_valid_states) ... ok
+test_validation_converts_to_utc (test_price_delivery_engine.TestPriceDeliveryEngine.test_validation_converts_to_utc) ... ok
+test_weekly_profile_output (test_price_delivery_engine.TestPriceDeliveryEngine.test_weekly_profile_output) ... ok
+test_bar_availability_is_after_bar_open (test_price_delivery_hardening.TestPriceDeliveryHardening.test_bar_availability_is_after_bar_open) ... ok
+test_future_event_availability_is_rejected (test_price_delivery_hardening.TestPriceDeliveryHardening.test_future_event_availability_is_rejected) ... ok
+test_fx_rollover_before_and_after_17_new_york (test_price_delivery_hardening.TestPriceDeliveryHardening.test_fx_rollover_before_and_after_17_new_york) ... ok
+test_fx_rollover_handles_dst (test_price_delivery_hardening.TestPriceDeliveryHardening.test_fx_rollover_handles_dst) ... ok
+test_naive_index_is_rejected (test_price_delivery_hardening.TestPriceDeliveryHardening.test_naive_index_is_rejected) ... ok
+test_prefix_comparison_accepts_identical_history (test_price_delivery_hardening.TestPriceDeliveryHardening.test_prefix_comparison_accepts_identical_history) ... ok
+test_prefix_comparison_detects_changed_history (test_price_delivery_hardening.TestPriceDeliveryHardening.test_prefix_comparison_detects_changed_history) ... ok
+test_unsorted_index_is_rejected (test_price_delivery_hardening.TestPriceDeliveryHardening.test_unsorted_index_is_rejected) ... ok
+test_valid_event_availability_passes (test_price_delivery_hardening.TestPriceDeliveryHardening.test_valid_event_availability_passes) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 2.084s
+
+OK
