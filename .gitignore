@@ -19,3 +19,4 @@ __pycache__/
 
 # Local market data
 /data/
+config/risk/personal_live_unrestricted.json
