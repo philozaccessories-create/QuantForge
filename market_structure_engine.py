@@ -91,7 +91,10 @@ def detect_short_term_swings(data, config):
             and candle["low"] < following_lows.min()
         )
 
-        confirmed_at = data.index[i + right]
+        # A pivot is not knowable until the final right-side
+        # candle has CLOSED. Record that availability time.
+        interval = data.index.to_series().diff().dropna().median()
+        confirmed_at = data.index[i + right] + interval
 
         if is_high:
             records.append({
