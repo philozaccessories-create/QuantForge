@@ -1,0 +1,515 @@
+=================================================================
+QUANTFORGE — COLLECTOR SOURCE AUDIT SUMMARY
+=================================================================
+
+1. JSON REPORT
+Top-level structure: list
+
+MQL5 source files identified: 235
+  - /Users/philipkwesiga/Downloads/Mt5Collector.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMACD.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMAMA.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMAPSAR.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMAPSARSizeOptimized.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Controls/ControlsDialog.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Correlation Matrix 3D/Correlation Matrix 3D.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/MACD/MACD Sample.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Math 3D Morpher/Functions.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Math 3D Morpher/Math 3D Morpher.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Math 3D/Functions.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Moving Average/Moving Average.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows WhiteSoldiers CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows WhiteSoldiers MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows WhiteSoldiers RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows WhiteSoldiers Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Engulfing CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Engulfing MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Engulfing RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Engulfing Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Harami CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Harami MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Harami RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Harami Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish MeetingLines CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish MeetingLines MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish MeetingLines RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish MeetingLines Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Engulfing_CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Engulfing_MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Engulfing_RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Engulfing_Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Harami_CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Harami_MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Harami_RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Harami_Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_MeetingLines_CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_MeetingLines_MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_MeetingLines_RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_MeetingLines_Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud PiercingLine CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud PiercingLine MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud PiercingLine RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud PiercingLine Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud_PiercingLine_MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud_PiercingLine_RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud_PiercingLine_Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud_PiercingLine__CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan Hammer CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan Hammer MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan Hammer RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan Hammer Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan_Hammer_CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan_Hammer_MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan_Hammer_RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan_Hammer_Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening StarDoji CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening StarDoji MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening StarDoji RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening StarDoji Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening_StarDoji_CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening_StarDoji_MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening_StarDoji_RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening_StarDoji_Stoch.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Mt5DataCollector.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Arrays/ArrayDatetime.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Canvas/Canvas.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Canvas/DX/DXData.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Canvas/DX/DXDispatcher.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Canvas/DX/DXUtils.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Canvas/FlameCanvas.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObject.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectSubChart.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsArrows.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsBmpControls.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsChannels.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsElliott.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsFibo.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsGann.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsLines.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsShapes.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsTxtControls.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Charts/Chart.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Controls/DateDropList.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Controls/DatePicker.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Controls/Dialog.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Controls/Wnd.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Expert/Expert.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Expert/ExpertBase.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Expert/ExpertSignal.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Expert/ExpertTrade.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Expert/Money/MoneySizeOptimized.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Expert/Signal/SignalITF.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Files/File.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Files/FileBMP.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Files/FileBin.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Files/FilePipe.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Generic/HashMap.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Generic/Internal/CompareFunction.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Generic/Internal/HashFunction.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Generic/Internal/PrimeGenerator.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Generic/RedBlackTree.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Generic/SortedMap.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Graphics/ColorGenerator.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Graphics/Graphic.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Indicators/Indicator.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Indicators/Indicators.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Indicators/Series.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Indicators/TimeSeries.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/alglib.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/alglibinternal.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/alglibmisc.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/ap.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/bitconvert.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/dataanalysis.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/diffequations.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/fasttransforms.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/integration.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/interpolation.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/linalg.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/optimization.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/solvers.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/specialfunctions.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Alglib/statistics.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Fuzzy/helper.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Fuzzy/ruleparser.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Stat/Math.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Math/Stat/Normal.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Mt5Collector.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Tools/DateTime.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/DealInfo.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/HistoryOrderInfo.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/OrderInfo.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/PositionInfo.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/SymbolInfo.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/Trade.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/WinAPI/fileapi.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/WinAPI/winbase.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/WinAPI/winnt.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/WinAPI/winreg.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/AD.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ADX.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ADXW.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/AMA.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ASI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ATR.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Accelerator.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Alligator.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Awesome_Oscillator.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/BB.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/BW-ZoneTrade.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Bears.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Bulls.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/CCI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/CHO.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/CHV.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Canvas/FlameChart.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ColorBars.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ColorCandlesDaily.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ColorLine.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Custom Moving Average.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/DEMA.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/DPO.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/DeMarker.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Envelopes.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Force_Index.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/FrAMA.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Fractals.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Gator.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Gator_2.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Heiken_Ashi.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Ichimoku.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/MACD.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/MFI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/MI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/MarketFacilitationIndex.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Momentum.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/OBV.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/OsMA.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/PVT.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Panels/ChartPanel/ChartPanel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Panels/ChartPanel/PanelDialog.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Panels/SimplePanel/SimplePanel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ParabolicSAR.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Price_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ROC.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/RSI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/RVI.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/StdDev.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Stochastic.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/TEMA.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/TRIX.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Ultimate_Oscillator.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/VIDYA.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/VROC.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/Volumes.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/WPR.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/W_AD.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ZigZag.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Examples/ZigzagColor.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Camarilla Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Camarilla_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/DeMark Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/DeMark_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Donchian Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Donchian_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Fibonacci Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Fibonacci_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Keltner Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Keltner_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/MarketProfile Canvas.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/MarketProfile.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/MarketProfile_Canvas.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/MurreyMath Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/MurreyMath_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/NRTR Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/NRTR_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Parabolic Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Parabolic_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Pivot Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Pivot_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Woodie Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Indicators/Free Indicators/Woodie_Channel.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Mt5DataCollector.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/Examples/ObjectChart/ObjChartSample.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/Examples/OpenCL/Double/FFT.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/Examples/OpenCL/Float/FFT.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/Examples/Remnant 3D/Remnant 3D.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/UnitTests/Alglib/TestClasses.mq5
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/UnitTests/Alglib/TestClasses.mqh
+  - /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/my bot.mq5
+
+Useful report entries found: 235
+  - file: /Users/philipkwesiga/Downloads/Mt5Collector.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Mt5DataCollector.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/my bot.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Mt5Collector.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Mt5DataCollector.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMAMA.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMAPSARSizeOptimized.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMAPSAR.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMACD.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Harami MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_MeetingLines_Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Harami_RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows WhiteSoldiers CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan_Hammer_CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Engulfing MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Harami_MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Engulfing_Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Engulfing RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan Hammer Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud PiercingLine CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_MeetingLines_CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Harami RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Harami_Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan Hammer CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_MeetingLines_RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Harami CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan Hammer RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening_StarDoji_Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud PiercingLine RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan_Hammer_MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows WhiteSoldiers MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Engulfing CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Harami_CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud PiercingLine MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan_Hammer_RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows WhiteSoldiers RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud_PiercingLine__CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_MeetingLines_MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows WhiteSoldiers Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan Hammer MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish MeetingLines Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening StarDoji CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud_PiercingLine_MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish MeetingLines MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening_StarDoji_RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Engulfing_RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening_StarDoji_MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Engulfing_MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud PiercingLine Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish MeetingLines RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening StarDoji Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Engulfing Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud_PiercingLine_RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening StarDoji MFI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish MeetingLines CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/DarkCloud_PiercingLine_Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Engulfing_CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening_StarDoji_CCI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/HangingMan_Hammer_Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Harami Stoch.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/MorningEvening StarDoji RSI.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Moving Average/Moving Average.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Correlation Matrix 3D/Correlation Matrix 3D.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/MACD/MACD Sample.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Controls/ControlsDialog.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Math 3D/Functions.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Math 3D Morpher/Functions.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Examples/Math 3D Morpher/Math 3D Morpher.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/Examples/ObjectChart/ObjChartSample.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/Examples/Remnant 3D/Remnant 3D.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/Examples/OpenCL/Float/FFT.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/Examples/OpenCL/Double/FFT.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/UnitTests/Alglib/TestClasses.mq5
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Scripts/UnitTests/Alglib/TestClasses.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Tools/DateTime.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/SymbolInfo.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/DealInfo.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/Trade.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/OrderInfo.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/HistoryOrderInfo.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Trade/PositionInfo.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Indicators/Indicators.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Indicators/TimeSeries.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Indicators/Indicator.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Indicators/Series.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Charts/Chart.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Canvas/FlameCanvas.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Canvas/Canvas.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Controls/DateDropList.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Controls/Dialog.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Controls/Wnd.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Controls/DatePicker.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObject.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsShapes.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsTxtControls.mqh
+  - file: /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/ChartObjects/ChartObjectsChannels.mqh
+  ... plus 135 more entries.
+
+
+2. MARKDOWN REPORT — RELEVANT FINDINGS
+Relevant lines extracted: 1245
+# QuantForge Collector Source Audit
+## /Users/philipkwesiga/Downloads/Mt5Collector.mqh
+### File writing
+- Line 78: `int h = FileOpen(rel, FILE_READ | FILE_WRITE | FILE_TXT | FILE_ANSI | FILE_SHARE_READ | FILE_SHARE_WRITE);`
+- Line 100: `int h = FileOpen(Rel("state\\" + m_sym[i] + ".state"), FILE_WRITE | FILE_TXT | FILE_ANSI | FILE_SHARE_READ);`
+- Line 115: `int h = FileOpen(p, FILE_READ | FILE_TXT | FILE_ANSI | FILE_SHARE_READ);`
+- Line 171: `int h = FileOpen(Rel("meta\\heartbeat.txt"), FILE_WRITE | FILE_TXT | FILE_ANSI | FILE_SHARE_READ);`
+### Price history
+- Line 192: `int n = CopyTicks(sym, t, COPY_TICKS_ALL, (ulong)m_lastMsc[i], (uint)m_batch);`
+- Line 275: `bool     WriteBars(const int i, MqlRates &r[], const int n)`
+- Line 329: `MqlRates r[];`
+- Line 340: `n = CopyRates(sym, PERIOD_M1, 1, m_initialBars, r);`
+- Line 347: `n = CopyRates(sym, PERIOD_M1, m_lastBar[i] + 60, lastComplete, r);`
+### Time handling
+- Line 29: `datetime m_lastBar[];`
+- Line 55: `double d = (double)(TimeTradeServer() - TimeGMT());`
+- Line 59: `string   Ts(const datetime t) { return TimeToString(t, TIME_DATE | TIME_SECONDS); }`
+- Line 61: `string   DayStr(const datetime t)`
+- Line 68: `string   MonthStr(const datetime t)`
+- Line 93: `string line = Ts(TimeGMT()) + "," + Ts(TimeTradeServer()) + "," + ev + "," + sym + "," + detail + "\n";`
+- Line 125: `m_lastBar[i] = (datetime)StringToInteger(f[2]);`
+- Line 142: `body += Ts(TimeGMT()) + "," + s + "," +`
+- Line 174: `FileWriteString(h, Ts(TimeGMT()) + "\n" + Ts(TimeTradeServer()) + "\n" + (m_connected ? "connected" : "disconnected") + "\n");`
+- Line 184: `m_lastMsc[i] = (long)TimeCurrent() * 1000;`
+- Line 225: `string day = DayStr((datetime)(t[k].time_msc / 1000));`
+- Line 283: `datetime newest = m_lastBar[i];`
+- Line 325: `datetime cur = iTime(sym, PERIOD_M1, 0);`
+- Line 328: `datetime lastComplete = cur - 60;`
+- Line 412: `LogEvent("RESUME", s, "last_saved_tick_server_time=" + Ts((datetime)(m_lastMsc[i] / 1000)) +`
+- Line 413: `";gap_s=" + IntegerToString((long)TimeCurrent() - m_lastMsc[i] / 1000));`
+- Line 442: `TimeToStruct(TimeGMT(), g);`
+### Duplicate prevention
+- Line 81: `FileSeek(h, 0, SEEK_END);`
+- Line 82: `if(FileSize(h) == 0 && header != "")`
+### State tracking
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Mt5DataCollector.mq5
+### CSV output
+- Line 131: `string path = InpBaseDir + "/" + symbol + "/m1_bars.csv";`
+- Line 136: `LogEvent("ERROR", symbol, "Cannot open m1_bars.csv for backfill");`
+- Line 188: `string path = InpBaseDir + "/" + symbol + "/m1_bars.csv";`
+- Line 216: `string path = InpBaseDir + "/" + symbol + "/ticks.csv";`
+- Line 66: `int handle = FileOpen(path, FILE_READ | FILE_WRITE | FILE_TXT | FILE_ANSI | FILE_SHARE_READ | FILE_SHARE_WRITE);`
+- Line 82: `int handle = FileOpen(path, FILE_WRITE | FILE_CSV | FILE_ANSI | FILE_SHARE_READ, ',');`
+- Line 89: `FileWrite(handle,`
+- Line 95: `FileWrite(handle,`
+- Line 133: `int handle = FileOpen(path, FILE_READ | FILE_WRITE | FILE_CSV | FILE_ANSI | FILE_SHARE_READ | FILE_SHARE_WRITE, ',');`
+- Line 142: `FileWrite(handle, "timestamp_utc", "open", "high", "low", "close", "tick_volume", "spread", "real_volume");`
+- Line 163: `FileWrite(handle,`
+- Line 190: `int handle = FileOpen(path, FILE_READ | FILE_WRITE | FILE_CSV | FILE_ANSI | FILE_SHARE_READ | FILE_SHARE_WRITE, ',');`
+- Line 195: `FileWrite(handle, "timestamp_utc", "open", "high", "low", "close", "tick_volume", "spread", "real_volume");`
+- Line 199: `FileWrite(handle,`
+- Line 218: `int handle = FileOpen(path, FILE_READ | FILE_WRITE | FILE_CSV | FILE_ANSI | FILE_SHARE_READ | FILE_SHARE_WRITE, ',');`
+- Line 223: `FileWrite(handle, "timestamp_utc", "bid", "ask", "last", "volume", "flags");`
+- Line 231: `FileWrite(handle,`
+- Line 122: `MqlRates rates[];`
+- Line 124: `int copied = CopyRates(symbol, PERIOD_M1, 1, barsCount, rates);`
+- Line 127: `LogEvent("ERROR", symbol, StringFormat("BackfillM1 CopyRates failed, err=%d", GetLastError()));`
+- Line 186: `void AppendM1Bar(string symbol, datetime barUtc, const MqlRates &rate, int digits)`
+- Line 258: `MqlRates latestBar[];`
+- Line 259: `if(CopyRates(sym, PERIOD_M1, 1, 1, latestBar) == 1)`
+- Line 277: `int tickCount = CopyTicks(sym, ticks, COPY_TICKS_ALL, fromMsc, 1000);`
+- Line 19: `datetime       g_lastBarTime[];`
+- Line 26: `string FormatUtcIso(datetime timeUtc)`
+- Line 39: `datetime sec = (datetime)(timeMsc / 1000);`
+- Line 52: `datetime srv = TimeTradeServer();`
+- Line 53: `datetime gmt = TimeGMT();`
+- Line 71: `FormatUtcIso(TimeGMT()), level, symbol, message);`
+- Line 96: `FormatUtcIso(TimeGMT()),`
+- Line 151: `datetime prevBar = 0;`
+- Line 155: `datetime barUtc = rates[i].time + offsetSec;`
+- Line 263: `datetime barUtc = latestBar[0].time + offsetSec;`
+- Line 275: `long fromMsc = (g_lastTickTimeMsc[i] > 0) ? (g_lastTickTimeMsc[i] + 1) : ((long)(TimeTradeServer() - 5) * 1000);`
+- Line 69: `FileSeek(handle, 0, SEEK_END);`
+- Line 140: `if(!fileExists || FileSize(handle) == 0)`
+- Line 146: `FileSeek(handle, 0, SEEK_END);`
+- Line 194: `if(!fileExists || FileSize(handle) == 0)`
+- Line 197: `FileSeek(handle, 0, SEEK_END);`
+- Line 222: `if(!fileExists || FileSize(handle) == 0)`
+- Line 225: `FileSeek(handle, 0, SEEK_END);`
+### Timer and repeated execution
+- Line 352: `void OnTick()`
+- Line 360: `void OnTimer()`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/my bot.mq5
+- Line 57: `void OnTick()`
+- Line 65: `void OnTimer()`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Include/Mt5Collector.mqh
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Mt5DataCollector.mq5
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMAMA.mq5
+- Line 157: `void OnTick(void)`
+- Line 159: `ExtExpert.OnTick();`
+- Line 171: `void OnTimer(void)`
+- Line 173: `ExtExpert.OnTimer();`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMAPSARSizeOptimized.mq5
+- Line 158: `void OnTick(void)`
+- Line 160: `ExtExpert.OnTick();`
+- Line 172: `void OnTimer(void)`
+- Line 174: `ExtExpert.OnTimer();`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMAPSAR.mq5
+- Line 153: `void OnTick(void)`
+- Line 155: `ExtExpert.OnTick();`
+- Line 167: `void OnTimer(void)`
+- Line 169: `ExtExpert.OnTimer();`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Advisors/ExpertMACD.mq5
+- Line 150: `void OnTick(void)`
+- Line 152: `ExtExpert.OnTick();`
+- Line 164: `void OnTimer(void)`
+- Line 166: `ExtExpert.OnTimer();`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish Harami MFI.mq5
+- Line 465: `MqlRates bars[];`
+- Line 466: `if(CopyRates(_Symbol, _Period, open_time, TimeCurrent(), bars)==-1)`
+- Line 468: `Print("Error. CopyRates() failed, error = ", GetLastError());`
+- Line 100: `static datetime next_bar_open=0;`
+- Line 103: `if(TimeCurrent()>=next_bar_open)`
+- Line 115: `next_bar_open=TimeCurrent();`
+- Line 355: `datetime open_time=(datetime)PositionGetInteger(POSITION_TIME);`
+- Line 440: `datetime open_time=(datetime)PositionGetInteger(POSITION_TIME);`
+- Line 456: `int BarsHold(datetime open_time)`
+- Line 459: `if(TimeCurrent()-open_time<PeriodSeconds(_Period))`
+- Line 97: `void OnTick()`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_Stoch.mq5
+- Line 464: `MqlRates bars[];`
+- Line 465: `if(CopyRates(_Symbol, _Period, open_time, TimeCurrent(), bars)==-1)`
+- Line 467: `Print("Error. CopyRates() failed, error = ", GetLastError());`
+- Line 92: `static datetime next_bar_open=0;`
+- Line 95: `if(TimeCurrent()>=next_bar_open)`
+- Line 107: `next_bar_open=TimeCurrent();`
+- Line 327: `void CloseByTime(datetime next_bar_time)`
+- Line 333: `datetime max_date=iTime(_Symbol, _Period, InpDuration);`
+- Line 354: `datetime open_time=(datetime)PositionGetInteger(POSITION_TIME);`
+- Line 439: `datetime open_time=(datetime)PositionGetInteger(POSITION_TIME);`
+- Line 455: `int BarsHold(datetime open_time)`
+- Line 458: `if(TimeCurrent()-open_time<PeriodSeconds(_Period))`
+- Line 89: `void OnTick()`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_MeetingLines_Stoch.mq5
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows_WhiteSoldiers_CCI.mq5
+- Line 461: `MqlRates bars[];`
+- Line 462: `if(CopyRates(_Symbol, _Period, open_time, TimeCurrent(), bars)==-1)`
+- Line 464: `Print("Error. CopyRates() failed, error = ", GetLastError());`
+- Line 89: `static datetime next_bar_open=0;`
+- Line 92: `if(TimeCurrent()>=next_bar_open)`
+- Line 104: `next_bar_open=TimeCurrent();`
+- Line 324: `void CloseByTime(datetime next_bar_time)`
+- Line 330: `datetime max_date=iTime(_Symbol, _Period, InpDuration);`
+- Line 351: `datetime open_time=(datetime)PositionGetInteger(POSITION_TIME);`
+- Line 436: `datetime open_time=(datetime)PositionGetInteger(POSITION_TIME);`
+- Line 452: `int BarsHold(datetime open_time)`
+- Line 455: `if(TimeCurrent()-open_time<PeriodSeconds(_Period))`
+- Line 86: `void OnTick()`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BullishBearish_Harami_RSI.mq5
+- Line 472: `MqlRates bars[];`
+- Line 473: `if(CopyRates(_Symbol, _Period, open_time, TimeCurrent(), bars)==-1)`
+- Line 475: `Print("Error. CopyRates() failed, error = ", GetLastError());`
+- Line 335: `void CloseByTime(datetime next_bar_time)`
+- Line 341: `datetime max_date=iTime(_Symbol, _Period, InpDuration);`
+- Line 362: `datetime open_time=(datetime)PositionGetInteger(POSITION_TIME);`
+- Line 447: `datetime open_time=(datetime)PositionGetInteger(POSITION_TIME);`
+- Line 463: `int BarsHold(datetime open_time)`
+- Line 466: `if(TimeCurrent()-open_time<PeriodSeconds(_Period))`
+## /Users/philipkwesiga/Library/Application Support/net.metaquotes.wine.metatrader5/drive_c/Program Files/MetaTrader 5/MQL5/Experts/Free Robots/BlackCrows WhiteSoldiers CCI.mq5
+- Line 454: `MqlRates bars[];`
+... 1085 additional lines omitted.
+
+=================================================================
+END OF SUMMARY
+=================================================================
