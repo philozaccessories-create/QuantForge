@@ -1,0 +1,49 @@
+{
+  "pair": "EURUSD",
+  "trade_file": "/Users/philipkwesiga/QuantForge/data/backtesting/price_action_v02/EURUSD_trades.csv",
+  "market_bar_file": null,
+  "rows_after_valid_timestamp_and_outcome": 8650,
+  "date_start_utc": "2016-03-14 21:10:00+00:00",
+  "date_end_utc": "2026-12-17 15:45:00+00:00",
+  "outcome_column": "r_multiple_gross",
+  "outcome_kind": "R",
+  "features_used": [
+    "side",
+    "fvg_low",
+    "fvg_high",
+    "entry_price",
+    "stop_price",
+    "target_price",
+    "initial_risk"
+  ],
+  "split": {
+    "train": 5190,
+    "validation": 1730,
+    "test": 1730
+  },
+  "selected_model": "logistic",
+  "validation_selected_threshold": 0.48722298711027356,
+  "sample_size_screening_floor_per_class": 140,
+  "approx_2_5x_total_trade_target": 700,
+  "warning": "Exploratory only. This is not a live-trading approval or proof of robustness.",
+  "results": [
+    {
+      "strategy": "Rule-based baseline (all test trades)",
+      "trades": 1730,
+      "win_rate_pct": 48.79,
+      "average_R": 0.2609,
+      "profit_factor": 1.5113,
+      "max_drawdown_in_outcome_units": -25.9846,
+      "total_outcome_units": 451.3225
+    },
+    {
+      "strategy": "ML-filtered (logistic)",
+      "trades": 1550,
+      "win_rate_pct": 49.35,
+      "average_R": 0.2756,
+      "profit_factor": 1.5454,
+      "max_drawdown_in_outcome_units": -26.0,
+      "total_outcome_units": 427.189
+    }
+  ]
+}

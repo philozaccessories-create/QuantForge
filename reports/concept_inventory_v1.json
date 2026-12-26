@@ -1,0 +1,712 @@
+{
+  "repo_root": "/Users/philipkwesiga/QuantForge",
+  "concept_buckets": {
+    "cisd_and_closures": [
+      {
+        "path": "cisd_core.py",
+        "exists": false,
+        "size_bytes": 0
+      },
+      {
+        "path": "fractal_architecture.py",
+        "exists": true,
+        "size_bytes": 15037,
+        "classes": [
+          "TimeframeProfile"
+        ],
+        "functions": [
+          "validate_ohlcv",
+          "_infer_base_interval",
+          "resample_ohlcv",
+          "add_previous_day_levels",
+          "detect_fractal_closures",
+          "build_timeframe_architecture",
+          "run_self_checks"
+        ]
+      },
+      {
+        "path": "market_structure_engine.py",
+        "exists": true,
+        "size_bytes": 8715,
+        "classes": [
+          "StructureConfig"
+        ],
+        "functions": [
+          "validate_structure_data",
+          "detect_short_term_swings",
+          "promote_swings",
+          "classify_swings",
+          "build_market_structure",
+          "get_structure_events",
+          "run_self_checks"
+        ]
+      },
+      {
+        "path": "market_structure_confirmation_engine.py",
+        "exists": true,
+        "size_bytes": 27825,
+        "classes": [
+          "ConfirmationConfig"
+        ],
+        "functions": [
+          "_duration",
+          "_empty",
+          "detect_cisd",
+          "detect_fvgs",
+          "_fvg_reaction_exists",
+          "detect_mss",
+          "link_cisd_to_mss",
+          "link_htf_closures_to_cisd",
+          "build_protected_swings",
+          "detect_ideal_formations",
+          "detect_psp",
+          "build_market_structure_confirmation",
+          "run_self_checks"
+        ]
+      },
+      {
+        "path": "src/quantforge/features/protected_swing_engine_v04.py",
+        "exists": true,
+        "size_bytes": 20487,
+        "classes": [],
+        "functions": [
+          "latest_run",
+          "load_and_validate",
+          "build_htf",
+          "detect_htf_closures",
+          "build_prior_htf_pois",
+          "find_poi_touch",
+          "find_ltf_cisd",
+          "process_file",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/features/multi_timeframe_structure_engine_v03.py",
+        "exists": true,
+        "size_bytes": 18629,
+        "classes": [],
+        "functions": [
+          "discover_inputs",
+          "load_m1",
+          "aggregate_ohlc",
+          "resample_bars",
+          "detect_structure",
+          "build_alignment",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/features/structure_hierarchy_engine_v02.py",
+        "exists": true,
+        "size_bytes": 10771,
+        "classes": [],
+        "functions": [
+          "utc_string",
+          "get_pivots",
+          "mark_event",
+          "classify_short_term",
+          "classify_intermediate_term",
+          "initialise_columns",
+          "process_file",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/features/structure_primitives_engine_v01.py",
+        "exists": true,
+        "size_bytes": 11124,
+        "classes": [],
+        "functions": [
+          "detect_structures",
+          "main"
+        ]
+      }
+    ],
+    "liquidity_and_dealing_ranges": [
+      {
+        "path": "liquidity_dealing_range_engine.py",
+        "exists": true,
+        "size_bytes": 51794,
+        "classes": [
+          "LiquidityConfig"
+        ],
+        "functions": [
+          "_empty_frame",
+          "_time_string",
+          "_normalise_ohlc",
+          "_event_record",
+          "_atr",
+          "detect_confirmed_swings",
+          "detect_fvgs",
+          "detect_liquidity_sweeps",
+          "classify_liquidity_resistance",
+          "detect_equal_highs_lows",
+          "build_time_based_liquidity",
+          "calculate_candle_equilibrium",
+          "calculate_expansion_equilibrium",
+          "calculate_structural_dealing_range",
+          "classify_range_location",
+          "detect_order_block_candidates",
+          "build_irl_erl_relationships",
+          "select_priority_poi",
+          "evaluate_dealing_range_reward",
+          "build_liquidity_dealing_range",
+          "run_self_checks",
+          "build_liquidity_dealing_range"
+        ]
+      },
+      {
+        "path": "liquidity_dealing_range_engine_pre_hrlr_ob_fix.py",
+        "exists": true,
+        "size_bytes": 41830,
+        "classes": [
+          "LiquidityConfig"
+        ],
+        "functions": [
+          "_empty_frame",
+          "_time_string",
+          "_normalise_ohlc",
+          "_event_record",
+          "_atr",
+          "detect_confirmed_swings",
+          "detect_fvgs",
+          "detect_liquidity_sweeps",
+          "classify_liquidity_resistance",
+          "detect_equal_highs_lows",
+          "build_time_based_liquidity",
+          "calculate_candle_equilibrium",
+          "calculate_expansion_equilibrium",
+          "calculate_structural_dealing_range",
+          "classify_range_location",
+          "detect_order_block_candidates",
+          "build_irl_erl_relationships",
+          "select_priority_poi",
+          "evaluate_dealing_range_reward",
+          "build_liquidity_dealing_range",
+          "run_self_checks"
+        ]
+      },
+      {
+        "path": "price_delivery_engine.py",
+        "exists": true,
+        "size_bytes": 56241,
+        "classes": [
+          "PriceDeliveryConfig"
+        ],
+        "functions": [
+          "validate_ohlc",
+          "infer_interval",
+          "bar_availability_times",
+          "_time_minutes",
+          "_in_clock_window",
+          "_session_day",
+          "_safe_ratio",
+          "calculate_candle_features",
+          "calculate_atr",
+          "resample_trading_bars",
+          "calculate_adr",
+          "add_previous_period_levels",
+          "classify_price_phases",
+          "classify_wick_lifecycle",
+          "detect_range_manipulation",
+          "add_confirmation_evidence",
+          "infer_interval_from_index",
+          "classify_daily_bias",
+          "build_session_ranges",
+          "classify_daily_session_profiles",
+          "classify_weekly_profiles",
+          "evaluate_timeframe_alignment",
+          "evaluate_entry_timing",
+          "detect_broadening_conditions",
+          "build_price_delivery_context",
+          "build_ml_feature_frame",
+          "run_self_checks"
+        ]
+      },
+      {
+        "path": "price_delivery_hardening.py",
+        "exists": true,
+        "size_bytes": 4310,
+        "classes": [],
+        "functions": [
+          "validate_datetime_index",
+          "fx_trading_day",
+          "bar_available_at",
+          "assert_no_future_availability",
+          "compare_prefix_frames",
+          "compare_engine_prefix"
+        ]
+      },
+      {
+        "path": "quantforge_integrated_pd_array_engine.py",
+        "exists": true,
+        "size_bytes": 41811,
+        "classes": [
+          "PDArrayConfig"
+        ],
+        "functions": [
+          "_validate_ohlc",
+          "_duration",
+          "_empty",
+          "_atr",
+          "_candle_direction",
+          "_zone_touch",
+          "_records_frame",
+          "_source_ids",
+          "detect_fvgs",
+          "update_fvg_lifecycle",
+          "detect_confirmed_swings",
+          "detect_liquidity_sweeps",
+          "detect_order_blocks",
+          "update_order_block_lifecycle",
+          "detect_breaker_blocks",
+          "detect_mitigation_blocks",
+          "detect_propulsion_blocks",
+          "calculate_ote",
+          "detect_unicorns",
+          "evaluate_continuation_quality",
+          "detect_continuation_order_blocks",
+          "build_fractal_inversion_entries",
+          "detect_cisd_events",
+          "build_pd_array_suite",
+          "run_self_checks"
+        ]
+      }
+    ],
+    "fvg_and_poi": [
+      {
+        "path": "src/quantforge/features/fvg_lifecycle_engine_v01.py",
+        "exists": true,
+        "size_bytes": 11401,
+        "classes": [],
+        "functions": [
+          "utc_series",
+          "load_candles",
+          "evaluate_fvg",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/features/fvg_poi_engine_v02.py",
+        "exists": true,
+        "size_bytes": 14095,
+        "classes": [],
+        "functions": [
+          "expected_next_timestamp",
+          "validate_input",
+          "continuity_diagnostics",
+          "detect_fvgs",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/features/behaviour_transition_engine_v01.py",
+        "exists": true,
+        "size_bytes": 5915,
+        "classes": [],
+        "functions": [
+          "build_transitions",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/features/behaviour_validation_engine_v02.py",
+        "exists": true,
+        "size_bytes": 12933,
+        "classes": [],
+        "functions": [
+          "latest_parquet",
+          "load_dataset",
+          "classify_direction",
+          "build_event_results",
+          "mark_non_overlapping",
+          "create_summary",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/features/market_behaviour_engine_v01.py",
+        "exists": true,
+        "size_bytes": 6763,
+        "classes": [],
+        "functions": [
+          "calculate_behaviour",
+          "main"
+        ]
+      }
+    ],
+    "context_and_po3": [
+      {
+        "path": "src/quantforge/market_context/po3_engine_v01.py",
+        "exists": true,
+        "size_bytes": 7817,
+        "classes": [],
+        "functions": [
+          "detect_po3",
+          "self_test",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/profiles/section8_integrated_engine.py",
+        "exists": true,
+        "size_bytes": 29464,
+        "classes": [
+          "RangePosition",
+          "Decision"
+        ],
+        "functions": [
+          "_valid_direction",
+          "_opposite",
+          "premium_discount",
+          "evaluate_amd",
+          "evaluate_bias_invalidation",
+          "evaluate_thursday_counter",
+          "evaluate_london_model",
+          "evaluate_h4_po3",
+          "evaluate_reversal_sequence",
+          "evaluate_2027_checklist",
+          "build_simplified_checklist",
+          "evaluate_section8",
+          "run_self_tests"
+        ]
+      }
+    ],
+    "smt_and_strength": [
+      {
+        "path": "src/quantforge/confluence/smt_engine_v01.py",
+        "exists": true,
+        "size_bytes": 7854,
+        "classes": [],
+        "functions": [
+          "load_data",
+          "confirmed_swings",
+          "detect_smt",
+          "self_test",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/confluence/relative_strength_engine_v01.py",
+        "exists": true,
+        "size_bytes": 14379,
+        "classes": [
+          "RelativeStrengthConfig"
+        ],
+        "functions": [
+          "validate_ohlc",
+          "calculate_instrument_features",
+          "calculate_pairwise_divergence",
+          "_cross_sectional_percentile",
+          "build_relative_strength",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/selection/currency_strength_engine_v01.py",
+        "exists": true,
+        "size_bytes": 13861,
+        "classes": [
+          "CurrencyStrengthConfig"
+        ],
+        "functions": [
+          "validate_close",
+          "normalised_momentum",
+          "calculate_currency_strength",
+          "select_currency_pairs",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/confluence/section6_integrated_engine_v02.py",
+        "exists": true,
+        "size_bytes": 28592,
+        "classes": [
+          "Section6Config"
+        ],
+        "functions": [
+          "_utc_index",
+          "validate_ohlc",
+          "_completed_bars",
+          "calculate_instrument_features",
+          "build_relative_strength",
+          "detect_smt",
+          "build_currency_strength",
+          "select_currency_pairs",
+          "eurgbp_pair_selection",
+          "evaluate_smt_profit_management",
+          "run_section6",
+          "run_self_tests"
+        ]
+      }
+    ],
+    "entries_and_projections": [
+      {
+        "path": "fractal_model_v1.py",
+        "exists": false,
+        "size_bytes": 0
+      },
+      {
+        "path": "src/quantforge/entries/section9_integrated_engine.py",
+        "exists": true,
+        "size_bytes": 22167,
+        "classes": [
+          "EntryDecision"
+        ],
+        "functions": [
+          "valid_direction",
+          "evaluate_ic_cisd",
+          "evaluate_a_plus_checklist",
+          "evaluate_asia_session",
+          "evaluate_section9",
+          "run_self_tests"
+        ]
+      },
+      {
+        "path": "src/quantforge/targets/fibonacci_projection_v01.py",
+        "exists": true,
+        "size_bytes": 3600,
+        "classes": [],
+        "functions": [
+          "project_fibonacci",
+          "self_test",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/targets/standard_deviation_projection_v01.py",
+        "exists": true,
+        "size_bytes": 3529,
+        "classes": [],
+        "functions": [
+          "project_standard_deviation",
+          "self_test",
+          "main"
+        ]
+      }
+    ],
+    "risk_and_backtesting": [
+      {
+        "path": "src/quantforge/risk/section7_integrated_engine.py",
+        "exists": true,
+        "size_bytes": 34980,
+        "classes": [
+          "Section7Config",
+          "StopDecision",
+          "OrderDecision",
+          "PositionSize",
+          "TradePlan"
+        ],
+        "functions": [
+          "_direction",
+          "_finite",
+          "_rr",
+          "select_fractal_targets",
+          "project_manipulation_leg",
+          "choose_projection_levels",
+          "build_projection_targets",
+          "protected_swing_stop",
+          "refine_stop_using_opposing_run",
+          "evaluate_positional_entry",
+          "choose_order_type",
+          "calculate_position_size",
+          "manage_open_trade",
+          "build_trade_plan",
+          "evaluate_backtest",
+          "explain_source",
+          "section7_source_register",
+          "run_self_tests"
+        ]
+      },
+      {
+        "path": "src/quantforge/risk/adaptive_risk_engine_v02.py",
+        "exists": true,
+        "size_bytes": 16955,
+        "classes": [
+          "RiskPolicy",
+          "AccountRules",
+          "RiskState",
+          "AdaptiveRiskEngine"
+        ],
+        "functions": [
+          "load_account_profile",
+          "write_example_profiles",
+          "self_test",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/risk/account_rules_validation_v01.py",
+        "exists": true,
+        "size_bytes": 3224,
+        "classes": [],
+        "functions": [
+          "check"
+        ]
+      },
+      {
+        "path": "src/quantforge/backtesting/execution_cost_model_v01.py",
+        "exists": true,
+        "size_bytes": 4376,
+        "classes": [
+          "ExecutionCosts"
+        ],
+        "functions": [
+          "simulate_trade",
+          "self_test"
+        ]
+      },
+      {
+        "path": "src/quantforge/backtesting/trade_ledger_v01.py",
+        "exists": true,
+        "size_bytes": 8892,
+        "classes": [],
+        "functions": [
+          "parse_time",
+          "validate_row",
+          "read_csv",
+          "write_template",
+          "validate_file",
+          "import_file",
+          "self_test",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/backtesting/ledger_risk_replay_v01.py",
+        "exists": true,
+        "size_bytes": 11531,
+        "classes": [],
+        "functions": [
+          "account_day",
+          "validate_input",
+          "run_replay",
+          "self_test",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/backtesting/performance_metrics_engine_v01.py",
+        "exists": true,
+        "size_bytes": 7748,
+        "classes": [],
+        "functions": [
+          "calculate_metrics",
+          "self_test",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/backtesting/backtest_risk_adapter_v01.py",
+        "exists": true,
+        "size_bytes": 9189,
+        "classes": [],
+        "functions": [
+          "parse_time",
+          "load_trades",
+          "run_adapter",
+          "self_test",
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/backtesting/backtest_reporting_pipeline_v01.py",
+        "exists": true,
+        "size_bytes": 2102,
+        "classes": [],
+        "functions": [
+          "main"
+        ]
+      },
+      {
+        "path": "src/quantforge/strategies/price_action_backtest_v02.py",
+        "exists": true,
+        "size_bytes": 11358,
+        "classes": [],
+        "functions": [
+          "load_symbol",
+          "make_bars",
+          "prepare_events",
+          "find_setup",
+          "simulate_trade",
+          "backtest_symbol",
+          "summary",
+          "main"
+        ]
+      }
+    ]
+  },
+  "specs_and_configs": [
+    {
+      "path": "config/ttrades/model_v01.yaml",
+      "exists": true,
+      "size_bytes": 1078
+    },
+    {
+      "path": "config/risk/prop_firm_template.json",
+      "exists": true,
+      "size_bytes": 137
+    },
+    {
+      "path": "configs/source_registry_v01.json",
+      "exists": true,
+      "size_bytes": 12703
+    },
+    {
+      "path": "configs/source_rules_v01.json",
+      "exists": true,
+      "size_bytes": 13453
+    },
+    {
+      "path": "docs/ttrades/MASTER_MODEL_BLUEPRINT.md",
+      "exists": true,
+      "size_bytes": 2672
+    },
+    {
+      "path": "docs/source_model_spec_v01.md",
+      "exists": true,
+      "size_bytes": 11748
+    },
+    {
+      "path": "trading-model-development/02_extracted_knowledge/TTRADES_MASTER_CONCEPT_INDEX_v01.md",
+      "exists": false,
+      "size_bytes": 0
+    },
+    {
+      "path": "trading-model-development/03_mathematical_framework/DEFINITIONS.md",
+      "exists": true,
+      "size_bytes": 463
+    },
+    {
+      "path": "trading-model-development/03_mathematical_framework/FORMULAS.md",
+      "exists": true,
+      "size_bytes": 122
+    },
+    {
+      "path": "trading-model-development/03_mathematical_framework/PARAMETER_REGISTRY.csv",
+      "exists": true,
+      "size_bytes": 381
+    },
+    {
+      "path": "trading-model-development/03_specifications/S1_WILLIAMS/README.md",
+      "exists": true,
+      "size_bytes": 151
+    },
+    {
+      "path": "trading-model-development/03_specifications/S2_LIQUIDITY_SWEEP/README.md",
+      "exists": true,
+      "size_bytes": 141
+    },
+    {
+      "path": "trading-model-development/03_specifications/S3_MMXM/README.md",
+      "exists": true,
+      "size_bytes": 112
+    },
+    {
+      "path": "trading-model-development/03_specifications/S4_FVG_RETEST/README.md",
+      "exists": true,
+      "size_bytes": 114
+    }
+  ]
+}

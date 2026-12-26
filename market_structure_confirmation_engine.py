@@ -520,6 +520,13 @@ def build_protected_swings(
     if protected.empty:
         return protected
 
+
+    # Explicitly preserve UTC-aware invalidation timestamps.
+    protected["invalidated_at"] = pd.Series(
+        pd.NaT,
+        index=protected.index,
+        dtype="datetime64[ns, UTC]",
+    )
     # Evaluate only candles occurring after confirmation.
     for idx, swing in protected.iterrows():
         later = ltf[
