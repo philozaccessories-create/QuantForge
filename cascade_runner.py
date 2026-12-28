@@ -15,6 +15,7 @@ if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
 from cascade_engine import PROFILES, CascadeBundle, load_cascade_bundle  # noqa: E402
+from structure_rules import StructureConfig, evaluate_structure  # noqa: E402
 import fractal_model_v1 as fm  # noqa: E402
 import backtest_unified_v1 as bu  # noqa: E402
 
@@ -86,6 +87,7 @@ def extract_cascade_signals(
     require_mid_cisd: bool = False,
     mid_lookback_bars: int = 12,
     stop_buffer: float | None = None,
+    structure_cfg: StructureConfig | None = None,
 ) -> tuple[pd.DataFrame, dict[str, int]]:
     entry_df = bundle.entry_df
     if entry_df.empty:
@@ -99,9 +101,11 @@ def extract_cascade_signals(
         "bias_mismatch": 0,
         "no_mid_context": 0,
         "no_mid_cisd": 0,
+        "structure_filter": 0,
         "invalid_geometry": 0,
         "no_min_rr_target": 0,
     }
+    scfg = structure_cfg or StructureConfig()
     rows: list[dict[str, Any]] = []
 
     highs = entry_df["high"].to_numpy(dtype=float)
@@ -131,6 +135,10 @@ def extract_cascade_signals(
             continue
         if require_mid_cisd and mid_hits == 0:
             rejected["no_mid_cisd"] += 1
+            continue
+        s_eval = evaluate_structure(bundle.mid_df, entry_df, ts, idx, direction, scfg)
+        if not s_eval.get("valid", False):
+            rejected["structure_filter"] += 1
             continue
 
         entry = float(ev.get("confirming_close", closes[idx]))
@@ -179,6 +187,10 @@ def extract_cascade_signals(
                 "confidence": conf,
                 "mid_cisd_hits": mid_hits,
                 "bias_aligned": int(bias_sign == sign),
+                "closure_type": s_eval.get("closure_type", "neutral"),
+                "ideal_formation": int(bool(s_eval.get("ideal_formation", False))),
+                "protected_swing": int(bool(s_eval.get("protected_swing", False))),
+                "wick_ratio": s_eval.get("wick_ratio", 0.0),
             }
         )
 
@@ -227,6 +239,7 @@ def simulate_cascade_ledger(
     highs = entry_df["high"].to_numpy(dtype=float)
     lows = entry_df["low"].to_numpy(dtype=float)
     eq = float(equity)
+    fixed_eq = float(equity)
     out: list[dict[str, Any]] = []
 
     for i, row in signals_df.reset_index(drop=True).iterrows():
@@ -264,7 +277,9 @@ def simulate_cascade_ledger(
 
         realized_r = ((exit_px - entry) * sign) / risk
         pnl = eq * risk_pct * realized_r
-        eq += pnl
+        fixed_pnl = float(equity) * risk_pct * realized_r
+        eq = max(0.0, eq + pnl)
+        fixed_eq += fixed_pnl
         out.append(
             {
                 "trade_no": i + 1,
@@ -276,6 +291,7 @@ def simulate_cascade_ledger(
                 "realized_r": round(realized_r, 3),
                 "pnl": round(pnl, 2),
                 "equity_after": round(eq, 2),
+                "fixed_equity_after": round(fixed_eq, 2),
             }
         )
     return pd.DataFrame(out)
@@ -340,6 +356,10 @@ def main() -> None:
     ap.add_argument("--risk-pct", type=float, default=0.01)
     ap.add_argument("--equity", type=float, default=10000.0)
     ap.add_argument("--ab-mid-cisd", action="store_true", help="Compare require_mid_cisd=False vs True")
+    ap.add_argument("--require-ideal-formation", action="store_true")
+    ap.add_argument("--allow-neutral-closure", action="store_true")
+    ap.add_argument("--max-wick-ratio", type=float, default=0.65)
+    ap.add_argument("--tag", default="drive_rules")
     ap.add_argument("--out-dir", default="reports/cascade_stress")
     args = ap.parse_args()
 
@@ -366,6 +386,11 @@ def main() -> None:
                 bundle,
                 require_bias_alignment=True,
                 require_mid_cisd=req_mid,
+                structure_cfg=StructureConfig(
+                    require_ideal_formation=args.require_ideal_formation,
+                    require_c2_or_c3_closure=not args.allow_neutral_closure,
+                    max_wick_to_range=args.max_wick_ratio,
+                ),
             )
             sig_path = out_root / f"{prof}_midcisd_{int(req_mid)}_signals.csv"
             signals.to_csv(sig_path, index=False)
@@ -380,7 +405,7 @@ def main() -> None:
                     risk_pct=args.risk_pct,
                     equity=args.equity,
                 )
-                csv_path = out_root / f"{prof}_midcisd_{int(req_mid)}_sp{sp}.csv"
+                csv_path = out_root / f"{args.tag}_{prof}_midcisd_{int(req_mid)}_sp{sp}.csv"
                 ledger.to_csv(csv_path, index=False)
                 span_days = max(1.0, (bundle.entry_df.index[-1] - bundle.entry_df.index[0]).total_seconds() / 86400.0) if len(bundle.entry_df) > 1 else 90.0
                 metrics = compute_stress_metrics(ledger, args.equity, days_span=span_days)
