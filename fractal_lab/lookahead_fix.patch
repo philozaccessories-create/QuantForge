@@ -1,0 +1,39 @@
+diff --git a/cascade_engine.py b/cascade_engine.py
+index 4ca6110..d25b47e 100644
+--- a/cascade_engine.py
++++ b/cascade_engine.py
+@@ -185,6 +185,21 @@ def build_cascade_bundle(
+     mid_df = clean if source_tf == profile.mid_tf else resample_tf(clean, profile.mid_tf)
+     entry_df = clean if source_tf == profile.entry_tf else resample_tf(clean, profile.entry_tf)
+ 
++    # A higher-timeframe bar is usable only once it has CLOSED: stamp it with the
++    # open time of the entry bar that closes at the same moment.
++    step = pd.Timedelta(PANDAS_RULE_MAP[profile.entry_tf])
++
++    def closed(frame, tf):
++        if tf == profile.entry_tf:
++            return frame
++        if tf == "1W":
++            raise ValueError("Weekly bars are not supported by this causal fix; use fractal_lab.")
++        out = frame.copy()
++        out.index = out.index + pd.Timedelta(PANDAS_RULE_MAP[tf].replace("1D", "24h")) - step
++        return out
++
++    bias_df, mid_df = closed(bias_df, profile.bias_tf), closed(mid_df, profile.mid_tf)
++
+     kwargs = {"min_series": profile.cisd_min_series, "max_series": profile.cisd_max_series}
+     return CascadeBundle(
+         symbol=symbol.upper(),
+diff --git a/cascade_runner.py b/cascade_runner.py
+index 7f81780..6f68d4d 100644
+--- a/cascade_runner.py
++++ b/cascade_runner.py
+@@ -38,7 +38,7 @@ def _direction_sign(direction: str) -> int:
+ 
+ 
+ def _bias_at_ts(bias_df: pd.DataFrame, ts: pd.Timestamp) -> int:
+-    prior = bias_df[bias_df.index < ts]
++    prior = bias_df[bias_df.index <= ts]
+     if prior.empty:
+         return 0
+     row = prior.iloc[-1]
