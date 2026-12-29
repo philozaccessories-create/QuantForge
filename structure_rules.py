@@ -126,6 +126,16 @@ def eq_half_respected(df: pd.DataFrame, conf_idx: int, sign: int, tol: float = 0
     return close_now <= eq * (1.0 + tol), eq
 
 
+
+def _closed_mid_pos(mid_df: pd.DataFrame, ts: pd.Timestamp, tf: str = "1h") -> int:
+    if mid_df.empty:
+        return -1
+    offset = pd.tseries.frequencies.to_offset(tf)
+    close_ts = mid_df.index + offset
+    valid = int(close_ts.searchsorted(ts, side="right")) - 1
+    return valid
+
+
 def evaluate_structure(
     mid_df: pd.DataFrame,
     entry_df: pd.DataFrame,
@@ -138,7 +148,7 @@ def evaluate_structure(
     if sign == 0 or mid_df.empty or entry_df.empty:
         return {"valid": False, "reason": "invalid_direction_or_empty"}
 
-    mid_pos = int(mid_df.index.searchsorted(ts, side="right")) - 1
+    mid_pos = _closed_mid_pos(mid_df, ts, getattr(cfg, "mid_tf", "1h"))
     if mid_pos < 2:
         return {"valid": False, "reason": "insufficient_mid_history"}
 

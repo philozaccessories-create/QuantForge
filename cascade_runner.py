@@ -37,8 +37,17 @@ def _direction_sign(direction: str) -> int:
     return 0
 
 
-def _bias_at_ts(bias_df: pd.DataFrame, ts: pd.Timestamp) -> int:
-    prior = bias_df[bias_df.index < ts]
+
+def _closed_pos_asof(df: pd.DataFrame, ts: pd.Timestamp, tf: str) -> int:
+    if df.empty:
+        return -1
+    offset = pd.tseries.frequencies.to_offset(tf)
+    return int((df.index + offset).searchsorted(ts, side="right")) - 1
+
+
+def _bias_at_ts(bias_df: pd.DataFrame, ts: pd.Timestamp, tf: str = "1D") -> int:
+    offset = pd.tseries.frequencies.to_offset(tf)
+    prior = bias_df[bias_df.index + offset <= ts]
     if prior.empty:
         return 0
     row = prior.iloc[-1]
@@ -60,7 +69,7 @@ def _mid_context_score(
     """Return (has_context, confidence_score, mid_cisd_hits_in_window)."""
     if mid_df.empty or sign == 0:
         return False, 0.0, 0
-    pos = int(mid_df.index.searchsorted(ts, side="right")) - 1
+    pos = _closed_pos_asof(mid_df, ts, "1h")
     if pos < 1:
         return False, 0.0, 0
 
@@ -122,7 +131,7 @@ def extract_cascade_signals(
             continue
 
         ts = entry_df.index[idx]
-        bias_sign = _bias_at_ts(bundle.bias_df, ts)
+        bias_sign = _bias_at_ts(bundle.bias_df, ts, "1D")
         if require_bias_alignment and bias_sign != sign:
             rejected["bias_mismatch"] += 1
             continue

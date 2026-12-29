@@ -208,3 +208,11 @@ def load_cascade_bundle(
     sym = symbol or path.stem.replace("_M1", "")
     df = pd.read_parquet(path)
     return build_cascade_bundle(df, profile_name=profile_name, symbol=sym)
+
+
+def closed_slice_asof(df, ts, tf: str):
+    """Return rows whose candle close time (index + offset) is <= ts."""
+    if df is None or getattr(df, "empty", True):
+        return df
+    offset = pd.tseries.frequencies.to_offset(tf)
+    return df.loc[df.index + offset <= ts]
