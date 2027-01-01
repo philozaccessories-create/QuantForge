@@ -161,3 +161,27 @@ def test_later_opposing_sweep_adds_range_without_rewriting_history(monkeypatch):
     assert len(out) == 2
     assert (out.iloc[0]["range_high"], out.iloc[0]["range_low"]) == (112.0, 88.0)
     assert (out.iloc[1]["range_high"], out.iloc[1]["range_low"]) == (120.0, 88.0)
+
+
+def test_unvalidated_status_excluded_from_active_candidates(monkeypatch):
+    _patch_atr(monkeypatch, 10.0)
+    t0, t1, t2 = (
+        pd.Timestamp("2027-01-01 09:00"),
+        pd.Timestamp("2027-01-01 10:00"),
+        pd.Timestamp("2027-01-01 11:00"),
+    )
+    df = _make_ohlc([(t0, 100, 112, 99, 110), (t1, 105, 106, 88, 90), (t2, 90, 96, 89, 94)])
+    sweeps = pd.DataFrame([
+        {"event_time": t0, "available_at": t0, "liquidity_type": "BSL", "direction": "bearish", "swept_extreme": 112.0},
+        {"event_time": t1, "available_at": t1, "liquidity_type": "SSL", "direction": "bullish", "swept_extreme": 88.0},
+    ])
+    out = engine.build_ict_dealing_ranges(df, pd.DataFrame(), sweeps, htf_bias="bullish")
+    validated = out.loc[
+        out["status"].isin([
+            "active_ict_candidate",
+            "validated_bias_unavailable",
+            "countertrend_candidate",
+        ])
+    ]
+    assert len(out) == 1
+    assert validated.empty

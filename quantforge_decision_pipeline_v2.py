@@ -739,6 +739,14 @@ def run_pipeline(
         known_ranges = dealing_ranges.loc[
             dealing_ranges["available_at"] <= now
         ]
+        if "status" in known_ranges.columns:
+            known_ranges = known_ranges.loc[
+                known_ranges["status"].isin([
+                    "active_ict_candidate",
+                    "validated_bias_unavailable",
+                    "countertrend_candidate",
+                ])
+            ]
 
         if not known_ranges.empty:
             active_range = known_ranges.iloc[-1]
