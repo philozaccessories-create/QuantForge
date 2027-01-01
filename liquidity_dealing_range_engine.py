@@ -1514,3 +1514,31 @@ def run_self_checks():
 
 if __name__ == "__main__":
     run_self_checks()
+
+# --- TRANSCRIPT_DEALING_RANGES_HOOK ---
+def build_ict_dealing_ranges(
+    df,
+    swings,
+    sweeps,
+    htf_bias=None,
+    energy_atr_multiple: float = 1.25,
+    atr_period: int = 14,
+):
+    from quantforge.transcript_dealing_ranges import (
+        TranscriptRangeConfig,
+        build_transcript_dealing_ranges,
+    )
+
+    atr_fn = globals().get("_atr")
+    atr_series = atr_fn(df, atr_period) if callable(atr_fn) and df is not None and not df.empty else None
+    cfg = TranscriptRangeConfig(
+        energy_atr_multiple=energy_atr_multiple,
+        atr_period=atr_period,
+    )
+    return build_transcript_dealing_ranges(
+        df=df,
+        sweeps=sweeps,
+        htf_bias=htf_bias,
+        config=cfg,
+        atr_series=atr_series,
+    )
