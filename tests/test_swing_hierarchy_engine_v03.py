@@ -1,6 +1,6 @@
 import unittest
 import pandas as pd
-from src.quantforge.features.swing_hierarchy_engine_v03 import (
+from quantforge.features.swing_hierarchy_engine_v03 import (
     SwingNode, promote_swings, detect_base_swings, confirmed_swings_as_of
 )
 
