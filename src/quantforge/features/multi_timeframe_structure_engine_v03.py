@@ -1,4 +1,4 @@
-from pathlib import Path
+"""DEPRECATED STRUCTURE DETECTOR: use swing_hierarchy_engine_v03 for all swing tiers.\nResampling/alignment utilities remain temporarily for migration; detect_structure() is non-canonical.\n"""\nfrom pathlib import Path
 from datetime import datetime, timezone
 import json
 
