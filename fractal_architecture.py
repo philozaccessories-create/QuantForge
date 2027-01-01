@@ -43,6 +43,9 @@ TIMEFRAME_PROFILES = {
     "swing": TimeframeProfile(
         "swing", "1W", "1D", "4h"
     ),
+    "position": TimeframeProfile(
+        "position", "1M", "1W", "1D"
+    ),
 }
 
 
