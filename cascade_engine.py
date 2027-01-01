@@ -41,6 +41,15 @@ class CascadeProfile:
 
 
 PROFILES: dict[str, CascadeProfile] = {
+    "position": CascadeProfile(
+        name="position",
+        bias_tf="1M",
+        mid_tf="1W",
+        entry_tf="1D",
+        max_hold_bars=60,
+        min_rr=2.0,
+        require_mid_cisd=False,
+    ),
     "swing": CascadeProfile(
         name="swing",
         bias_tf="1W",
