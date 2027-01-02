@@ -22,6 +22,8 @@ Only swings confirmed by the time the break candle opens are eligible. The engin
 
 This prevents a break from being labelled BOS or MSS when the preceding structure does not establish a coherent direction.
 
+The source research also associates MSS with displacement. The current structural classifier records the close-through event but does not yet require a universal numerical displacement threshold: the source corpus does not establish one consistent MSS-specific formula. Displacement should therefore be measured and ablated as a separate confluence feature before it becomes a mandatory gate. The existing 1.0 ATR displacement setting in the liquidity engine is documented for order-block detection and is not silently reused as an MSS rule.
+
 ## Event classification
 
 | Prior state | Broken swing | Close direction | Classification |
