@@ -627,8 +627,20 @@ def run_pipeline(
     # Structural quality filter:
     # BOS confirms continuation; MSS confirms a reversal only when
     # preceded by same-direction CISD. An unlinked MSS does not qualify.
-    bos_match = latest_directional_event(bos, direction, now) if direction else None
-    mss_match = latest_directional_event(mss, direction, now) if direction else None
+    structural_lookback = (
+        pd.Timedelta(confirmation_config.htf_duration)
+        * confirmation_config.structure_break_lookback_bars
+    )
+    bos_recent = bos.loc[
+        (bos["available_at"] <= now)
+        & (bos["available_at"] >= now - structural_lookback)
+    ] if isinstance(bos, pd.DataFrame) and not bos.empty else bos
+    mss_recent = mss.loc[
+        (mss["available_at"] <= now)
+        & (mss["available_at"] >= now - structural_lookback)
+    ] if isinstance(mss, pd.DataFrame) and not mss.empty else mss
+    bos_match = latest_directional_event(bos_recent, direction, now) if direction else None
+    mss_match = latest_directional_event(mss_recent, direction, now) if direction else None
     mss_cisd_match = None
     if mss_match is not None and isinstance(mss_cisd_relationships, pd.DataFrame) and not mss_cisd_relationships.empty:
         linked = mss_cisd_relationships.loc[
