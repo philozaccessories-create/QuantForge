@@ -31,6 +31,7 @@ from market_structure_engine import (
     StructureConfig,
     build_market_structure,
 )
+from structure_break_engine import detect_structural_breaks
 
 
 # ============================================================
@@ -223,65 +224,21 @@ def _fvg_reaction_exists(ltf, fvgs, direction, start_time, end_time):
 # ============================================================
 
 def detect_mss(data, structure_result, config=None):
-    """
-    Detect a close beyond the latest confirmed structural swing.
-
-    Bullish MSS: close above a previously confirmed swing high.
-    Bearish MSS: close below a previously confirmed swing low.
-
-    MSS and CISD remain separate event types.
-    """
-
+    """Return only counter-trend structural breaks classified as MSS."""
     config = config or ConfirmationConfig()
-    df = validate_ohlcv(data)
-    pivots = structure_result["pivots"]
+    events = detect_structural_breaks(
+        data, structure_result, timeframe_duration=config.ltf_duration
+    )
+    return events.loc[events["event_type"] == "MSS"].reset_index(drop=True)
 
-    if pivots.empty:
-        return _empty([
-            "event_time", "available_at", "direction",
-            "broken_level", "broken_price", "source",
-        ])
 
-    duration = _duration(config.ltf_duration)
-    records = []
-
-    for i in range(len(df)):
-        timestamp = df.index[i]
-        close = float(df["close"].iloc[i])
-
-        known = pivots[pivots["confirmed_at"] <= timestamp]
-        highs = known[known["type"] == "high"]
-        lows = known[known["type"] == "low"]
-
-        if not highs.empty:
-            latest_high = highs.sort_values("confirmed_at").iloc[-1]
-
-            previous_close = float(df["close"].iloc[i - 1]) if i > 0 else close
-            if previous_close <= float(latest_high["price"]) and close > float(latest_high["price"]):
-                records.append({
-                    "event_time": timestamp,
-                    "available_at": timestamp + duration,
-                    "direction": "bullish",
-                    "broken_level": latest_high["pivot_time"],
-                    "broken_price": float(latest_high["price"]),
-                    "source": "mss",
-                })
-
-        if not lows.empty:
-            latest_low = lows.sort_values("confirmed_at").iloc[-1]
-
-            previous_close = float(df["close"].iloc[i - 1]) if i > 0 else close
-            if previous_close >= float(latest_low["price"]) and close < float(latest_low["price"]):
-                records.append({
-                    "event_time": timestamp,
-                    "available_at": timestamp + duration,
-                    "direction": "bearish",
-                    "broken_level": latest_low["pivot_time"],
-                    "broken_price": float(latest_low["price"]),
-                    "source": "mss",
-                })
-
-    return pd.DataFrame(records)
+def detect_bos(data, structure_result, config=None):
+    """Return only in-trend structural breaks classified as BOS."""
+    config = config or ConfirmationConfig()
+    events = detect_structural_breaks(
+        data, structure_result, timeframe_duration=config.ltf_duration
+    )
+    return events.loc[events["event_type"] == "BOS"].reset_index(drop=True)
 
 
 # ============================================================
@@ -316,8 +273,8 @@ def link_cisd_to_mss(cisd_events, mss_events, config=None):
     for _, mss in mss_events.iterrows():
         candidates = cisd_events[
             (cisd_events["direction"] == mss["direction"])
-            & (cisd_events["available_at"] <= mss["event_time"])
-            & (cisd_events["available_at"] >= mss["event_time"] - lookback)
+            & (cisd_events["available_at"] <= mss["available_at"])
+            & (cisd_events["available_at"] >= mss["available_at"] - lookback)
         ]
 
         if candidates.empty:
@@ -332,7 +289,7 @@ def link_cisd_to_mss(cisd_events, mss_events, config=None):
             "cisd_reference_price": cisd["reference_price"],
             "mss_broken_price": mss["broken_price"],
             "time_between": (
-                mss["event_time"] - cisd["available_at"]
+                mss["available_at"] - cisd["available_at"]
             ),
             "relationship": "cisd_preceded_mss",
         })
@@ -715,16 +672,21 @@ def build_market_structure_confirmation(
     # CISD on lower timeframe.
     cisd = detect_cisd(ltf, config)
 
-    # MSS is evaluated against the supplied HTF structure.
-    mss_config = ConfirmationConfig(
-        ltf_duration=config.htf_duration
+    # Classify every confirmed structural break once, then expose
+    # continuation BOS and counter-trend MSS as separate event tables.
+    structural_events = detect_structural_breaks(
+        htf, structure, timeframe_duration=config.htf_duration
     )
-    mss = detect_mss(htf, structure, mss_config)
+    bos = structural_events.loc[
+        structural_events["event_type"] == "BOS"
+    ].reset_index(drop=True)
+    mss = structural_events.loc[
+        structural_events["event_type"] == "MSS"
+    ].reset_index(drop=True)
 
-    # Link preceding CISD events to later MSS events.
-    mss_cisd_relationships = link_cisd_to_mss(
-        cisd, mss, config
-    )
+    # MSS only qualifies as a reversal confirmation when a same-direction
+    # CISD was available within the configured lookback before MSS close.
+    mss_cisd_relationships = link_cisd_to_mss(cisd, mss, config)
 
     # HTF closure + LTF CISD relationship.
     confirmations = link_htf_closures_to_cisd(
@@ -768,6 +730,8 @@ def build_market_structure_confirmation(
 
     return {
         "market_structure": structure,
+        "structural_events": structural_events,
+        "bos": bos,
         "cisd": cisd,
         "mss": mss,
         "mss_cisd_relationships": mss_cisd_relationships,
@@ -778,6 +742,8 @@ def build_market_structure_confirmation(
         "psp": psp,
         "summary": {
             "cisd_events": len(cisd),
+            "structural_break_events": len(structural_events),
+            "bos_events": len(bos),
             "mss_events": len(mss),
             "mss_cisd_relationships": len(mss_cisd_relationships),
             "htf_ltf_confirmations": len(confirmations),
