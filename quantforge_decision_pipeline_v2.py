@@ -624,47 +624,94 @@ def run_pipeline(
             "No separate Ideal Formation record; A+ qualification remains stricter"
         )
 
-    # Structural quality filter:
-    # BOS confirms continuation; MSS confirms a reversal only when
-    # preceded by same-direction CISD. An unlinked MSS does not qualify.
-    structural_lookback = (
-        pd.Timedelta(confirmation_config.htf_duration)
-        * confirmation_config.structure_break_lookback_bars
-    )
-    bos_recent = bos.loc[
-        (bos["available_at"] <= now)
-        & (bos["available_at"] >= now - structural_lookback)
-    ] if isinstance(bos, pd.DataFrame) and not bos.empty else bos
-    mss_recent = mss.loc[
-        (mss["available_at"] <= now)
-        & (mss["available_at"] >= now - structural_lookback)
-    ] if isinstance(mss, pd.DataFrame) and not mss.empty else mss
-    bos_match = latest_directional_event(bos_recent, direction, now) if direction else None
-    mss_match = latest_directional_event(mss_recent, direction, now) if direction else None
-    mss_cisd_match = None
-    if mss_match is not None and isinstance(mss_cisd_relationships, pd.DataFrame) and not mss_cisd_relationships.empty:
-        linked = mss_cisd_relationships.loc[
-            (mss_cisd_relationships["direction"] == direction)
-            & (mss_cisd_relationships["mss_time"] == mss_match["event_time"])
-        ]
-        if not linked.empty:
-            mss_cisd_match = linked.iloc[-1]
+    # --------------------------------------------------------
+    # 4A. ACTIVE STRUCTURAL EVENT ROUTER — BOS / MSS
+    # --------------------------------------------------------
+    # The latest confirmed structural event controls the route.
+    # A newer MSS or ambiguous break cannot be bypassed by an older BOS.
+    # MSS qualifies only when same-direction CISD was available first.
+    structural_events = structure.get("structural_events", pd.DataFrame())
+    if not isinstance(structural_events, pd.DataFrame):
+        structural_events = pd.DataFrame()
 
-    if bos_match is not None:
-        supporting_evidence.append("BOS: confirmed structural continuation")
-    elif mss_match is not None and mss_cisd_match is not None:
-        supporting_evidence.append("MSS + preceding same-direction CISD: confirmed structural change")
+    latest_structural_event = None
+    if (
+        isinstance(structural_events, pd.DataFrame)
+        and not structural_events.empty
+        and {"available_at", "direction", "event_type"}.issubset(structural_events.columns)
+    ):
+        eligible_events = structural_events.loc[
+            structural_events["available_at"] <= now
+        ].sort_values("available_at")
+        if not eligible_events.empty:
+            latest_structural_event = eligible_events.iloc[-1]
+
+    structural_route = "NONE"
+    structural_triggered = False
+    mss_cisd_match = None
+    bos_match = None
+    mss_match = None
+
+    if latest_structural_event is None:
+        rejection_reasons.append(
+            "No confirmed BOS or MSS event is available at the current decision time"
+        )
+    elif str(latest_structural_event["direction"]) != str(direction):
+        rejection_reasons.append(
+            "Latest structural event direction conflicts with the HTF setup direction"
+        )
+        structural_route = "CONFLICTING_STRUCTURAL_EVENT"
+    elif latest_structural_event["event_type"] == "MSS":
+        mss_match = latest_structural_event
+        if (
+            isinstance(mss_cisd_relationships, pd.DataFrame)
+            and not mss_cisd_relationships.empty
+        ):
+            linked = mss_cisd_relationships.loc[
+                (mss_cisd_relationships["direction"] == direction)
+                & (mss_cisd_relationships["mss_time"] == mss_match["event_time"])
+                & (mss_cisd_relationships["time_between"] >= pd.Timedelta(0))
+            ]
+            if not linked.empty:
+                mss_cisd_match = linked.sort_values("mss_time").iloc[-1]
+
+        if mss_cisd_match is None:
+            rejection_reasons.append(
+                "MSS fired but is not qualified: no preceding same-direction CISD"
+            )
+            structural_route = "MSS_UNCONFIRMED"
+        else:
+            structural_triggered = True
+            structural_route = "MSS_REVERSAL"
+            supporting_evidence.append(
+                "ACTIVE MSS reversal: opposing structural level closed through, "
+                "preceded by same-direction CISD"
+            )
+    elif latest_structural_event["event_type"] == "BOS":
+        bos_match = latest_structural_event
+        structural_triggered = True
+        structural_route = "BOS_CONTINUATION"
+        supporting_evidence.append(
+            "ACTIVE BOS continuation: established structural direction continued"
+        )
     else:
         rejection_reasons.append(
-            "No qualifying structural confirmation: require matching BOS, "
-            "or matching MSS preceded by same-direction CISD"
+            "Latest structural event is not a tradable BOS/MSS classification"
         )
+        structural_route = str(latest_structural_event["event_type"])
 
     evidence["structural_breaks"] = {
+        "triggered": structural_triggered,
+        "route": structural_route,
+        "latest_event": (
+            safe_records(pd.DataFrame([latest_structural_event]))
+            if latest_structural_event is not None else []
+        ),
         "latest_bos": safe_records(bos.tail(3)),
         "latest_mss": safe_records(mss.tail(3)),
         "latest_mss_cisd_relationships": safe_records(mss_cisd_relationships.tail(3)),
-        "quality_filter": "PASS" if (bos_match is not None or mss_cisd_match is not None) else "FAIL",
+        "mss_is_active_decision_event": structural_route == "MSS_REVERSAL",
+        "quality_filter": "PASS" if structural_triggered else "FAIL",
     }
 
     # --------------------------------------------------------
@@ -951,6 +998,8 @@ def run_pipeline(
         ),
         "cisd_events": len(cisd),
         "mss_events": len(mss),
+        "structural_route": evidence.get("structural_breaks", {}).get("route", "NONE"),
+        "mss_triggered": evidence.get("structural_breaks", {}).get("mss_is_active_decision_event", False),
         "protected_swing": (
             {
                 "price": float(active_protected["protected_price"]),
