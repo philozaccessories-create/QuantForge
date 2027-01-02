@@ -48,8 +48,11 @@ def references_to(candidate: str, python_files: list[str]) -> list[str]:
     module = Path(candidate).stem
     pattern = re.compile(rf"\b{re.escape(module)}\b|{re.escape(candidate)}")
     hits = []
+    candidate_paths = set(CANDIDATES)
     for source in python_files:
-        if source == candidate or source == "scripts/archive_superseded_versions.py":
+        # References originating inside files that are themselves moving
+        # are historical-only once the complete archive batch is applied.
+        if source in candidate_paths or source == "scripts/archive_superseded_versions.py":
             continue
         try:
             content = (ROOT / source).read_text(encoding="utf-8", errors="ignore")
