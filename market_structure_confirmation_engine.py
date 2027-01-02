@@ -48,6 +48,7 @@ class ConfirmationConfig:
     invalidation_mode: str = "wick"  # "wick" or "close"
     fvg_lookback_bars: int = 100
     mss_link_lookback_bars: int = 20
+    structure_break_lookback_bars: int = 20
     structure_config: Optional[StructureConfig] = None
 
 
