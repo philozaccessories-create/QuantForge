@@ -1,0 +1,54 @@
+{
+  "version": "archive_superseded_manifest_v01",
+  "policy": "Only archive when a later implementation exists and no active Python source references the older module. git mv preserves history. Generated reports and datasets are excluded.",
+  "moves": [
+    {
+      "source": "src/quantforge/features/fvg_poi_engine_v01.py",
+      "successor": "src/quantforge/features/fvg_poi_engine_v02.py"
+    },
+    {
+      "source": "src/quantforge/features/multi_timeframe_structure_engine_v01.py",
+      "successor": "src/quantforge/features/multi_timeframe_structure_engine_v03.py"
+    },
+    {
+      "source": "src/quantforge/features/multi_timeframe_structure_engine_v02.py",
+      "successor": "src/quantforge/features/multi_timeframe_structure_engine_v03.py"
+    },
+    {
+      "source": "src/quantforge/features/structure_hierarchy_engine_v01.py",
+      "successor": "src/quantforge/features/structure_hierarchy_engine_v02.py"
+    },
+    {
+      "source": "src/quantforge/features/protected_swing_engine_v01.py",
+      "successor": "src/quantforge/features/protected_swing_engine_v04.py"
+    },
+    {
+      "source": "src/quantforge/features/protected_swing_engine_v02.py",
+      "successor": "src/quantforge/features/protected_swing_engine_v04.py"
+    },
+    {
+      "source": "src/quantforge/features/protected_swing_engine_v03.py",
+      "successor": "src/quantforge/features/protected_swing_engine_v04.py"
+    },
+    {
+      "source": "src/quantforge/features/validate_fvg_output_v01.py",
+      "successor": "src/quantforge/features/validate_fvg_output_v02.py"
+    },
+    {
+      "source": "src/quantforge/risk/adaptive_risk_engine_v01.py",
+      "successor": "src/quantforge/risk/adaptive_risk_engine_v02.py"
+    },
+    {
+      "source": "src/quantforge/features/behaviour_validation_engine_v01.py",
+      "successor": "src/quantforge/features/behaviour_validation_engine_v02.py"
+    },
+    {
+      "source": "src/quantforge/confluence/section6_integrated_engine_v01.py",
+      "successor": "src/quantforge/confluence/section6_integrated_engine_v02.py"
+    },
+    {
+      "source": "src/quantforge/strategies/price_action_backtest_v01.py",
+      "successor": "src/quantforge/strategies/price_action_backtest_v02.py"
+    }
+  ]
+}
