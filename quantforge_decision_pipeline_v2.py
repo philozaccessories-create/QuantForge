@@ -529,7 +529,9 @@ def run_pipeline(
     protected = structure["protected_swings"]
     ideal = structure["ideal_formations"]
     cisd = structure["cisd"]
+    bos = structure["bos"]
     mss = structure["mss"]
+    mss_cisd_relationships = structure["mss_cisd_relationships"]
     fvgs = structure["fvgs"]
 
     latest_confirmation = latest_available(
@@ -622,13 +624,36 @@ def run_pipeline(
             "No separate Ideal Formation record; A+ qualification remains stricter"
         )
 
-    # MSS is distinct from CISD. It is corroboration, not a replacement.
+    # Structural quality filter:
+    # BOS confirms continuation; MSS confirms a reversal only when
+    # preceded by same-direction CISD. An unlinked MSS does not qualify.
+    bos_match = latest_directional_event(bos, direction, now) if direction else None
     mss_match = latest_directional_event(mss, direction, now) if direction else None
+    mss_cisd_match = None
+    if mss_match is not None and isinstance(mss_cisd_relationships, pd.DataFrame) and not mss_cisd_relationships.empty:
+        linked = mss_cisd_relationships.loc[
+            (mss_cisd_relationships["direction"] == direction)
+            & (mss_cisd_relationships["mss_time"] == mss_match["event_time"])
+        ]
+        if not linked.empty:
+            mss_cisd_match = linked.iloc[-1]
 
-    if mss_match is not None:
-        supporting_evidence.append("Matching MSS event")
+    if bos_match is not None:
+        supporting_evidence.append("BOS: confirmed structural continuation")
+    elif mss_match is not None and mss_cisd_match is not None:
+        supporting_evidence.append("MSS + preceding same-direction CISD: confirmed structural change")
     else:
-        supporting_evidence.append("No matching MSS corroboration")
+        rejection_reasons.append(
+            "No qualifying structural confirmation: require matching BOS, "
+            "or matching MSS preceded by same-direction CISD"
+        )
+
+    evidence["structural_breaks"] = {
+        "latest_bos": safe_records(bos.tail(3)),
+        "latest_mss": safe_records(mss.tail(3)),
+        "latest_mss_cisd_relationships": safe_records(mss_cisd_relationships.tail(3)),
+        "quality_filter": "PASS" if (bos_match is not None or mss_cisd_match is not None) else "FAIL",
+    }
 
     # --------------------------------------------------------
     # 5. LIQUIDITY ENGINE — M5 WITH STRUCTURE INPUTS
