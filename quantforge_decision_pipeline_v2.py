@@ -622,13 +622,40 @@ def run_pipeline(
             "No separate Ideal Formation record; A+ qualification remains stricter"
         )
 
-    # MSS is distinct from CISD. It is corroboration, not a replacement.
-    mss_match = latest_directional_event(mss, direction, now) if direction else None
+    # MSS is a mandatory structural confirmation of this exact CISD.
+    # BOS is tracked separately as continuation evidence and a conflict veto.
+    bos = structure["bos"]
+    mss_cisd_confirmations = structure["mss_cisd_confirmations"]
+    mss_match = None
+    if direction and latest_confirmation is not None and not mss_cisd_confirmations.empty:
+        eligible_mss = mss_cisd_confirmations.loc[
+            (mss_cisd_confirmations["direction"] == direction)
+            & (mss_cisd_confirmations["cisd_time"] == latest_confirmation["cisd_time"])
+            & (mss_cisd_confirmations["available_at"] <= now)
+        ]
+        if not eligible_mss.empty:
+            mss_match = eligible_mss.sort_values("available_at").iloc[-1]
 
-    if mss_match is not None:
-        supporting_evidence.append("Matching MSS event")
+    if mss_match is None:
+        rejection_reasons.append(
+            "The latest CISD has no subsequent same-direction MSS confirmation"
+        )
     else:
-        supporting_evidence.append("No matching MSS corroboration")
+        supporting_evidence.append("Latest CISD confirmed by same-direction MSS")
+
+    latest_bos = None
+    if isinstance(bos, pd.DataFrame) and not bos.empty:
+        eligible_bos = bos.loc[bos["available_at"] <= now]
+        if not eligible_bos.empty:
+            latest_bos = eligible_bos.sort_values("available_at").iloc[-1]
+
+    if latest_bos is not None and direction:
+        if latest_bos["direction"] != direction:
+            rejection_reasons.append(
+                "Most recent BOS continuation direction conflicts with the setup"
+            )
+        else:
+            supporting_evidence.append("Same-direction BOS continuation evidence")
 
     # --------------------------------------------------------
     # 5. LIQUIDITY ENGINE — M5 WITH STRUCTURE INPUTS
@@ -913,7 +940,25 @@ def run_pipeline(
             if latest_confirmation is not None else False
         ),
         "cisd_events": len(cisd),
+        "bos_events": len(bos),
         "mss_events": len(mss),
+        "mss_cisd_confirmed": mss_match is not None,
+        "latest_mss_confirmation": (
+            {
+                "direction": mss_match["direction"],
+                "broken_price": float(mss_match["mss_broken_price"]),
+                "available_at": mss_match["available_at"],
+            }
+            if mss_match is not None else None
+        ),
+        "latest_bos": (
+            {
+                "direction": latest_bos["direction"],
+                "broken_price": float(latest_bos["broken_price"]),
+                "available_at": latest_bos["available_at"],
+            }
+            if latest_bos is not None else None
+        ),
         "protected_swing": (
             {
                 "price": float(active_protected["protected_price"]),
