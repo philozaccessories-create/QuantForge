@@ -36,6 +36,7 @@ def detect_bos_mss(data, structure_result, *, timeframe_duration, structure_leve
     scoped = pivots.loc[pivots["level"] == structure_level]
     if scoped.empty: return _empty_events(),_empty_events()
     bos, mss = [], []
+    broken_levels = set()
     closes = data["close"].astype(float)
     for i in range(1,len(data)):
         bar_open = data.index[i]
@@ -48,11 +49,15 @@ def detect_bos_mss(data, structure_result, *, timeframe_duration, structure_leve
         cross_low = low is not None and prev_close >= float(low["price"]) and close < float(low["price"])
         if cross_high == cross_low: continue
         if cross_high:
-            direction,pivot = "bullish",high
+            direction,pivot,kind = "bullish",high,"high"
             event_type = "BOS" if state == "bullish" else "MSS"
         else:
-            direction,pivot = "bearish",low
+            direction,pivot,kind = "bearish",low,"low"
             event_type = "BOS" if state == "bearish" else "MSS"
+        level_key = (kind, pd.Timestamp(pivot["pivot_time"]))
+        if level_key in broken_levels:
+            continue
+        broken_levels.add(level_key)
         record = {"event_time":bar_open,"available_at":bar_open+duration,"direction":direction,
                   "event_type":event_type,"broken_price":float(pivot["price"]),
                   "broken_pivot_time":pivot["pivot_time"],"structure_state":state,
