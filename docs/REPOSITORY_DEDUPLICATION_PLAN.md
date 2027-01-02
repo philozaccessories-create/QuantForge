@@ -6,7 +6,7 @@ Reviewed the live `main` branch commit history (31 unique commits, 2026-12-06 th
 
 ## Proposed superseded source moves
 
-The script `scripts/archive_superseded_versions.py` defaults to dry-run and moves files with `git mv` into `archive/superseded/`. Before moving, it checks whether active Python files still mention/import each candidate. Blocked files must not be moved until those references are resolved.
+The script `scripts/archive_superseded_versions.py` defaults to dry-run and moves files with `git mv` into `archive/superseded/`. Before moving, it checks tracked code and configuration files for active references to each candidate. Blocked files must not be moved until those references are resolved.
 
 | Candidate | Preferred active version | Reason |
 |---|---|---|
