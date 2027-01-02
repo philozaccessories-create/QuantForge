@@ -40,16 +40,22 @@ def git(*args):
     ).stdout.strip()
 
 
-def tracked_python_files():
-    return [p for p in git("ls-files", "*.py").splitlines() if p]
+def tracked_code_files():
+    paths = [p for p in git("ls-files").splitlines() if p]
+    suffixes = {".py", ".sh", ".bash", ".zsh", ".toml", ".yaml", ".yml", ".json", ".ini", ".cfg", ".ipynb"}
+    return [
+        p for p in paths
+        if Path(p).suffix.lower() in suffixes
+        and not p.startswith(("docs/", "reports/", "archive/"))
+    ]
 
 
-def references_to(candidate: str, python_files: list[str]) -> list[str]:
+def references_to(candidate: str, code_files: list[str]) -> list[str]:
     module = Path(candidate).stem
     pattern = re.compile(rf"\b{re.escape(module)}\b|{re.escape(candidate)}")
     hits = []
     candidate_paths = set(CANDIDATES)
-    for source in python_files:
+    for source in code_files:
         # References originating inside files that are themselves moving
         # are historical-only once the complete archive batch is applied.
         if source in candidate_paths or source == "scripts/archive_superseded_versions.py":
@@ -70,7 +76,7 @@ def main():
     args = parser.parse_args()
 
     current_branch = git("branch", "--show-current")
-    py_files = tracked_python_files()
+    code_files = tracked_code_files()
     eligible, blocked, missing = [], [], []
 
     for old, replacement in CANDIDATES.items():
@@ -81,7 +87,7 @@ def main():
         if not (ROOT / replacement).exists():
             blocked.append((old, [f"replacement missing: {replacement}"]))
             continue
-        refs = references_to(old, py_files)
+        refs = references_to(old, code_files)
         if refs:
             blocked.append((old, refs))
         else:
