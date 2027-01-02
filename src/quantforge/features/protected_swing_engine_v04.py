@@ -7,7 +7,7 @@ import pandas as pd
 
 
 # ============================================================
-# QUANTFORGE — PROTECTED SWING ENGINE v0.3
+# QUANTFORGE — PROTECTED SWING ENGINE v0.4
 # Source-guided research implementation
 # ============================================================
 
@@ -19,10 +19,10 @@ REPORT_ROOT = ROOT / "reports/market_behaviour"
 
 HTF_RULE = "1h"
 HTF_MINUTES = 60
-VERSION = "0.3"
+VERSION = "0.4"
 
 # This engine deliberately does not modify source data.
-# It reads M1 structure files and writes separate v0.3 outputs.
+# It reads M1 structure files and writes separate v0.4 outputs.
 
 
 def latest_run():
@@ -696,7 +696,7 @@ def main():
         json.dumps(report, indent=2, default=str)
     )
 
-    print("\nPROTECTED SWING ENGINE v0.3 COMPLETE")
+    print("\nPROTECTED SWING ENGINE v0.4 COMPLETE")
     print(f"Report: {report_path}")
     print(f"Output: {output_dir}")
     print("Original datasets and earlier engine outputs were not modified.")
