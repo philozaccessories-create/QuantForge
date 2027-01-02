@@ -3,7 +3,7 @@
 
 Default mode is dry-run. Use --apply to perform git mv operations.
 The script refuses to move a candidate referenced by any non-archived,
-non-candidate Python file. Git history remains intact because files are
+non-candidate tracked code/configuration file. Git history remains intact because files are
 moved with git mv rather than deleted.
 """
 from __future__ import annotations
@@ -99,7 +99,7 @@ def main():
     for old, destination, replacement in eligible:
         print(f"  {old} -> {destination}  [replacement: {replacement}]")
     if blocked:
-        print("\nBLOCKED — active Python references or missing replacement")
+        print("\nBLOCKED — active code/config references or missing replacement")
         for old, refs in blocked:
             print(f"  {old}")
             for ref in refs:
